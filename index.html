@@ -135,7 +135,15 @@
     </div>
 
     <div class="tab-content active" id="pub-working">
-      <p class="pub-empty">Nenhum working paper no momento.</p>
+      <p class="pub-list">
+        <li>
+          Klüger, Elisa, Guilherme Olímpio Fagundes. "Análise de redes pessoais: Da questão de pesquisa à interpretação dos dados"
+          Previsto para submissão no primeiro semestre de 2027.
+        </li>
+        <li>
+          João Ricardo Penteado, Guilherme Olímpio Fagundes. Estruturas sociais dos experts em tecnologias digitais no Brasil.
+          Previsto para submissão no primeiro semestre de 2027.
+        </li>
     </div>
 
     <div class="tab-content" id="pub-prelo">
@@ -201,7 +209,14 @@
     </div>
 
     <div class="tab-content" id="pub-thesis">
-      <p class="pub-empty">Nenhuma tese ou dissertação no momento. Depósito da dissertação em outubro de 2026.</p>
+      <ul class="pub-list">        
+        <li>
+          Fagundes, Guilherme Olímpio. 2026.
+          <em>Estratificando uma incubadora:</em> Trajetórias típicas de empreendedores de start-ups de base tecnológica em São José dos Campos (SP).
+          Dissertação de mestrado em Sociologia. FFLCH-USP
+          <a class="pub-link" href="" target="_blank" rel="noopener">→ Acessar</a>
+        </li>
+      </ul>
     </div>
 
     <h3 style="margin-top:2.5rem;">Rede de colaboração em publicações</h3>
@@ -340,6 +355,10 @@
     { id: "p17", name: "Elisa Fernandes",                  shortName: "Fernandes",  type: "person", gender: "f" },
     { id: "p18", name: "Hannah Ramos",                     shortName: "Ramos",      type: "person", gender: "f" },
     { id: "p19", name: "Mauricio Piatti Lages",            shortName: "Lages",      type: "person", gender: "m" },
+    { id: "p20", name: "Apoena Mano",                      shortName: "Mano",       type: "person", gender: "m" },
+    { id: "p21", name: "Nayane Brassarotto",               shortName: "Brassarotto",type: "person", gender: "f" },
+    { id: "p22", name: "Lucas Flôres Vasques ",            shortName: "Vasques",    type: "person", gender: "m" },
+    { id: "p23", name: "Mimi Sheller ",                    shortName: "Sheller",    type: "person", gender: "f" },
   ];
   const pubs = [
     { id: "pub1",  year: 2025, shortName: "Ensino médio… (2025)",      name: "Ensino médio para quê, para quem? (2025)",                                                         type: "pub" },
@@ -352,6 +371,8 @@
     { id: "pub8",  year: 2023, shortName: "Desindustrialização (2023)", name: "Onde está a imaginação sociológica para pensar a desindustrialização? (2023)",                     type: "pub" },
     { id: "pub9",  year: 2020, shortName: "Eduardo Galvão (2020)",      name: "Eduardo Galvão (2020)",                                                                            type: "pub" },
     { id: "pub10", year: 2026, shortName: "Mobilidades em rede (2026)", name: "Mobilidades em rede: análise de redes e mobilities studies (2026)",                               type: "pub" },
+    { id: "pub11", year: 2026, shortName: "Entrevista Mimi Sheller (2026)", name: "Ancoragens contemporâneas e rumos futuros dos estudos de mobilidades: Entrevista com Mimi Sheller (2026)",  type: "pub" },
+    { id: "pub12", year: 2026, shortName: "Análise de correspondências múltiplas (2026)", name: "Análise de correspondências múltiplas (2026)",  type: "pub" },
   ];
   const edgeDefs = [
     { source: "p2",  target: "pub1"  }, { source: "p3",  target: "pub1"  },
@@ -367,6 +388,8 @@
     { source: "p18", target: "pub8"  }, { source: "p9",  target: "pub8"  },
     { source: "p6",  target: "pub9"  }, { source: "p7",  target: "pub9"  },
     { source: "p8",  target: "pub9"  }, { source: "p19", target: "pub10" },
+    { source: "p20",  target: "pub11"  }, { source: "p21", target: "pub11" },
+    { source: "p23",  target: "pub11"  }, { source: "p22", target: "pub12" },
   ];
 
   const COLOR = {
@@ -665,7 +688,25 @@
     "lat": -23.5642018520652,
     "lng": -46.723804631201226,
     "description": "Análise de redes pessoais: teoria e método"
-  } 
+  },
+  {
+    "name": "XXV Congresso da ALAS",
+    "year": 2026,
+    "type": "apresentação",
+    "location": "Rio de Janeiro, Brasil",
+    "lat": -22.95296,
+    "lng": -43.17320,
+    "description": "Como as redes pessoais de empreendedores de start-ups de inovação revelam desigualdades sociais?"
+  },
+  {
+    "name": "X Seminário Discente do PPGS-USP",
+    "year": 2026,
+    "type": "apresentação",
+    "location": "USP, São Paulo, Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "As desigualdades relacionais entre empreendedores de start-ups de base tecnológica: Notas preliminares"
+  },
 ];
 
   const COLORS = { "conferência": "#0055aa", "oficina": "#2e7d32", "apresentação": "#c62828" };
