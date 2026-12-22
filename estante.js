@@ -21,10 +21,10 @@ function chip(txt,n,v){const b=$('button','area',txt);b.append($('sup','',n));b.
   b.onclick=()=>{area=v;aberto=null;desenha()};return b}
 function capa(l){const c=$('span','capa');c.style.cssText=`background:${l.cor[0]};color:${l.cor[1]}`;
   c.append($('span','capa-t',l.titulo),$('span','capa-a',curtoA(l.autor)));c.style.setProperty('--faixa',l.cor[2]);
-  // Capa: foto própria, depois Amazon e Open Library pelo ISBN. Imagem ausente vem com 1 pixel.
+  // Capa: foto própria, depois Amazon e Open Library pelo ISBN. Imagem ausente vem com 1 pixel; deitada é página interna.
   const fontes=l.capa?[l.capa]:l.isbn?[`https://images-na.ssl-images-amazon.com/images/P/${isbn10(l.isbn)}.01.L.jpg`,`https://covers.openlibrary.org/b/isbn/${l.isbn}-L.jpg?default=false`]:[];
   const tenta=()=>{const u=fontes.shift();if(!u)return;const i=new Image();i.alt='';i.referrerPolicy='no-referrer';
-    i.onload=()=>i.naturalWidth>20?c.append(i):tenta();i.onerror=tenta;i.src=u};tenta();
+    i.onload=()=>i.naturalWidth>20&&i.naturalWidth<i.naturalHeight?c.append(i):tenta();i.onerror=tenta;i.src=u};tenta();
   return c}
 function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.titulo} · ${curtoA(l.autor)}`;b.setAttribute('aria-label',b.title);
   const ab=aberto===l.id;b.setAttribute('aria-expanded',ab);
