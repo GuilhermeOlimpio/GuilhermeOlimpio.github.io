@@ -156,5 +156,302 @@
   "ano": 2024,
   "paginas": 372,
   "altura": 23
+ },
+ {
+  "titulo": "A sociedade dos indivíduos",
+  "autor": "Norbert Elias",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "isbn": "9788571102781",
+  "ano": 1994
+ },
+ {
+  "titulo": "Os estabelecidos e os outsiders: sociologia das relações de poder a partir de uma pequena comunidade",
+  "autor": "Norbert Elias e John L. Scotson",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "isbn": "9788571105478",
+  "ano": 2000
+ },
+ {
+  "titulo": "Trajetórias das desigualdades: como o Brasil mudou nos últimos cinquenta anos",
+  "autor": "Marta Arretche",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788539305667",
+  "ano": 2015,
+  "paginas": 489
+ },
+ {
+  "titulo": "Microcosmos: teoria dos campos",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9786557852170",
+  "ano": 2025,
+  "paginas": 640,
+  "altura": 25
+ },
+ {
+  "titulo": "A reprodução: elementos para uma teoria do sistema de ensino",
+  "autor": "Pierre Bourdieu e Jean-Claude Passeron",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532636515"
+ },
+ {
+  "titulo": "O poder simbólico",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Edições 70",
+  "idioma": "português",
+  "isbn": "9789724416663",
+  "ano": 2011,
+  "paginas": 460
+ },
+ {
+  "titulo": "A miséria do mundo",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532618184",
+  "ano": 2001
+ },
+ {
+  "titulo": "A dominação masculina",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Bertrand Brasil",
+  "idioma": "português",
+  "isbn": "9788528607055",
+  "ano": 2012
+ },
+ {
+  "titulo": "A distinção: crítica social do julgamento",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Zouk",
+  "idioma": "português",
+  "isbn": "9788580490121"
+ },
+ {
+  "titulo": "O senso prático",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532639288"
+ },
+ {
+  "titulo": "Escritos de educação",
+  "autor": "Pierre Bourdieu, Maria Alice Nogueira e Afrânio Catani",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557138830",
+  "ano": 2023,
+  "paginas": 344,
+  "altura": 21
+ },
+ {
+  "titulo": "A economia das trocas simbólicas",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Perspectiva",
+  "idioma": "português",
+  "isbn": "9788527301404",
+  "ano": 2005,
+  "paginas": 337
+ },
+ {
+  "titulo": "Theory of Society, Volume 2",
+  "autor": "Niklas Luhmann",
+  "assunto": "Sociologia",
+  "editora": "Stanford University Press",
+  "idioma": "inglês",
+  "isbn": "9780804771603",
+  "ano": 2013
+ },
+ {
+  "titulo": "Mozart: sociologia de um gênio",
+  "autor": "Norbert Elias",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "isbn": "9788571103023",
+  "ano": 1995
+ },
+ {
+  "titulo": "Flores, votos e balas: o movimento abolicionista brasileiro (1868-88)",
+  "autor": "Angela Alonso",
+  "assunto": "Sociologia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535926613",
+  "ano": 2015,
+  "paginas": 536
+ },
+ {
+  "titulo": "Ô da rua! O transeunte e o advento da modernidade em São Paulo",
+  "autor": "Fraya Frehse",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531412806",
+  "ano": 2011,
+  "paginas": 631
+ },
+ {
+  "titulo": "O tempo das ruas na São Paulo de fins do Império",
+  "autor": "Fraya Frehse",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531408373",
+  "ano": 2005,
+  "paginas": 271
+ },
+ {
+  "titulo": "O mago, o santo e a esfinge",
+  "autor": "Fernando Pinheiro",
+  "assunto": "Sociologia",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556925707",
+  "ano": 2024,
+  "paginas": 320,
+  "altura": 21
+ },
+ {
+  "titulo": "O naturalismo metodológico de Émile Durkheim",
+  "autor": "Alexandre Braga Massella",
+  "assunto": "Sociologia",
+  "editora": "Humanitas",
+  "idioma": "português",
+  "isbn": "9788598292229",
+  "ano": 2006,
+  "paginas": 263
+ },
+ {
+  "titulo": "Introdução à sociologia",
+  "autor": "Theodor W. Adorno",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788571398634",
+  "ano": 2008,
+  "paginas": 360,
+  "altura": 21
+ },
+ {
+  "titulo": "Intelectuais à brasileira",
+  "autor": "Sergio Miceli",
+  "assunto": "Sociologia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535901139",
+  "ano": 2001,
+  "paginas": 435
+ },
+ {
+  "titulo": "Homens livres na ordem escravocrata",
+  "autor": "Maria Sylvia de Carvalho Franco",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788571391581",
+  "ano": 1997,
+  "paginas": 254
+ },
+ {
+  "titulo": "Sociologia geral, vol. 1: Lutas de classificação. Curso no Collège de France (1981-1982)",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557130513",
+  "ano": 2021,
+  "paginas": 196
+ },
+ {
+  "titulo": "Sociologia geral, vol. 2: Habitus e campo. Curso no Collège de France (1982-1983)",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557131152",
+  "ano": 2021,
+  "paginas": 496,
+  "altura": 23
+ },
+ {
+  "titulo": "Sociologia geral, vol. 3: As formas do capital. Curso no Collège de France (1983-1984)",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557137000",
+  "ano": 2023,
+  "paginas": 496,
+  "altura": 23
+ },
+ {
+  "titulo": "Sociologia geral, vol. 4: Princípios de visão. Curso no Collège de France (1984-1985)",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557139349",
+  "ano": 2023,
+  "paginas": 408,
+  "altura": 23
+ },
+ {
+  "titulo": "Sociologia geral, vol. 5: Política e sociologia. Curso no Collège de France (1985-1986)",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532670458",
+  "ano": 2025,
+  "paginas": 352,
+  "altura": 23
+ },
+ {
+  "titulo": "Antropologia econômica: curso no Collège de France (1992-1993)",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532675934",
+  "ano": 2026,
+  "paginas": 288,
+  "altura": 23
+ },
+ {
+  "titulo": "Conflitos: fotografia e violência política no Brasil, 1889-1964",
+  "autor": "Angela Alonso, Heloísa Espada e Tiê Higashi",
+  "assunto": "História",
+  "editora": "Instituto Moreira Salles",
+  "idioma": "português",
+  "isbn": "9788583460442",
+  "ano": 2017,
+  "paginas": 427
+ },
+ {
+  "titulo": "Egocentric Network Analysis: Foundations, Methods, and Models",
+  "autor": "Brea L. Perry, Bernice A. Pescosolido e Stephen P. Borgatti",
+  "assunto": "Métodos",
+  "editora": "Cambridge University Press",
+  "idioma": "inglês",
+  "isbn": "9781107131439",
+  "ano": 2018,
+  "paginas": 366
  }
 ]

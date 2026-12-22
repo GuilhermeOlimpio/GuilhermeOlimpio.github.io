@@ -40,7 +40,7 @@ function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.tit
   b.style.cssText=`height:${l.alt}px;--w:${l.larg}px;--c:${Math.round(l.alt*.67)}px`;
   if(ab)b.append(capa(l));
   else{const s=$('span','lombada tipo'+(l.h>>>9)%4);s.style.cssText=`background:${l.cor[0]};color:${l.cor[1]};--faixa:${l.cor[2]}`;
-    const curto=l.titulo.split(':')[0],esp=l.alt-(l.larg>=26?82:34);
+    const curto=l.titulo.match(/^[^:]*?[?!](?=\s)|^[^:]+/)[0],esp=l.alt-(l.larg>=26?82:34);
     const duas=l.larg>=38,fs=Math.max(8.5,Math.min(l.larg*(duas?.36:.5),17,esp*(duas?1.75:1)/(curto.length*.62)));
     const t=$('span','lt',curto);t.style.fontSize=fs+'px';t.style.maxHeight=esp+'px';if(duas)t.style.whiteSpace='normal';s.append(t);
     if(l.larg>=26)s.append($('span','la',(partes(l.autor)[0].match(/((Du|De|Le|Van|Von) )?\S+$/)||[''])[0]));
