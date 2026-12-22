@@ -71,6 +71,21 @@
     #filter-year::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--preto); cursor: pointer; border: 2px solid var(--fundo); }
     #play-btn { font-size: 0.82rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.15rem 0.55rem; background: var(--fundo); cursor: pointer; color: var(--preto); white-space: nowrap; }
     #play-btn:hover { border-color: var(--preto); color: var(--preto); }
+    #kind-filter { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin-bottom: 0.7rem; font-size: 0.88rem; }
+    #kind-filter > span { color: var(--texto-2); margin-right: 0.2rem; }
+    .kind-btn { display: inline-flex; align-items: center; gap: 0.4rem; font: inherit; font-size: 0.85rem; color: #000; background: #fff; border: 1px solid var(--linha); border-radius: 20px; padding: 0.2rem 0.75rem; cursor: pointer; }
+    .kind-btn:hover { border-color: #000; }
+    .kind-btn[aria-pressed="true"] { background: #000; border-color: #000; color: #fff; }
+    .kind-btn .color-dot { border-radius: 2px; }
+    .kind-btn[aria-pressed="true"] .color-dot { box-shadow: 0 0 0 1.5px #fff; }
+    #kind-filter.sem-cor .color-dot { display: none; }
+    /* Fora do filtro: continua na rede, desfocado */
+    .net-node, .net-link { transition: opacity 0.2s; }
+    .net-node.fora { opacity: 0.22; filter: blur(1.6px); }
+    .net-node.fora.hovered { opacity: 1; filter: none; }
+    .net-link.fora { opacity: 0.25; }
+    .net-link.fora.highlighted { opacity: 1; }
+    .net-link.fora.dimmed { opacity: 0.08; }
     .color-key { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.82rem; color: var(--texto-2); margin-top: 0.4rem; align-items: center; }
     .color-key span { display: inline-flex; align-items: center; gap: 4px; }
     .color-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
@@ -294,11 +309,9 @@
         <option value="gender">Gênero do autor</option>
       </select>
     </div>
-    <div class="color-key" id="color-key">
-      <span><span class="color-dot" style="background:#000"></span> Autores</span>
-      <span><span class="color-dot" style="background:#888;border-radius:2px"></span> Publicações</span>
-    </div>
-    <p style="font-size:0.85rem;color:#777;margin:0.4rem 0 0;">Passe o cursor sobre um nó para ver o nome. Arraste para reorganizar.</p>
+    <div id="kind-filter" role="group" aria-label="Filtrar por tipo de publicação"></div>
+    <div class="color-key" id="color-key"></div>
+    <p style="font-size:0.85rem;color:#777;margin:0.4rem 0 0;">Passe o cursor sobre um nó para ver o nome. Arraste para reorganizar. Escolha um ou mais tipos para destacá-los; os demais ficam desfocados.</p>
     <div id="network"><svg id="net-svg" xmlns="http://www.w3.org/2000/svg"></svg></div>
     <div id="net-tooltip"></div>
   </section>
@@ -498,7 +511,7 @@
     gender: { m: "#000", f: "#c2185b", "?": "#888", pub: "#ccc" }
   };
   const KEY_LABELS = {
-    type:   [ { color: "#000", label: "Autores",     shape: "circle" }, ...Object.keys(KINDS).filter(k => pubs.some(p => p.kind === k)).map(k => ({ color: KINDS[k].color, label: KINDS[k].label, shape: "square" })) ],
+    type:   [ { color: "#000", label: "Autores",     shape: "circle" } ],
     gender: [ { color: "#000", label: "Masculino",   shape: "circle" }, { color: "#c2185b", label: "Feminino",    shape: "circle" }, { color: "#ccc", label: "Publicações", shape: "square" } ]
   };
 
@@ -555,10 +568,33 @@
         : (n.type === "pub" ? (KINDS[n.kind] ? KINDS[n.kind].color : COLOR.type.pub) : COLOR.type.person);
       nodeGroups[n.id].circle.setAttribute("fill", c);
     });
+    document.getElementById("kind-filter").classList.toggle("sem-cor", mode !== "type");
     document.getElementById("color-key").innerHTML = KEY_LABELS[mode].map(k =>
       `<span>${k.shape === "square" ? `<span class="color-dot" style="background:${k.color};border-radius:2px"></span>` : `<span class="color-dot" style="background:${k.color}"></span>`} ${k.label}</span>`
     ).join("");
   }
+
+  // ── Filtro por tipo de publicação (vazio = todos) ──
+  const kindSel = new Set();
+  const kindBox = document.getElementById("kind-filter");
+  function applyKindFilter() {
+    const inKind = n => !kindSel.size || kindSel.has(n.kind);
+    allNodes.forEach(n => {
+      const ok = n.type === "pub" ? inKind(n) : allEdges.some(e => e.active && e.source.id === n.id && inKind(e.target));
+      nodeGroups[n.id].g.classList.toggle("fora", !ok);
+    });
+    linkEls.forEach(l => l.el.classList.toggle("fora", !inKind(l.edge.target)));
+    kindBox.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.kind ? kindSel.has(b.dataset.kind) : !kindSel.size));
+  }
+  kindBox.innerHTML = `<span>Mostrar:</span><button type="button" class="kind-btn" data-kind="">Todos</button>` +
+    Object.keys(KINDS).filter(k => pubs.some(p => p.kind === k)).map(k =>
+      `<button type="button" class="kind-btn" data-kind="${k}"><span class="color-dot" style="background:${KINDS[k].color}"></span>${KINDS[k].label}</button>`).join("");
+  kindBox.addEventListener("click", ev => {
+    const b = ev.target.closest("button"); if (!b) return;
+    const k = b.dataset.kind;
+    if (!k) kindSel.clear(); else if (kindSel.has(k)) kindSel.delete(k); else kindSel.add(k);
+    applyKindFilter();
+  });
 
   function applyYearFilter(maxYear) {
     allNodes.forEach(n => { if (n.type === "pub") n.active = (maxYear === "all" || n.year <= parseInt(maxYear)); });
@@ -566,6 +602,7 @@
     allEdges.forEach(e => { e.active = e.source.active && e.target.active; });
     allNodes.forEach(n => { nodeGroups[n.id].g.style.display = n.active ? "" : "none"; });
     linkEls.forEach(l  => { l.el.style.display = l.edge.active ? "" : "none"; });
+    applyKindFilter();
     running = true; frameCount = 0; tick();
   }
 
