@@ -16,12 +16,15 @@ let ant=-1;livros.forEach(l=>{let c=l.h%CORES.length;if(c===ant)c=(c+5)%CORES.le
 const conta=n=>livros.filter(l=>l.assunto===n).length;
 const nomes=[...new Set(livros.map(l=>l.assunto))].sort((a,b)=>conta(b)-conta(a));
 
+function isbn10(s){if(s.length===10)return s;const b=s.slice(3,12);let t=0;for(let i=0;i<9;i++)t+=(10-i)*b[i];const d=(11-t%11)%11;return b+(d===10?'X':d)}
 function chip(txt,n,v){const b=$('button','area',txt);b.append($('sup','',n));b.setAttribute('aria-pressed',area===v);
   b.onclick=()=>{area=v;aberto=null;desenha()};return b}
 function capa(l){const c=$('span','capa');c.style.cssText=`background:${l.cor[0]};color:${l.cor[1]}`;
   c.append($('span','capa-t',l.titulo),$('span','capa-a',curtoA(l.autor)));c.style.setProperty('--faixa',l.cor[2]);
-  if(l.capa||l.isbn){const i=new Image();i.alt='';i.onload=()=>{if(i.naturalWidth>20)c.append(i)};
-    i.src=l.capa||`https://covers.openlibrary.org/b/isbn/${l.isbn}-L.jpg?default=false`}
+  // Capa: foto própria, depois Amazon e Open Library pelo ISBN. Imagem ausente vem com 1 pixel.
+  const fontes=l.capa?[l.capa]:l.isbn?[`https://images-na.ssl-images-amazon.com/images/P/${isbn10(l.isbn)}.01.L.jpg`,`https://covers.openlibrary.org/b/isbn/${l.isbn}-L.jpg?default=false`]:[];
+  const tenta=()=>{const u=fontes.shift();if(!u)return;const i=new Image();i.alt='';i.referrerPolicy='no-referrer';
+    i.onload=()=>i.naturalWidth>20?c.append(i):tenta();i.onerror=tenta;i.src=u};tenta();
   return c}
 function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.titulo} · ${curtoA(l.autor)}`;b.setAttribute('aria-label',b.title);
   const ab=aberto===l.id;b.setAttribute('aria-expanded',ab);
