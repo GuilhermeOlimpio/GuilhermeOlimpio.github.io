@@ -49,7 +49,7 @@
     .course-list li a.pub-link { color: var(--preto); font-size: 0.88rem; }
     .course-list details p { margin: 0.4rem 0; }
 
-    #network { margin-top: 1rem; border: 1px solid var(--linha); border-radius: 0; overflow: hidden; background: var(--creme-2); user-select: none; }
+    #network { margin-top: 1rem; border: 1px solid var(--linha); border-radius: 0; overflow: hidden; background: var(--fundo-2); user-select: none; }
     #net-svg { display: block; width: 100%; cursor: grab; }
     #net-svg.grabbing { cursor: grabbing; }
     .net-link { stroke: var(--linha); stroke-width: 1.5; transition: stroke 0.15s, stroke-width 0.15s, opacity 0.15s; }
@@ -62,25 +62,25 @@
 
     #net-controls { display: flex; flex-wrap: wrap; gap: 0.7rem 1.2rem; align-items: center; margin-bottom: 0.8rem; font-size: 0.88rem; }
     #net-controls label { color: var(--texto-2); }
-    #net-controls select { font-size: 0.88rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.2rem 0.5rem; background: var(--creme); cursor: pointer; color: var(--preto); }
+    #net-controls select { font-size: 0.88rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.2rem 0.5rem; background: var(--fundo); cursor: pointer; color: var(--preto); }
     #year-slider-row { display: flex; align-items: center; gap: 0.6rem; width: 100%; }
     #year-slider-row label { color: var(--texto-2); white-space: nowrap; }
     #year-display { font-weight: 500; color: var(--preto); min-width: 2.8rem; font-size: 0.88rem; }
     #filter-year { -webkit-appearance: none; appearance: none; flex: 1; height: 4px; border-radius: 2px; background: var(--linha); outline: none; cursor: pointer; accent-color: var(--preto); }
-    #filter-year::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--preto); cursor: pointer; border: 2px solid var(--creme); box-shadow: 0 0 0 1px var(--preto); }
-    #filter-year::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--preto); cursor: pointer; border: 2px solid var(--creme); }
-    #play-btn { font-size: 0.82rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.15rem 0.55rem; background: var(--creme); cursor: pointer; color: var(--preto); white-space: nowrap; }
+    #filter-year::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--preto); cursor: pointer; border: 2px solid var(--fundo); box-shadow: 0 0 0 1px var(--preto); }
+    #filter-year::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--preto); cursor: pointer; border: 2px solid var(--fundo); }
+    #play-btn { font-size: 0.82rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.15rem 0.55rem; background: var(--fundo); cursor: pointer; color: var(--preto); white-space: nowrap; }
     #play-btn:hover { border-color: var(--preto); color: var(--preto); }
     .color-key { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.82rem; color: var(--texto-2); margin-top: 0.4rem; align-items: center; }
     .color-key span { display: inline-flex; align-items: center; gap: 4px; }
     .color-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
-    #net-tooltip { position: fixed; background: var(--creme); border: 1px solid var(--linha); border-radius: 0; padding: 0.4rem 0.7rem; font-size: 0.82rem; color: var(--preto); pointer-events: none; max-width: 280px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); display: none; z-index: 100; line-height: 1.4; }
+    #net-tooltip { position: fixed; background: var(--fundo); border: 1px solid var(--linha); border-radius: 0; padding: 0.4rem 0.7rem; font-size: 0.82rem; color: var(--preto); pointer-events: none; max-width: 280px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); display: none; z-index: 100; line-height: 1.4; }
     #net-tooltip .tt-role { font-size: 0.72rem; color: var(--texto-3); display: block; margin-bottom: 2px; }
 
     #map { height: 420px; border: 1px solid var(--linha); border-radius: 0; margin-top: 1rem; }
     #map-controls { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; font-size: 0.88rem; margin-bottom: 0.6rem; }
     #map-controls label { color: var(--texto-2); }
-    #map-controls select { border: 1px solid var(--linha); border-radius: 3px; padding: 0.2rem 0.5rem; font-size: 0.88rem; background: var(--creme); color: var(--preto); }
+    #map-controls select { border: 1px solid var(--linha); border-radius: 3px; padding: 0.2rem 0.5rem; font-size: 0.88rem; background: var(--fundo); color: var(--preto); }
     .map-legend { display: flex; gap: 1rem; font-size: 0.82rem; color: var(--texto-2); margin-top: 0.5rem; flex-wrap: wrap; }
     .map-legend span { display: inline-flex; align-items: center; gap: 5px; }
     .legend-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
@@ -536,10 +536,10 @@
   allNodes.forEach(n => {
     const g = svgEl("g", { class: `net-node ${n.type}`, "data-id": n.id, style: "cursor:grab" });
     const circle = n.type === "pub"
-      ? svgEl("rect",   { x: -NODE_R, y: -NODE_R, width: NODE_R*2, height: NODE_R*2, stroke: "#fbf8f0", "stroke-width": "2", rx: "2" })
-      : svgEl("circle", { r: NODE_R, stroke: "#fbf8f0", "stroke-width": "2" });
+      ? svgEl("rect",   { x: -NODE_R, y: -NODE_R, width: NODE_R*2, height: NODE_R*2, stroke: "#fff", "stroke-width": "2", rx: "2" })
+      : svgEl("circle", { r: NODE_R, stroke: "#fff", "stroke-width": "2" });
     g.appendChild(circle);
-    const bg = svgEl("rect", { rx: "3", ry: "3", class: "net-label-bg", fill: "rgba(251,248,240,0.94)", "pointer-events": "none" });
+    const bg = svgEl("rect", { rx: "3", ry: "3", class: "net-label-bg", fill: "rgba(255,255,255,0.94)", "pointer-events": "none" });
     g.appendChild(bg);
     const txt = svgEl("text", { class: "net-label-txt", "font-size": "11", fill: "#000", "font-family": "system-ui, sans-serif", "pointer-events": "none" });
     txt.textContent = n.shortName;
@@ -913,7 +913,7 @@
   function makeIcon(color) {
     return L.divIcon({
       className: "",
-      html: `<div style="width:14px;height:14px;border-radius:50%;background:${color};border:2px solid #fbf8f0;box-shadow:0 0 0 1px ${color}"></div>`,
+      html: `<div style="width:14px;height:14px;border-radius:50%;background:${color};border:2px solid #fff;box-shadow:0 0 0 1px ${color}"></div>`,
       iconSize: [14, 14],
       iconAnchor: [7, 7],
       popupAnchor: [0, -10]
@@ -936,7 +936,7 @@
         const n  = cluster.getChildCount();
         return L.divIcon({
           className: "",
-          html: `<div style="width:32px;height:32px;border-radius:50%;background:${bg};border:2px solid #fbf8f0;box-shadow:0 0 0 1.5px ${bg};display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;font-family:system-ui">${n}</div>`,
+          html: `<div style="width:32px;height:32px;border-radius:50%;background:${bg};border:2px solid #fff;box-shadow:0 0 0 1.5px ${bg};display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;font-family:system-ui">${n}</div>`,
           iconSize: [32, 32],
           iconAnchor: [16, 16]
         });
