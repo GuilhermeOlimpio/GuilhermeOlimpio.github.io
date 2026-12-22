@@ -1,0 +1,14 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "grifos": {
+      "$post": {
+        ".read": "$post.matches(/^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+$/)",
+        "$frase": {
+          ".write": "$post.matches(/^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+$/) && $post.length < 80 && $frase.matches(/^[a-z0-9]{4,16}$/) && newData.isNumber() && newData.val() >= 0 && ((!data.exists() && newData.val() == 1) || (data.exists() && (newData.val() == data.val() + 1 || newData.val() == data.val() - 1)))"
+        }
+      }
+    }
+  }
+}
