@@ -1,0 +1,160 @@
+[
+ {
+  "titulo": "Peter Camenzind",
+  "autor": "Hermann Hesse",
+  "assunto": "Literatura",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556923604",
+  "ano": 2022,
+  "paginas": 168,
+  "altura": 21
+ },
+ {
+  "titulo": "Vale do Paraíba: política & sociedade",
+  "autor": "Gabriel Chalita e vários autores",
+  "assunto": "Sociologia",
+  "editora": "Vale Livros",
+  "idioma": "português",
+  "isbn": "8572650229",
+  "ano": 1993,
+  "paginas": 157,
+  "altura": 21
+ },
+ {
+  "titulo": "Mitologia da mineiridade: o imaginário mineiro na vida política e cultural do Brasil",
+  "autor": "Maria Arminda do Nascimento Arruda",
+  "assunto": "Sociologia",
+  "editora": "Brasiliense",
+  "idioma": "português",
+  "isbn": "8511080716",
+  "ano": 1990,
+  "paginas": 379,
+  "altura": 21
+ },
+ {
+  "titulo": "Dicionário breve de sociologia",
+  "autor": "Jorge Pité",
+  "assunto": "Sociologia",
+  "editora": "Editorial Presença",
+  "idioma": "português",
+  "isbn": "9722322141",
+  "ano": 1997,
+  "paginas": 162,
+  "altura": 21
+ },
+ {
+  "titulo": "Modernização urbana na belle époque paulista",
+  "autor": "Fransergio Follis",
+  "assunto": "História",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "8571395403",
+  "ano": 2003,
+  "paginas": 151,
+  "altura": 21
+ },
+ {
+  "titulo": "O que é sociologia",
+  "autor": "Carlos Benedito Martins",
+  "assunto": "Sociologia",
+  "editora": "Brasiliense",
+  "idioma": "português",
+  "isbn": "9788511010572",
+  "ano": 1997
+ },
+ {
+  "titulo": "Em defesa da sociologia: ensaios, interpretações e tréplicas",
+  "autor": "Anthony Giddens",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788571393639",
+  "ano": 2001
+ },
+ {
+  "titulo": "Política, sociologia e teoria social: encontros com o pensamento social clássico e contemporâneo",
+  "autor": "Anthony Giddens",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788571391772",
+  "ano": 1998,
+  "paginas": 336
+ },
+ {
+  "titulo": "Conceitos essenciais da sociologia",
+  "autor": "Anthony Giddens e Philip W. Sutton",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788539306206"
+ },
+ {
+  "titulo": "Teoria social: vinte lições introdutórias",
+  "autor": "Hans Joas e Wolfgang Knöbl",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532653901"
+ },
+ {
+  "titulo": "Teoria social contemporânea",
+  "autor": "Frédéric Vandenberghe e Alexandre de Paiva Rio Camargo",
+  "assunto": "Sociologia",
+  "editora": "Editora FGV",
+  "idioma": "português",
+  "isbn": "9786556522425",
+  "ano": 2023,
+  "paginas": 300,
+  "altura": 23
+ },
+ {
+  "titulo": "Problemas centrais em teoria social: ação, estrutura e contradição na análise sociológica",
+  "autor": "Anthony Giddens",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532657688"
+ },
+ {
+  "titulo": "Teoria social realista: um diálogo franco-britânico",
+  "autor": "Frédéric Vandenberghe",
+  "assunto": "Sociologia",
+  "editora": "Editora UFMG",
+  "idioma": "português",
+  "isbn": "9788570418098"
+ },
+ {
+  "titulo": "Teoria social, verdade e transformação: ensaios de crítica ontológica",
+  "autor": "Mario Duayer",
+  "assunto": "Sociologia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9786557173190",
+  "ano": 2023,
+  "paginas": 235,
+  "altura": 16
+ },
+ {
+  "titulo": "Teoria sociológica contemporânea: autores e perspectivas",
+  "autor": "Carlos Eduardo Sell e Carlos Benedito Martins",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557135099",
+  "ano": 2022,
+  "paginas": 573
+ },
+ {
+  "titulo": "Existe teoria social no Brasil? conceitos e debates contemporâneos",
+  "autor": "Renato Ortiz, Fabrício Maciel, Roberto Dutra, Sérgio Tavolaro, Simone Gomes, João Marcelo Maia, Marcelo Neves, Mariana Ferreira, Fabrício Neves, Letícia Cesarino, Marcos Nobre, Edemilson Paraná, Ana Paula Perrota, Fábio Mota, Gabriel Peters, Alexandre Werneck, Diogo Silva Corrêa, Léo Peixoto e Renan Springer",
+  "assunto": "Sociologia",
+  "editora": "Editora Telha",
+  "idioma": "português",
+  "isbn": "9786554124607",
+  "ano": 2024,
+  "paginas": 372,
+  "altura": 23
+ }
+]
