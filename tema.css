@@ -23,8 +23,15 @@ header p { margin: 0.35rem 0 0; color: var(--texto-2); }
 .header-foto { grid-column: 2; grid-row: 1 / span 2; }
 .header-foto img { display: block; width: 130px; height: 165px; object-fit: cover; }
 nav { grid-column: 1; grid-row: 2; margin-top: 1.2rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1.05rem; }
-nav a { text-decoration: none; border-bottom: 2px solid transparent; }
+nav a { font-weight: 700; text-decoration: none; border-bottom: 2px solid transparent; }
 nav a:hover, nav a.active { border-bottom-color: var(--preto); }
+
+/* Tags dos posts */
+.post-category { background: var(--creme-2); color: var(--preto); }
+.cat-pesquisa { background: #dce8fb; color: #0b4a94; }
+.cat-resenha  { background: #fbdcdc; color: #b01e1e; }
+.cat-tutorial { background: #dcf0de; color: #1f6b25; }
+.cat-ensaio   { background: #ffe6c4; color: #a13f00; }
 
 @media (max-width: 600px) {
   header { margin: 1.6rem auto 2rem; column-gap: 1rem; align-items: start; }
