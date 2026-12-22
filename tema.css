@@ -1,0 +1,36 @@
+/* Tema do site: cores, fontes e cabeçalho, comuns a todas as páginas. */
+:root {
+  --preto: #000;
+  --creme: #fbf8f0;
+  --creme-2: #f3eee1;   /* fundos de caixas */
+  --linha: #d9d2c2;     /* bordas finas */
+  --texto-2: #45413a;   /* texto secundário */
+  --texto-3: #6b665c;   /* datas e legendas */
+  --fonte: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --fonte-leitura: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+}
+body { font-family: var(--fonte); margin: 0; padding: 0; color: var(--preto); background: var(--creme); line-height: 1.6; }
+::selection { background: var(--preto); color: var(--creme); }
+a { color: var(--preto); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--preto); outline-offset: 3px; }
+
+header { max-width: 800px; margin: 2.6rem auto 2.6rem; padding: 0 1rem; display: grid; grid-template-columns: 1fr auto; column-gap: 1.5rem; align-items: end; }
+.header-id { grid-column: 1; grid-row: 1; }
+header h1 { margin: 0; font-size: 1.95rem; line-height: 1.25; }
+header h1 a { color: inherit; text-decoration: none; }
+header p { margin: 0.35rem 0 0; color: var(--texto-2); }
+.header-foto { grid-column: 2; grid-row: 1 / span 2; }
+.header-foto img { display: block; width: 130px; height: 165px; object-fit: cover; }
+nav { grid-column: 1; grid-row: 2; margin-top: 1.2rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1.05rem; }
+nav a { text-decoration: none; border-bottom: 2px solid transparent; }
+nav a:hover, nav a.active { border-bottom-color: var(--preto); }
+
+@media (max-width: 600px) {
+  header { margin: 1.6rem auto 2rem; column-gap: 1rem; align-items: start; }
+  header h1 { font-size: 1.5rem; }
+  header p { font-size: 0.93rem; }
+  .header-foto { grid-row: 1; }
+  .header-foto img { width: 88px; height: 112px; }
+  nav { grid-column: 1 / -1; }
+}

@@ -9,36 +9,29 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <title>Guilherme Olímpio Fagundes</title>
+  <link rel="stylesheet" href="tema.css" />
   <style>
-    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif; margin: 0; padding: 0; color: #222; background: #fff; line-height: 1.6; }
-    .profile-photo { width: 120px; border-radius: 4px; margin-bottom: 1rem; }
-    header { max-width: 800px; margin: 3rem auto 2rem; padding: 0 1rem; }
-    header h1 { margin-bottom: 0.2rem; }
-    header p  { margin-top: 0; color: #555; }
-    nav { margin-top: 1rem; }
-    nav a { margin-right: 1rem; text-decoration: none; color: #0055aa; }
-    nav a:hover { text-decoration: underline; }
     main { max-width: 800px; margin: 0 auto; padding: 0 1rem; }
     section { margin-bottom: 3rem; }
     h2 { margin-bottom: 0.5rem; }
-    footer { max-width: 800px; margin: 4rem auto 2rem; padding: 0 1rem; font-size: 0.9rem; color: #666; }
+    footer { max-width: 800px; margin: 4rem auto 2rem; padding: 0 1rem; font-size: 0.9rem; color: var(--texto-2); }
 
     .tabs { margin-bottom: 1rem; display: flex; flex-wrap: wrap; gap: 0; }
-    .tab-button { background: none; border: none; font-size: 1rem; margin-right: 1.2rem; padding: 0.3rem 0; cursor: pointer; color: #0055aa; }
-    .tab-button.active { border-bottom: 2px solid #0055aa; font-weight: 500; }
+    .tab-button { background: none; border: none; border-bottom: 2px solid transparent; font-family: inherit; font-size: 1rem; margin-right: 1.2rem; padding: 0.3rem 0; cursor: pointer; color: var(--texto-3); }
+    .tab-button:hover { color: var(--preto); }
+    .tab-button.active { border-bottom-color: var(--preto); color: var(--preto); font-weight: 600; }
     .tab-content { display: none; }
     .tab-content.active { display: block; }
 
     .pub-list { list-style: none; padding: 0; margin: 0; }
     .pub-list li { margin-bottom: 1.1rem; font-size: 0.97rem; line-height: 1.65; }
-    .pub-list li a.pub-link { margin-left: 0.4rem; color: #0055aa; text-decoration: none; font-size: 0.88rem; white-space: nowrap; }
-    .pub-list li a.pub-link:hover { text-decoration: underline; }
-    .pub-empty { color: #888; font-size: 0.95rem; }
+    .pub-list li a.pub-link { margin-left: 0.4rem; color: var(--preto); font-size: 0.88rem; white-space: nowrap; }
+    .pub-empty { color: var(--texto-3); font-size: 0.95rem; }
 
     .course-list { list-style: none; padding: 0; margin: 0; }
-    .course-list li { margin-bottom: 0.9rem; font-size: 0.97rem; line-height: 1.6; border-left: 2px solid #e0e0e0; padding-left: 0.9rem; }
+    .course-list li { margin-bottom: 0.9rem; font-size: 0.97rem; line-height: 1.6; border-left: 2px solid var(--linha); padding-left: 0.9rem; }
     .course-list li strong { display: block; }
-    .course-list li span { color: #555; font-size: 0.9rem; display: block; }
+    .course-list li span { color: var(--texto-2); font-size: 0.9rem; display: block; }
 
     /* Tipos de publicação: use <li class="pub-item" data-kind="artigo"> e a etiqueta <span class="pub-kind"> */
     .pub-item { border-left: 3px solid var(--kind, #888); padding-left: 0.9rem; }
@@ -51,16 +44,16 @@
     [data-kind="resenha"] { --kind: #5d4037; }
     [data-kind="livro"] { --kind: #37474f; }
 
-    .course-list details { font-size: 0.9rem; color: #444; margin-top: 0.2rem; }
-    .course-list summary { cursor: pointer; color: #0055aa; }
-    .course-list li a.pub-link { color: #0055aa; text-decoration: none; font-size: 0.88rem; }
+    .course-list details { font-size: 0.9rem; color: var(--texto-2); margin-top: 0.2rem; }
+    .course-list summary { cursor: pointer; color: var(--preto); }
+    .course-list li a.pub-link { color: var(--preto); font-size: 0.88rem; }
     .course-list details p { margin: 0.4rem 0; }
 
-    #network { margin-top: 1rem; border: 1px solid #ddd; border-radius: 4px; overflow: hidden; background: #fafafa; user-select: none; }
+    #network { margin-top: 1rem; border: 1px solid var(--linha); border-radius: 0; overflow: hidden; background: var(--creme-2); user-select: none; }
     #net-svg { display: block; width: 100%; cursor: grab; }
     #net-svg.grabbing { cursor: grabbing; }
-    .net-link { stroke: #ddd; stroke-width: 1.5; transition: stroke 0.15s, stroke-width 0.15s, opacity 0.15s; }
-    .net-link.highlighted { stroke: #0055aa; stroke-width: 2.5; }
+    .net-link { stroke: var(--linha); stroke-width: 1.5; transition: stroke 0.15s, stroke-width 0.15s, opacity 0.15s; }
+    .net-link.highlighted { stroke: var(--preto); stroke-width: 2.5; }
     .net-link.dimmed { opacity: 0.08; }
     .net-label-bg  { display: none; }
     .net-label-txt { display: none; }
@@ -68,37 +61,40 @@
     .net-node.hovered .net-label-txt { display: block; }
 
     #net-controls { display: flex; flex-wrap: wrap; gap: 0.7rem 1.2rem; align-items: center; margin-bottom: 0.8rem; font-size: 0.88rem; }
-    #net-controls label { color: #444; }
-    #net-controls select { font-size: 0.88rem; border: 1px solid #ccc; border-radius: 3px; padding: 0.2rem 0.5rem; background: #fff; cursor: pointer; color: #222; }
+    #net-controls label { color: var(--texto-2); }
+    #net-controls select { font-size: 0.88rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.2rem 0.5rem; background: var(--creme); cursor: pointer; color: var(--preto); }
     #year-slider-row { display: flex; align-items: center; gap: 0.6rem; width: 100%; }
-    #year-slider-row label { color: #444; white-space: nowrap; }
-    #year-display { font-weight: 500; color: #0055aa; min-width: 2.8rem; font-size: 0.88rem; }
-    #filter-year { -webkit-appearance: none; appearance: none; flex: 1; height: 4px; border-radius: 2px; background: #ddd; outline: none; cursor: pointer; accent-color: #0055aa; }
-    #filter-year::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: #0055aa; cursor: pointer; border: 2px solid #fff; box-shadow: 0 0 0 1px #0055aa; }
-    #filter-year::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #0055aa; cursor: pointer; border: 2px solid #fff; }
-    #play-btn { font-size: 0.82rem; border: 1px solid #ccc; border-radius: 3px; padding: 0.15rem 0.55rem; background: #fff; cursor: pointer; color: #222; white-space: nowrap; }
-    #play-btn:hover { border-color: #0055aa; color: #0055aa; }
-    .color-key { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.82rem; color: #555; margin-top: 0.4rem; align-items: center; }
+    #year-slider-row label { color: var(--texto-2); white-space: nowrap; }
+    #year-display { font-weight: 500; color: var(--preto); min-width: 2.8rem; font-size: 0.88rem; }
+    #filter-year { -webkit-appearance: none; appearance: none; flex: 1; height: 4px; border-radius: 2px; background: var(--linha); outline: none; cursor: pointer; accent-color: var(--preto); }
+    #filter-year::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--preto); cursor: pointer; border: 2px solid var(--creme); box-shadow: 0 0 0 1px var(--preto); }
+    #filter-year::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--preto); cursor: pointer; border: 2px solid var(--creme); }
+    #play-btn { font-size: 0.82rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.15rem 0.55rem; background: var(--creme); cursor: pointer; color: var(--preto); white-space: nowrap; }
+    #play-btn:hover { border-color: var(--preto); color: var(--preto); }
+    .color-key { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.82rem; color: var(--texto-2); margin-top: 0.4rem; align-items: center; }
     .color-key span { display: inline-flex; align-items: center; gap: 4px; }
     .color-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
-    #net-tooltip { position: fixed; background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 0.4rem 0.7rem; font-size: 0.82rem; color: #222; pointer-events: none; max-width: 280px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); display: none; z-index: 100; line-height: 1.4; }
-    #net-tooltip .tt-role { font-size: 0.72rem; color: #888; display: block; margin-bottom: 2px; }
+    #net-tooltip { position: fixed; background: var(--creme); border: 1px solid var(--linha); border-radius: 0; padding: 0.4rem 0.7rem; font-size: 0.82rem; color: var(--preto); pointer-events: none; max-width: 280px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); display: none; z-index: 100; line-height: 1.4; }
+    #net-tooltip .tt-role { font-size: 0.72rem; color: var(--texto-3); display: block; margin-bottom: 2px; }
 
-    #map { height: 420px; border: 1px solid #ddd; border-radius: 4px; margin-top: 1rem; }
+    #map { height: 420px; border: 1px solid var(--linha); border-radius: 0; margin-top: 1rem; }
     #map-controls { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; font-size: 0.88rem; margin-bottom: 0.6rem; }
-    #map-controls label { color: #444; }
-    #map-controls select { border: 1px solid #ccc; border-radius: 3px; padding: 0.2rem 0.5rem; font-size: 0.88rem; background: #fff; color: #222; }
-    .map-legend { display: flex; gap: 1rem; font-size: 0.82rem; color: #555; margin-top: 0.5rem; flex-wrap: wrap; }
+    #map-controls label { color: var(--texto-2); }
+    #map-controls select { border: 1px solid var(--linha); border-radius: 3px; padding: 0.2rem 0.5rem; font-size: 0.88rem; background: var(--creme); color: var(--preto); }
+    .map-legend { display: flex; gap: 1rem; font-size: 0.82rem; color: var(--texto-2); margin-top: 0.5rem; flex-wrap: wrap; }
     .map-legend span { display: inline-flex; align-items: center; gap: 5px; }
     .legend-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+      .leaflet-tile-pane { filter: grayscale(1) contrast(1.05); }
   </style>
 </head>
 <body>
 
 <header>
-  <img src="assets/images/profile.JPG" alt="Guilherme Olímpio Fagundes" class="profile-photo" />
-  <h1>Guilherme Olímpio Fagundes</h1>
-  <p>Doutorando pelo Programa de Pós-Graduação em Sociologia da Universidade de São Paulo<br />Mestre em Sociologia (2026)</p>
+  <div class="header-id">
+    <h1>Guilherme Olímpio Fagundes</h1>
+    <p>Doutorando em Sociologia, Universidade de São Paulo<br />Mestre em Sociologia (2026)</p>
+  </div>
+  <div class="header-foto"><img src="assets/images/perfil-pb.jpg" alt="Retrato de Guilherme Olímpio Fagundes" width="130" height="165" /></div>
   <nav>
     <a href="#about">Sobre</a>
     <a href="blog.html">Blog</a>
@@ -299,7 +295,7 @@
       </select>
     </div>
     <div class="color-key" id="color-key">
-      <span><span class="color-dot" style="background:#0055aa"></span> Autores</span>
+      <span><span class="color-dot" style="background:#000"></span> Autores</span>
       <span><span class="color-dot" style="background:#888;border-radius:2px"></span> Publicações</span>
     </div>
     <p style="font-size:0.85rem;color:#777;margin:0.4rem 0 0;">Passe o cursor sobre um nó para ver o nome. Arraste para reorganizar.</p>
@@ -375,7 +371,7 @@
       <select id="event-type"><option value="all">Todos</option></select>
     </div>
     <div class="map-legend">
-      <span><span class="legend-dot" style="background:#0055aa"></span> Conferência</span>
+      <span><span class="legend-dot" style="background:#000"></span> Conferência</span>
       <span><span class="legend-dot" style="background:#2e7d32"></span> Oficina</span>
       <span><span class="legend-dot" style="background:#c62828"></span> Apresentação</span>
       <span><span class="legend-dot" style="background:#7b1fa2"></span> Debate</span>
@@ -498,12 +494,12 @@
     livro: { label: "Livro", color: "#37474f" }
   };
   const COLOR = {
-    type:   { person: "#0055aa", pub: "#888" },
-    gender: { m: "#0055aa", f: "#c2185b", "?": "#888", pub: "#ccc" }
+    type:   { person: "#000", pub: "#888" },
+    gender: { m: "#000", f: "#c2185b", "?": "#888", pub: "#ccc" }
   };
   const KEY_LABELS = {
-    type:   [ { color: "#0055aa", label: "Autores",     shape: "circle" }, ...Object.keys(KINDS).filter(k => pubs.some(p => p.kind === k)).map(k => ({ color: KINDS[k].color, label: KINDS[k].label, shape: "square" })) ],
-    gender: [ { color: "#0055aa", label: "Masculino",   shape: "circle" }, { color: "#c2185b", label: "Feminino",    shape: "circle" }, { color: "#ccc", label: "Publicações", shape: "square" } ]
+    type:   [ { color: "#000", label: "Autores",     shape: "circle" }, ...Object.keys(KINDS).filter(k => pubs.some(p => p.kind === k)).map(k => ({ color: KINDS[k].color, label: KINDS[k].label, shape: "square" })) ],
+    gender: [ { color: "#000", label: "Masculino",   shape: "circle" }, { color: "#c2185b", label: "Feminino",    shape: "circle" }, { color: "#ccc", label: "Publicações", shape: "square" } ]
   };
 
   const W = 700, H = 500, NS = "http://www.w3.org/2000/svg";
@@ -540,12 +536,12 @@
   allNodes.forEach(n => {
     const g = svgEl("g", { class: `net-node ${n.type}`, "data-id": n.id, style: "cursor:grab" });
     const circle = n.type === "pub"
-      ? svgEl("rect",   { x: -NODE_R, y: -NODE_R, width: NODE_R*2, height: NODE_R*2, stroke: "#fff", "stroke-width": "2", rx: "2" })
-      : svgEl("circle", { r: NODE_R, stroke: "#fff", "stroke-width": "2" });
+      ? svgEl("rect",   { x: -NODE_R, y: -NODE_R, width: NODE_R*2, height: NODE_R*2, stroke: "#fbf8f0", "stroke-width": "2", rx: "2" })
+      : svgEl("circle", { r: NODE_R, stroke: "#fbf8f0", "stroke-width": "2" });
     g.appendChild(circle);
-    const bg = svgEl("rect", { rx: "3", ry: "3", class: "net-label-bg", fill: "rgba(255,255,255,0.92)", "pointer-events": "none" });
+    const bg = svgEl("rect", { rx: "3", ry: "3", class: "net-label-bg", fill: "rgba(251,248,240,0.94)", "pointer-events": "none" });
     g.appendChild(bg);
-    const txt = svgEl("text", { class: "net-label-txt", "font-size": "11", fill: "#222", "font-family": "system-ui, sans-serif", "pointer-events": "none" });
+    const txt = svgEl("text", { class: "net-label-txt", "font-size": "11", fill: "#000", "font-family": "system-ui, sans-serif", "pointer-events": "none" });
     txt.textContent = n.shortName;
     g.appendChild(txt);
     nodeLayer.appendChild(g);
@@ -895,7 +891,7 @@
   },
 ];
 
-  const COLORS = { "conferência": "#0055aa", "oficina": "#2e7d32", "apresentação": "#c62828", "debate": "#7b1fa2" };
+  const COLORS = { "conferência": "#000", "oficina": "#2e7d32", "apresentação": "#c62828", "debate": "#7b1fa2" };
 
   const map = L.map("map").setView([20, 10], 2);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -917,7 +913,7 @@
   function makeIcon(color) {
     return L.divIcon({
       className: "",
-      html: `<div style="width:14px;height:14px;border-radius:50%;background:${color};border:2px solid #fff;box-shadow:0 0 0 1px ${color}40"></div>`,
+      html: `<div style="width:14px;height:14px;border-radius:50%;background:${color};border:2px solid #fbf8f0;box-shadow:0 0 0 1px ${color}"></div>`,
       iconSize: [14, 14],
       iconAnchor: [7, 7],
       popupAnchor: [0, -10]
@@ -940,7 +936,7 @@
         const n  = cluster.getChildCount();
         return L.divIcon({
           className: "",
-          html: `<div style="width:32px;height:32px;border-radius:50%;background:${bg};border:2px solid #fff;box-shadow:0 0 0 1.5px ${bg};display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;font-family:system-ui">${n}</div>`,
+          html: `<div style="width:32px;height:32px;border-radius:50%;background:${bg};border:2px solid #fbf8f0;box-shadow:0 0 0 1.5px ${bg};display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;font-family:system-ui">${n}</div>`,
           iconSize: [32, 32],
           iconAnchor: [16, 16]
         });
