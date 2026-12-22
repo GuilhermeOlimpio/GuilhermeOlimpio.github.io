@@ -90,6 +90,12 @@
     .color-key span { display: inline-flex; align-items: center; gap: 4px; }
     .color-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
     #net-tooltip { position: fixed; background: #fff; border: 1px solid #000; border-radius: 0; padding: 0.4rem 0.7rem; font-size: 0.88rem; color: #000; pointer-events: none; box-sizing: border-box; max-width: 300px; box-shadow: 0 2px 10px rgba(0,0,0,0.18); display: none; z-index: 100; line-height: 1.4; }
+    #net-tooltip.travada { pointer-events: auto; border-width: 2px; }
+    #net-tooltip a { color: #000; }
+    #net-tooltip ul { margin: 4px 0 0 14px; padding: 0; font-size: 0.82rem; }
+    #net-tooltip .tt-acao { display: block; margin-top: 0.45rem; font-size: 0.82rem; }
+    #net-tooltip span.tt-acao { color: var(--texto-3); }
+    #net-tooltip a.tt-acao { font-weight: 700; }
     #net-tooltip .tt-role { font-size: 0.72rem; color: var(--texto-3); display: block; margin-bottom: 2px; }
 
     #map { height: 420px; border: 1px solid var(--linha); border-radius: 0; margin-top: 1rem; }
@@ -311,7 +317,7 @@
     </div>
     <div id="kind-filter" role="group" aria-label="Filtrar por tipo de publicação"></div>
     <div class="color-key" id="color-key"></div>
-    <p style="font-size:0.85rem;color:#777;margin:0.4rem 0 0;">Passe o cursor sobre um nó para ver o nome. Arraste para reorganizar. Escolha um ou mais tipos para destacá-los; os demais ficam desfocados.</p>
+    <p style="font-size:0.85rem;color:#777;margin:0.4rem 0 0;">Passe o cursor sobre um nó para ver o nome. Clique para fixar a caixa e, numa publicação, clique de novo para abri-la. Arraste para reorganizar. Escolha um ou mais tipos para destacá-los; os demais ficam desfocados.</p>
     <div id="network"><svg id="net-svg" xmlns="http://www.w3.org/2000/svg"></svg></div>
     <div id="net-tooltip"></div>
   </section>
@@ -457,21 +463,21 @@
     { id: "p29", name: "Milena de Oliveira Silva",         shortName: "Oliveira Silva", type: "person", gender: "f" },
   ];
   const pubs = [
-    { id: "pub1",  year: 2025, shortName: "Ensino médio… (2025)",      name: "Ensino médio para quê, para quem? (2025)",                                                         type: "pub", kind: "capitulo" },
-    { id: "pub2",  year: 2023, shortName: "Trabalho docente (2023)",    name: "Como o trabalho docente é experienciado na educação 4.0? (2023)",                                  type: "pub", kind: "artigo" },
-    { id: "pub3",  year: 2024, shortName: "Entrevista Paugam (2024)",   name: "Por uma sociologia do vínculo social: entrevista com Serge Paugam (2024)",                         type: "pub", kind: "entrevista" },
-    { id: "pub4",  year: 2024, shortName: "Vala de Perus (2024)",       name: "Vala de Perus como trauma cultural (2024)",                                                        type: "pub", kind: "artigo" },
-    { id: "pub5",  year: 2024, shortName: "Entrevista Burawoy (2024)",  name: "Novas perspectivas sobre W.E.B Du Bois e sociologia pública: conversa com Michael Burawoy (2024)", type: "pub", kind: "entrevista" },
-    { id: "pub6",  year: 2023, shortName: "Funcionalismo (2023)",       name: "Funcionalismo (2023)",                                                                             type: "pub", kind: "verbete" },
-    { id: "pub7",  year: 2023, shortName: "Entrevista Gisi (2023)",     name: "Entrevista com Bruna Gisi (2023)",                                                                 type: "pub", kind: "entrevista" },
-    { id: "pub8",  year: 2023, shortName: "Desindustrialização (2023)", name: "Onde está a imaginação sociológica para pensar a desindustrialização? (2023)",                     type: "pub", kind: "capitulo" },
-    { id: "pub9",  year: 2020, shortName: "Eduardo Galvão (2020)",      name: "Eduardo Galvão (2020)",                                                                            type: "pub", kind: "verbete" },
-    { id: "pub10", year: 2027, shortName: "Mobilidades em rede (2027)", name: "Mobilidades em rede: análise de redes e mobilities studies (2027)",                               type: "pub", kind: "capitulo" },
-    { id: "pub11", year: 2026, shortName: "Entrevista Mimi Sheller (2026)", name: "Ancoragens contemporâneas e rumos futuros dos estudos de mobilidades: Entrevista com Mimi Sheller (2026)",  type: "pub", kind: "entrevista" },
-    { id: "pub12", year: 2026, shortName: "Análise de correspondências múltiplas (2026)", name: "Análise de correspondências múltiplas (2026)",  type: "pub", kind: "verbete" },
-    { id: "pub13", year: 2026, shortName: "Paraisópolis (2026)", name: "De representações violentas a solidárias? Paraisópolis (pandêmica) segundo a imprensa paulistana (2026)", type: "pub", kind: "artigo" },
-    { id: "pub14", year: 2025, shortName: "Editorial Primeiros Estudos (2025)", name: "Métodos, ciência e desigualdades: Ares contemporâneos nas Ciências Sociais (2025)", type: "pub", kind: "apresentacao" },
-    { id: "pub15", year: 2025, shortName: "Dossiê Métodos em Ação (2025)", name: "Apresentação do I dossiê 'Métodos em Ação' (2025)", type: "pub", kind: "apresentacao" },
+    { id: "pub1",  year: 2025, shortName: "Ensino médio… (2025)",      name: "Ensino médio para quê, para quem? (2025)",                                                         type: "pub", kind: "capitulo", url: "https://doi.org/10.15448/1832.5" },
+    { id: "pub2",  year: 2023, shortName: "Trabalho docente (2023)",    name: "Como o trabalho docente é experienciado na educação 4.0? (2023)",                                  type: "pub", kind: "artigo", url: "https://periodicos.ufmg.br/index.php/revistatrespontos/article/view/49337/39592" },
+    { id: "pub3",  year: 2024, shortName: "Entrevista Paugam (2024)",   name: "Por uma sociologia do vínculo social: entrevista com Serge Paugam (2024)",                         type: "pub", kind: "entrevista", url: "https://doi.org/10.11606/issn.2237-2423.v10i2pe00115001" },
+    { id: "pub4",  year: 2024, shortName: "Vala de Perus (2024)",       name: "Vala de Perus como trauma cultural (2024)",                                                        type: "pub", kind: "artigo", url: "https://doi.org/10.15210/rps.v10i01.26868" },
+    { id: "pub5",  year: 2024, shortName: "Entrevista Burawoy (2024)",  name: "Novas perspectivas sobre W.E.B Du Bois e sociologia pública: conversa com Michael Burawoy (2024)", type: "pub", kind: "entrevista", url: "https://doi.org/10.11606/issn.2237-2423.v11ip00115002" },
+    { id: "pub6",  year: 2023, shortName: "Funcionalismo (2023)",       name: "Funcionalismo (2023)",                                                                             type: "pub", kind: "verbete", url: "http://ea.fflch.usp.br/correntes/funcionalismo" },
+    { id: "pub7",  year: 2023, shortName: "Entrevista Gisi (2023)",     name: "Entrevista com Bruna Gisi (2023)",                                                                 type: "pub", kind: "entrevista", url: "https://doi.org/10.11606/issn.2237-2423.v10i2pe00102301" },
+    { id: "pub8",  year: 2023, shortName: "Desindustrialização (2023)", name: "Onde está a imaginação sociológica para pensar a desindustrialização? (2023)",                     type: "pub", kind: "capitulo", url: "https://doi.org/10.11606/9788575064627" },
+    { id: "pub9",  year: 2020, shortName: "Eduardo Galvão (2020)",      name: "Eduardo Galvão (2020)",                                                                            type: "pub", kind: "verbete", url: "https://ea.fflch.usp.br/sites/ea.fflch.usp.br/files/inline-files/Eduardo%20Galva%CC%83o_0.pdf" },
+    { id: "pub10", year: 2027, shortName: "Mobilidades em rede (2027)", name: "Mobilidades em rede: análise de redes e mobilities studies (2027)",                               type: "pub", kind: "capitulo", url: "https://doi.org/10.5151/9786555505948-01" },
+    { id: "pub11", year: 2026, shortName: "Entrevista Mimi Sheller (2026)", name: "Ancoragens contemporâneas e rumos futuros dos estudos de mobilidades: Entrevista com Mimi Sheller (2026)",  type: "pub", kind: "entrevista", url: "" },
+    { id: "pub12", year: 2026, shortName: "Análise de correspondências múltiplas (2026)", name: "Análise de correspondências múltiplas (2026)",  type: "pub", kind: "verbete", url: "" },
+    { id: "pub13", year: 2026, shortName: "Paraisópolis (2026)", name: "De representações violentas a solidárias? Paraisópolis (pandêmica) segundo a imprensa paulistana (2026)", type: "pub", kind: "artigo", url: "https://revistas.fespsp.org.br/alabastro/issue/view/10" },
+    { id: "pub14", year: 2025, shortName: "Editorial Primeiros Estudos (2025)", name: "Métodos, ciência e desigualdades: Ares contemporâneos nas Ciências Sociais (2025)", type: "pub", kind: "apresentacao", url: "https://doi.org/10.11606/issn.2237-2423.v12i1pe00121001" },
+    { id: "pub15", year: 2025, shortName: "Dossiê Métodos em Ação (2025)", name: "Apresentação do I dossiê 'Métodos em Ação' (2025)", type: "pub", kind: "apresentacao", url: "https://doi.org/10.11606/issn.2237-2423.v12ipe00124001" },
   ];
   const edgeDefs = [
     { source: "p2",  target: "pub1"  }, { source: "p3",  target: "pub1"  },
@@ -520,6 +526,7 @@
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.style.height = H + "px";
   const tooltip = document.getElementById("net-tooltip");
+  let locked = null; // nó com a caixa fixada
 
   const allNodes = [...people, ...pubs].map((d, i) => {
     const angle = (i / (people.length + pubs.length)) * 2 * Math.PI;
@@ -547,7 +554,7 @@
 
   const nodeGroups = {};
   allNodes.forEach(n => {
-    const g = svgEl("g", { class: `net-node ${n.type}`, "data-id": n.id, style: "cursor:grab" });
+    const g = svgEl("g", { class: `net-node ${n.type}`, "data-id": n.id, style: "cursor:pointer" });
     const circle = n.type === "pub"
       ? svgEl("rect",   { x: -NODE_R, y: -NODE_R, width: NODE_R*2, height: NODE_R*2, stroke: "#fff", "stroke-width": "2", rx: "2" })
       : svgEl("circle", { r: NODE_R, stroke: "#fff", "stroke-width": "2" });
@@ -597,6 +604,7 @@
   });
 
   function applyYearFilter(maxYear) {
+    if (locked) unlock();
     allNodes.forEach(n => { if (n.type === "pub") n.active = (maxYear === "all" || n.year <= parseInt(maxYear)); });
     allNodes.forEach(n => { if (n.type === "person") n.active = allEdges.some(e => e.source.id === n.id && e.target.active); });
     allEdges.forEach(e => { e.active = e.source.active && e.target.active; });
@@ -661,6 +669,10 @@
     const w = tooltip.offsetWidth, h = tooltip.offsetHeight, W = document.documentElement.clientWidth, H = window.innerHeight;
     let x = e.clientX + 16, y = e.clientY - 10;
     if (x + w > W - 8) x = e.clientX - w - 16;
+    if (x < 8) { // tela estreita: abaixo ou acima do nó, sem cobri-lo
+      x = e.clientX - w / 2;
+      y = e.clientY + 18 + h > H - 8 ? e.clientY - h - 18 : e.clientY + 18;
+    }
     tooltip.style.left = Math.max(8, Math.min(x, W - w - 8)) + "px";
     tooltip.style.top  = Math.max(8, Math.min(y, H - h - 8)) + "px";
   }
@@ -684,19 +696,55 @@
 
   allNodes.forEach(n => {
     const { g } = nodeGroups[n.id];
-    g.addEventListener("mouseenter", evt => {
-      if (dragging) return;
-      g.classList.add("hovered"); positionLabel(n); highlight(n.id);
-      const list = (n.type === "person"
-        ? allEdges.filter(e => e.active && e.source.id === n.id).map(e => `<li>${e.target.shortName}</li>`)
-        : allEdges.filter(e => e.active && e.target.id === n.id).map(e => `<li>${e.source.name}</li>`)).join("");
-      showTT(evt, `<span class="tt-role">${n.type === "person" ? "Autor" : (KINDS[n.kind] ? KINDS[n.kind].label : "Publicação")}</span><strong>${n.name}</strong>` + (list ? `<ul style="margin:4px 0 0 14px;padding:0;font-size:0.78rem;">${list}</ul>` : ""));
-    });
-    g.addEventListener("mousemove", moveTT);
-    g.addEventListener("mouseleave", () => { g.classList.remove("hovered"); if (!dragging) hideTT(); });
+    g.addEventListener("mouseenter", evt => { if (dragging || locked) return; focusNode(n); showTT(evt, infoHTML(n)); });
+    g.addEventListener("mousemove", evt => { if (!locked) moveTT(evt); });
+    g.addEventListener("mouseleave", () => { if (!dragging && !locked) blurNode(n); });
   });
 
-  let dragging = null, dox = 0, doy = 0;
+  // ── Clique: fixa a caixa; segundo clique numa publicação abre o link ──
+  function focusNode(n) { nodeGroups[n.id].g.classList.add("hovered"); positionLabel(n); highlight(n.id); }
+  function blurNode(n)  { nodeGroups[n.id].g.classList.remove("hovered"); hideTT(); }
+  function infoHTML(n) {
+    const item = p => p.url && locked ? `<a href="${p.url}" target="_blank" rel="noopener">${p.shortName}</a>` : p.shortName;
+    const list = (n.type === "person"
+      ? allEdges.filter(e => e.active && e.source.id === n.id).map(e => `<li>${item(e.target)}</li>`)
+      : allEdges.filter(e => e.active && e.target.id === n.id).map(e => `<li>${e.source.name}</li>`)).join("");
+    let acao = "";
+    if (!locked) acao = `<span class="tt-acao">Clique para fixar</span>`;
+    else if (n.type === "pub") acao = n.url
+      ? `<a class="tt-acao" href="${n.url}" target="_blank" rel="noopener">Abrir publicação →</a>`
+      : `<span class="tt-acao">Ainda sem link</span>`;
+    return `<span class="tt-role">${n.type === "person" ? "Autor" : (KINDS[n.kind] ? KINDS[n.kind].label : "Publicação")}</span><strong>${n.name}</strong>` + (list ? `<ul>${list}</ul>` : "") + acao;
+  }
+  function placeLocked() {
+    const r = nodeGroups[locked.id].circle.getBoundingClientRect();
+    moveTT({ clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 });
+  }
+  function lock(n) {
+    unlock(); allNodes.forEach(m => nodeGroups[m.id].g.classList.remove("hovered")); hideTT();
+    locked = n; focusNode(n);
+    tooltip.classList.add("travada"); tooltip.innerHTML = infoHTML(n); tooltip.style.display = "block"; placeLocked();
+  }
+  function unlock() { if (!locked) return; const n = locked; locked = null; tooltip.classList.remove("travada"); blurNode(n); }
+  function clickNode(n) {
+    if (locked !== n) return lock(n);
+    if (n.type === "pub") { if (n.url) window.open(n.url, "_blank", "noopener"); }
+    else unlock();
+  }
+  function outside(e) { if (locked && !(e.target.closest && (e.target.closest(".net-node") || tooltip.contains(e.target)))) unlock(); }
+  document.addEventListener("mousedown", outside);
+  document.addEventListener("touchstart", outside, { passive: true });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") unlock(); });
+  window.addEventListener("scroll", () => { if (locked) placeLocked(); }, { passive: true });
+  window.addEventListener("resize", () => { if (locked) placeLocked(); });
+
+  let dragging = null, moved = false, downX = 0, downY = 0, dox = 0, doy = 0;
+  const pt = e => e.touches ? e.touches[0] : e;
+  function startMove(e) { // só conta como arraste depois de alguns pixels
+    if (moved) return true;
+    if (Math.hypot(pt(e).clientX - downX, pt(e).clientY - downY) < 5) return false;
+    moved = true; unlock(); hideTT(); svg.classList.add("grabbing"); return true;
+  }
   function svgPt(e) {
     const r = svg.getBoundingClientRect();
     const cx = e.touches ? e.touches[0].clientX : e.clientX;
@@ -705,13 +753,13 @@
   }
   allNodes.forEach(n => {
     const { g } = nodeGroups[n.id];
-    function onDown(e) { e.preventDefault(); dragging = n; n.pinned = true; const p = svgPt(e); dox = p.x - n.x; doy = p.y - n.y; svg.classList.add("grabbing"); hideTT(); }
+    function onDown(e) { e.preventDefault(); if (e.button) return; dragging = n; moved = false; downX = pt(e).clientX; downY = pt(e).clientY; n.pinned = true; const p = svgPt(e); dox = p.x - n.x; doy = p.y - n.y; }
     g.addEventListener("mousedown", onDown);
     g.addEventListener("touchstart", onDown, { passive: false });
   });
-  window.addEventListener("mousemove", e => { if (!dragging) return; const p = svgPt(e); dragging.x = p.x - dox; dragging.y = p.y - doy; dragging.vx = 0; dragging.vy = 0; render(); });
-  window.addEventListener("touchmove", e => { if (!dragging) return; e.preventDefault(); const p = svgPt(e); dragging.x = p.x - dox; dragging.y = p.y - doy; dragging.vx = 0; dragging.vy = 0; render(); }, { passive: false });
-  function releaseNode() { if (!dragging) return; dragging.pinned = false; dragging = null; svg.classList.remove("grabbing"); running = true; frameCount = 0; tick(); }
+  window.addEventListener("mousemove", e => { if (!dragging || !startMove(e)) return; const p = svgPt(e); dragging.x = p.x - dox; dragging.y = p.y - doy; dragging.vx = 0; dragging.vy = 0; render(); });
+  window.addEventListener("touchmove", e => { if (!dragging) return; e.preventDefault(); if (!startMove(e)) return; const p = svgPt(e); dragging.x = p.x - dox; dragging.y = p.y - doy; dragging.vx = 0; dragging.vy = 0; render(); }, { passive: false });
+  function releaseNode() { if (!dragging) return; const n = dragging; n.pinned = false; dragging = null; svg.classList.remove("grabbing"); if (!moved) return clickNode(n); nodeGroups[n.id].g.classList.remove("hovered"); running = true; frameCount = 0; tick(); }
   window.addEventListener("mouseup", releaseNode);
   window.addEventListener("touchend", releaseNode);
 
@@ -740,6 +788,7 @@
   function render() {
     linkEls.forEach(l => { l.el.setAttribute("x1", l.edge.source.x); l.el.setAttribute("y1", l.edge.source.y); l.el.setAttribute("x2", l.edge.target.x); l.el.setAttribute("y2", l.edge.target.y); });
     allNodes.forEach(n => nodeGroups[n.id].g.setAttribute("transform", `translate(${n.x},${n.y})`));
+    if (locked) placeLocked();
   }
   function tick() { if (!running) return; const v = forceStep(); render(); frameCount++; if (v > 0.08 || frameCount < 280) requestAnimationFrame(tick); else running = false; }
   tick();
