@@ -40,6 +40,21 @@
     .course-list li strong { display: block; }
     .course-list li span { color: #555; font-size: 0.9rem; display: block; }
 
+    /* Tipos de publicação: use <li class="pub-item" data-kind="artigo"> e a etiqueta <span class="pub-kind"> */
+    .pub-item { border-left: 3px solid var(--kind, #888); padding-left: 0.9rem; }
+    .pub-kind { display: block; color: var(--kind, #888); font-size: 0.78rem; font-weight: 600; line-height: 1.5; }
+    [data-kind="artigo"] { --kind: #b45309; }
+    [data-kind="capitulo"] { --kind: #2e7d32; }
+    [data-kind="entrevista"] { --kind: #7b1fa2; }
+    [data-kind="verbete"] { --kind: #00707f; }
+    [data-kind="apresentacao"] { --kind: #c62828; }
+    [data-kind="resenha"] { --kind: #5d4037; }
+    [data-kind="livro"] { --kind: #37474f; }
+
+    .course-list details { font-size: 0.9rem; color: #444; margin-top: 0.2rem; }
+    .course-list summary { cursor: pointer; color: #0055aa; }
+    .course-list details p { margin: 0.4rem 0; }
+
     #network { margin-top: 1rem; border: 1px solid #ddd; border-radius: 4px; overflow: hidden; background: #fafafa; user-select: none; }
     #net-svg { display: block; width: 100%; cursor: grab; }
     #net-svg.grabbing { cursor: grabbing; }
@@ -152,34 +167,39 @@
 
     <div class="tab-content" id="pub-published">
       <ul class="pub-list">
-        <li>
+        <li class="pub-item" data-kind="capitulo">
+          <span class="pub-kind">Capítulo de livro</span>
           Lages, Mauricio Piatti, e <strong>Guilherme Olímpio Fagundes</strong>. 2027.
           "Mobilidades em rede: aproximações teórico-metodológicas entre análise de redes e mobilities studies."
           In: <em>Mobilidades: teorias, temas e métodos</em>, editado por Bianca Freire-Medeiros, Apoena Mano e Mauricio Piatti Lages, 28–47. Blucher.
           <a class="pub-link" href="https://openaccess.blucher.com.br/download-pdf/393/5706" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.5151/9786555505948-01" target="_blank" rel="noopener">DOI: 10.5151/9786555505948-01</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="artigo">
+          <span class="pub-kind">Artigo</span>
           <strong>Fagundes, Guilherme Olímpio</strong>, João Pedro Gomes Balanco, Iara Silva Miranda de Oliveira, Hannah Lourdes Ramos, e Antonio José de Medeiros Júnior. 2026.
           "De representações violentas a solidárias? Paraisópolis (pandêmica) segundo a imprensa paulistana."
           <em>Alabastro: revista eletrônica dos alunos da Escola de Sociologia e Política de São Paulo</em> 1 (1), 16ª edição.
           <a class="pub-link" href="https://revistas.fespsp.org.br/alabastro/issue/view/10" target="_blank" rel="noopener">→ Edição</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="apresentacao">
+          <span class="pub-kind">Editorial</span>
           Carvalho, Glória Maria de, Guilherme Marques Santos Silva, <strong>Guilherme Olímpio Fagundes</strong>, Mateus Cardoso de Almeida, Mel Dokter-Palomo, e Milena de Oliveira Silva. 2025.
           "Métodos, ciência e desigualdades: Ares contemporâneos nas Ciências Sociais." Editorial.
           <em>Primeiros Estudos</em> 12 (1), e00121001.
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/248254/222212" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v12i1pe00121001" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v12i1pe00121001</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="apresentacao">
+          <span class="pub-kind">Apresentação</span>
           <strong>Fagundes, Guilherme Olímpio</strong>. 2025.
           "Apresentação do I dossiê 'Métodos em Ação'."
           <em>Primeiros Estudos</em> 12 (1), e00124001.
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/241422/217679" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v12ipe00124001" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v12ipe00124001</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="capitulo">
+          <span class="pub-kind">Capítulo de livro</span>
           Stefani, Carolina Bueno, <strong>Guilherme Olímpio Fagundes</strong>, e Murillo Marschner. 2025.
           "Ensino médio para quê, para quem? Desigualdades sociais e expectativas de progressão educacional entre jovens no Brasil."
           In: <em>Expansão educacional, desigualdades e estratificação social</em>, 145–180. EdiPUCRS.
@@ -188,46 +208,53 @@
           <a class="pub-link" href="https://github.com/GuilhermeOlimpio/Origens-sociais-e-expectativas" target="_blank" rel="noopener">→ Códigos</a>
           <a class="pub-link" href="https://doi.org/10.15448/1832.5" target="_blank" rel="noopener">DOI: 10.15448/1832.5</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="entrevista">
+          <span class="pub-kind">Entrevista</span>
           Corvisier, Camila, <strong>Guilherme Olímpio Fagundes</strong>, Henrique Assi Hernandes, Tales Mançano, e Caio Labate. 2024.
           "Por uma sociologia do vínculo social: entrevista com o sociólogo Serge Paugam."
           <em>Revista Primeiros Estudos</em> 11, e00115001.
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/232184/210398" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v10i2pe00115001" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v10i2pe00115001</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="artigo">
+          <span class="pub-kind">Artigo</span>
           <strong>Fagundes, Guilherme Olímpio</strong>, Guilherme Tannus Guerra Silva, e Glória Maria de Carvalho. 2024.
           "Vala de Perus como trauma cultural: Memória coletiva, performances culturais e movimentos sociais."
           <em>Perspectivas Sociais</em> 10 (1): 80–107.
           <a class="pub-link" href="https://revistas.ufpel.edu.br/index.php/percsoc/article/download/26868/20036" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.15210/rps.v10i01.26868" target="_blank" rel="noopener">DOI: 10.15210/rps.v10i01.26868</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="entrevista">
+          <span class="pub-kind">Entrevista</span>
           <strong>Fagundes, Guilherme Olímpio</strong>, Henrique Assi Hernandes, e Tales Mançano. 2024.
           "Novas perspectivas sobre W.E.B Du Bois e sociologia pública: Uma conversa com Michael Burawoy."
           <em>Primeiros Estudos</em> 11, 00115002.
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/233275/211625" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v11ip00115002" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v11ip00115002</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="artigo">
+          <span class="pub-kind">Artigo</span>
           <strong>Fagundes, Guilherme Olímpio</strong>. 2023.
           "Como o trabalho docente é experienciado na educação 4.0?"
           <em>Revista Três Pontos</em> 20 (1): 6–12.
           <a class="pub-link" href="https://periodicos.ufmg.br/index.php/revistatrespontos/article/view/49337/39592" target="_blank" rel="noopener">→ PDF</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="verbete">
+          <span class="pub-kind">Verbete</span>
           <strong>Fagundes, Guilherme Olímpio</strong>. 2023. "Funcionalismo."
           <em>Enciclopédia de Antropologia da USP</em>.
           <a class="pub-link" href="http://ea.fflch.usp.br/correntes/funcionalismo" target="_blank" rel="noopener">→ Acessar</a>
           <a class="pub-link" href="https://ea.fflch.usp.br/sites/ea.fflch.usp.br/files/inline-files/Funcionalismo.pdf" target="_blank" rel="noopener">→ PDF</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="entrevista">
+          <span class="pub-kind">Entrevista</span>
           Corvisier, Camila Monteiro, <strong>Guilherme Olímpio Fagundes</strong>, Henrique Assi Hernandes, João Pedro Gomes Balanco, Lucas de Paula Fonseca, Tales Mançano, Bruna Gisi. 2023.
           "Entrevista com Bruna Gisi." <em>Primeiros Estudos</em> 10 (2), e00102301.
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/211404/194012" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v10i2pe00102301" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v10i2pe00102301</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="capitulo">
+          <span class="pub-kind">Capítulo de livro</span>
           Corvisier, Camila Monteiro, Elisa Fernandes, <strong>Guilherme Olímpio Fagundes</strong>, Hannah Ramos, João Pedro Gomes Balanco. 2023.
           "Onde está a imaginação sociológica para pensar a desindustrialização?"
           In: <em>Entrelaçamentos das Ciências Sociais e da Economia em uma ótica transdisciplinar</em>, 111–141. FFLCH/PROLAM.
@@ -235,7 +262,8 @@
           <a class="pub-link" href="https://livrosabertos.abcd.usp.br/portaldelivrosUSP/catalog/book/1105" target="_blank" rel="noopener">→ Livro completo</a>
           <a class="pub-link" href="https://doi.org/10.11606/9788575064627" target="_blank" rel="noopener">DOI do livro: 10.11606/9788575064627</a>
         </li>
-        <li>
+        <li class="pub-item" data-kind="verbete">
+          <span class="pub-kind">Verbete</span>
           Kato, Gabriel Akira, <strong>Guilherme Olímpio Fagundes</strong>, João Pedro Gomes Balanco, e João Victor Magalhães de Almeida. 2020. "Eduardo Galvão."
           <em>Enciclopédia de Antropologia da USP</em>.
           <a class="pub-link" href="https://ea.fflch.usp.br/sites/ea.fflch.usp.br/files/inline-files/Eduardo%20Galva%CC%83o_0.pdf" target="_blank" rel="noopener">→ PDF</a>
@@ -265,7 +293,7 @@
       </div>
       <label for="color-mode">Colorir por:</label>
       <select id="color-mode">
-        <option value="type">Tipo (autor / publicação)</option>
+        <option value="type">Tipo de publicação</option>
         <option value="gender">Gênero do autor</option>
       </select>
     </div>
@@ -286,6 +314,16 @@
     </div>
     <div class="tab-content active" id="courses-workshops">
       <ul class="course-list">
+        <li>
+          <strong>Introdução à Análise de Correspondências Múltiplas para Sociologia</strong>
+          <span>Com Francesco Tomei</span>
+          <span>Laboratório de Pesquisa Social (LAPS), Universidade de São Paulo · São Paulo (presencial) · 27 de agosto de 2026</span>
+          <details>
+            <summary>Ementa</summary>
+            <p>A oficina se propõe a discutir a Análise de Correspondências Múltiplas (ACM), explicitando seus pressupostos sociológicos e estatísticos mais elementares, no esforço de introduzir e fornecer ferramentas ao público para se aprofundar tanto na construção quanto na feitura e análise dos resultados desse método estatístico. Popularizada sobretudo graças a Pierre Bourdieu, a ACM requer um trabalho prévio de construção dos dados e regras de interpretação dos seus gráficos e números que dificilmente são apreensíveis apenas no modo como ela aparece na obra daquele sociólogo.</p>
+            <p>O curso se propõe a discutir o trabalho de construção da base de dados, com ênfase nas decisões de categorização que cabe ao pesquisador fazer, sempre levando em conta a natureza específica do seu objeto. Após delinear o pano de fundo teórico e metodológico, discutimos a racionalidade que anima a feitura e análise de uma ACM (eixos de oposição, contribuição das variáveis, formação de clusters etc.), além de explorar os programas existentes para sua execução.</p>
+          </details>
+        </li>
         <li>
           <strong>Análise de redes pessoais: teoria e método</strong>
           <span>Universidade de São Paulo · São Paulo (presencial) · Outono 2026</span>
@@ -334,6 +372,7 @@
       <span><span class="legend-dot" style="background:#0055aa"></span> Conferência</span>
       <span><span class="legend-dot" style="background:#2e7d32"></span> Oficina</span>
       <span><span class="legend-dot" style="background:#c62828"></span> Apresentação</span>
+      <span><span class="legend-dot" style="background:#7b1fa2"></span> Debate</span>
     </div>
     <div id="map"></div>
   </section>
@@ -403,21 +442,21 @@
     { id: "p29", name: "Milena de Oliveira Silva",         shortName: "Oliveira Silva", type: "person", gender: "f" },
   ];
   const pubs = [
-    { id: "pub1",  year: 2025, shortName: "Ensino médio… (2025)",      name: "Ensino médio para quê, para quem? (2025)",                                                         type: "pub" },
-    { id: "pub2",  year: 2023, shortName: "Trabalho docente (2023)",    name: "Como o trabalho docente é experienciado na educação 4.0? (2023)",                                  type: "pub" },
-    { id: "pub3",  year: 2024, shortName: "Entrevista Paugam (2024)",   name: "Por uma sociologia do vínculo social: entrevista com Serge Paugam (2024)",                         type: "pub" },
-    { id: "pub4",  year: 2024, shortName: "Vala de Perus (2024)",       name: "Vala de Perus como trauma cultural (2024)",                                                        type: "pub" },
-    { id: "pub5",  year: 2024, shortName: "Entrevista Burawoy (2024)",  name: "Novas perspectivas sobre W.E.B Du Bois e sociologia pública: conversa com Michael Burawoy (2024)", type: "pub" },
-    { id: "pub6",  year: 2023, shortName: "Funcionalismo (2023)",       name: "Funcionalismo (2023)",                                                                             type: "pub" },
-    { id: "pub7",  year: 2023, shortName: "Entrevista Gisi (2023)",     name: "Entrevista com Bruna Gisi (2023)",                                                                 type: "pub" },
-    { id: "pub8",  year: 2023, shortName: "Desindustrialização (2023)", name: "Onde está a imaginação sociológica para pensar a desindustrialização? (2023)",                     type: "pub" },
-    { id: "pub9",  year: 2020, shortName: "Eduardo Galvão (2020)",      name: "Eduardo Galvão (2020)",                                                                            type: "pub" },
-    { id: "pub10", year: 2027, shortName: "Mobilidades em rede (2027)", name: "Mobilidades em rede: análise de redes e mobilities studies (2027)",                               type: "pub" },
-    { id: "pub11", year: 2026, shortName: "Entrevista Mimi Sheller (2026)", name: "Ancoragens contemporâneas e rumos futuros dos estudos de mobilidades: Entrevista com Mimi Sheller (2026)",  type: "pub" },
-    { id: "pub12", year: 2026, shortName: "Análise de correspondências múltiplas (2026)", name: "Análise de correspondências múltiplas (2026)",  type: "pub" },
-    { id: "pub13", year: 2026, shortName: "Paraisópolis (2026)", name: "De representações violentas a solidárias? Paraisópolis (pandêmica) segundo a imprensa paulistana (2026)", type: "pub" },
-    { id: "pub14", year: 2025, shortName: "Editorial Primeiros Estudos (2025)", name: "Métodos, ciência e desigualdades: Ares contemporâneos nas Ciências Sociais (2025)", type: "pub" },
-    { id: "pub15", year: 2025, shortName: "Dossiê Métodos em Ação (2025)", name: "Apresentação do I dossiê 'Métodos em Ação' (2025)", type: "pub" },
+    { id: "pub1",  year: 2025, shortName: "Ensino médio… (2025)",      name: "Ensino médio para quê, para quem? (2025)",                                                         type: "pub", kind: "capitulo" },
+    { id: "pub2",  year: 2023, shortName: "Trabalho docente (2023)",    name: "Como o trabalho docente é experienciado na educação 4.0? (2023)",                                  type: "pub", kind: "artigo" },
+    { id: "pub3",  year: 2024, shortName: "Entrevista Paugam (2024)",   name: "Por uma sociologia do vínculo social: entrevista com Serge Paugam (2024)",                         type: "pub", kind: "entrevista" },
+    { id: "pub4",  year: 2024, shortName: "Vala de Perus (2024)",       name: "Vala de Perus como trauma cultural (2024)",                                                        type: "pub", kind: "artigo" },
+    { id: "pub5",  year: 2024, shortName: "Entrevista Burawoy (2024)",  name: "Novas perspectivas sobre W.E.B Du Bois e sociologia pública: conversa com Michael Burawoy (2024)", type: "pub", kind: "entrevista" },
+    { id: "pub6",  year: 2023, shortName: "Funcionalismo (2023)",       name: "Funcionalismo (2023)",                                                                             type: "pub", kind: "verbete" },
+    { id: "pub7",  year: 2023, shortName: "Entrevista Gisi (2023)",     name: "Entrevista com Bruna Gisi (2023)",                                                                 type: "pub", kind: "entrevista" },
+    { id: "pub8",  year: 2023, shortName: "Desindustrialização (2023)", name: "Onde está a imaginação sociológica para pensar a desindustrialização? (2023)",                     type: "pub", kind: "capitulo" },
+    { id: "pub9",  year: 2020, shortName: "Eduardo Galvão (2020)",      name: "Eduardo Galvão (2020)",                                                                            type: "pub", kind: "verbete" },
+    { id: "pub10", year: 2027, shortName: "Mobilidades em rede (2027)", name: "Mobilidades em rede: análise de redes e mobilities studies (2027)",                               type: "pub", kind: "capitulo" },
+    { id: "pub11", year: 2026, shortName: "Entrevista Mimi Sheller (2026)", name: "Ancoragens contemporâneas e rumos futuros dos estudos de mobilidades: Entrevista com Mimi Sheller (2026)",  type: "pub", kind: "entrevista" },
+    { id: "pub12", year: 2026, shortName: "Análise de correspondências múltiplas (2026)", name: "Análise de correspondências múltiplas (2026)",  type: "pub", kind: "verbete" },
+    { id: "pub13", year: 2026, shortName: "Paraisópolis (2026)", name: "De representações violentas a solidárias? Paraisópolis (pandêmica) segundo a imprensa paulistana (2026)", type: "pub", kind: "artigo" },
+    { id: "pub14", year: 2025, shortName: "Editorial Primeiros Estudos (2025)", name: "Métodos, ciência e desigualdades: Ares contemporâneos nas Ciências Sociais (2025)", type: "pub", kind: "apresentacao" },
+    { id: "pub15", year: 2025, shortName: "Dossiê Métodos em Ação (2025)", name: "Apresentação do I dossiê 'Métodos em Ação' (2025)", type: "pub", kind: "apresentacao" },
   ];
   const edgeDefs = [
     { source: "p2",  target: "pub1"  }, { source: "p3",  target: "pub1"  },
@@ -442,12 +481,22 @@
     { source: "p29", target: "pub14" },
   ];
 
+  // Tipos de publicação (mesmas cores da lista). Só aparecem na legenda os tipos em uso.
+  const KINDS = {
+    artigo: { label: "Artigo", color: "#b45309" },
+    capitulo: { label: "Capítulo de livro", color: "#2e7d32" },
+    entrevista: { label: "Entrevista", color: "#7b1fa2" },
+    verbete: { label: "Verbete", color: "#00707f" },
+    apresentacao: { label: "Apresentação / editorial", color: "#c62828" },
+    resenha: { label: "Resenha", color: "#5d4037" },
+    livro: { label: "Livro", color: "#37474f" }
+  };
   const COLOR = {
     type:   { person: "#0055aa", pub: "#888" },
     gender: { m: "#0055aa", f: "#c2185b", "?": "#888", pub: "#ccc" }
   };
   const KEY_LABELS = {
-    type:   [ { color: "#0055aa", label: "Autores",     shape: "circle" }, { color: "#888",    label: "Publicações", shape: "square" } ],
+    type:   [ { color: "#0055aa", label: "Autores",     shape: "circle" }, ...Object.keys(KINDS).filter(k => pubs.some(p => p.kind === k)).map(k => ({ color: KINDS[k].color, label: KINDS[k].label, shape: "square" })) ],
     gender: [ { color: "#0055aa", label: "Masculino",   shape: "circle" }, { color: "#c2185b", label: "Feminino",    shape: "circle" }, { color: "#ccc", label: "Publicações", shape: "square" } ]
   };
 
@@ -501,7 +550,7 @@
     allNodes.forEach(n => {
       const c = mode === "gender"
         ? (n.type === "pub" ? COLOR.gender.pub : (COLOR.gender[n.gender] || COLOR.gender["?"]))
-        : COLOR.type[n.type];
+        : (n.type === "pub" ? (KINDS[n.kind] ? KINDS[n.kind].color : COLOR.type.pub) : COLOR.type.person);
       nodeGroups[n.id].circle.setAttribute("fill", c);
     });
     document.getElementById("color-key").innerHTML = KEY_LABELS[mode].map(k =>
@@ -595,7 +644,7 @@
       const list = (n.type === "person"
         ? allEdges.filter(e => e.active && e.source.id === n.id).map(e => `<li>${e.target.shortName}</li>`)
         : allEdges.filter(e => e.active && e.target.id === n.id).map(e => `<li>${e.source.name}</li>`)).join("");
-      showTT(evt, `<span class="tt-role">${n.type === "person" ? "Autor" : "Publicação"}</span><strong>${n.name}</strong>` + (list ? `<ul style="margin:4px 0 0 14px;padding:0;font-size:0.78rem;">${list}</ul>` : ""));
+      showTT(evt, `<span class="tt-role">${n.type === "person" ? "Autor" : (KINDS[n.kind] ? KINDS[n.kind].label : "Publicação")}</span><strong>${n.name}</strong>` + (list ? `<ul style="margin:4px 0 0 14px;padding:0;font-size:0.78rem;">${list}</ul>` : ""));
     });
     g.addEventListener("mousemove", moveTT);
     g.addEventListener("mouseleave", () => { g.classList.remove("hovered"); if (!dragging) hideTT(); });
@@ -656,8 +705,89 @@
   // ── EVENTOS ────────────────────────────────────────────────────────────
   // Para adicionar um evento:
   // { name, type, year, location, lat, lng, description }
-  // Tipos: "conferência" | "oficina" | "apresentação"
+  // Tipos: "conferência" | "oficina" | "apresentação" | "debate"
   const events = [
+  {
+    "name": "Ciclo de oficinas metodológicas do LAPS",
+    "year": 2026,
+    "type": "oficina",
+    "location": "USP, São Paulo (SP), Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "Introdução à Análise de Correspondências Múltiplas para Sociologia, com Francesco Tomei"
+  },
+  {
+    "name": "Laboratório de Ciências Sociais Computacionais (LACISCO)",
+    "year": 2026,
+    "type": "apresentação",
+    "location": "USP, São Paulo (SP), Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "Desenho metodológico da pesquisa de mestrado"
+  },
+  {
+    "name": "II Seminário Discente de Pesquisa em Ciências Sociais (SDP-CS)",
+    "year": 2026,
+    "type": "debate",
+    "location": "USP, São Paulo (SP), Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "Debatedor da mesa Desigualdade em organizações sociais"
+  },
+  {
+    "name": "III Semana de Iniciação Científica em Ciências Sociais",
+    "year": 2025,
+    "type": "apresentação",
+    "location": "USP, São Paulo (SP), Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "Apresentação da revista Primeiros Estudos"
+  },
+  {
+    "name": "31º SIICUSP",
+    "year": 2023,
+    "type": "apresentação",
+    "location": "USP, São Paulo (SP), Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "Cartografia de grupos de pesquisa em IA no Brasil, com Glória Maria de Carvalho"
+  },
+  {
+    "name": "30º SIICUSP",
+    "year": 2022,
+    "type": "apresentação",
+    "location": "USP, São Paulo (SP), Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "Seguindo políticas de cidades inteligentes?"
+  },
+  {
+    "name": "XVI Jornada de Ciências Sociais",
+    "year": 2022,
+    "type": "apresentação",
+    "location": "USP, São Paulo (SP), Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "Pertencimento e currículo em Ciências Sociais"
+  },
+  {
+    "name": "29º SIICUSP",
+    "year": 2021,
+    "type": "apresentação",
+    "location": "USP, São Paulo (SP), Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "Como o trabalho docente é experienciado na Educação 4.0?, com Bernardo Ballardin"
+  },
+  {
+    "name": "I Métodos em Ação",
+    "year": 2021,
+    "type": "apresentação",
+    "location": "USP, São Paulo (SP), Brasil",
+    "lat": -23.5642018520652,
+    "lng": -46.723804631201226,
+    "description": "Repórteres, Paraisópolis e pandemia: Uma sociologia das representações individuais e coletivas, com Hannah Lourdes Ramos, João Pedro Gomes Balanco, Iara Miranda e Antonio José de Medeiros Jr."
+  },
   {
     "name": "XXI Congresso Brasileiro de Sociologia",
     "year": 2023,
@@ -759,7 +889,7 @@
   },
 ];
 
-  const COLORS = { "conferência": "#0055aa", "oficina": "#2e7d32", "apresentação": "#c62828" };
+  const COLORS = { "conferência": "#0055aa", "oficina": "#2e7d32", "apresentação": "#c62828", "debate": "#7b1fa2" };
 
   const map = L.map("map").setView([20, 10], 2);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
