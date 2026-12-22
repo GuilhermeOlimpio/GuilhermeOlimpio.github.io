@@ -73,14 +73,19 @@
     #filter-year::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--preto); cursor: pointer; border: 2px solid var(--fundo); }
     #play-btn { font-size: 0.82rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.15rem 0.55rem; background: var(--fundo); cursor: pointer; color: var(--preto); white-space: nowrap; }
     #play-btn:hover { border-color: var(--preto); color: var(--preto); }
-    #kind-filter { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin-bottom: 0.7rem; font-size: 0.88rem; }
-    #kind-filter > span { color: var(--texto-2); margin-right: 0.2rem; }
+    .kind-filter { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin-bottom: 0.7rem; font-size: 0.88rem; }
+    .kind-filter > span { color: var(--texto-2); margin-right: 0.2rem; }
     .kind-btn { display: inline-flex; align-items: center; gap: 0.4rem; font: inherit; font-size: 0.85rem; color: #000; background: #fff; border: 1px solid var(--linha); border-radius: 20px; padding: 0.2rem 0.75rem; cursor: pointer; }
     .kind-btn:hover { border-color: #000; }
     .kind-btn[aria-pressed="true"] { background: #000; border-color: #000; color: #fff; }
     .kind-btn .color-dot { border-radius: 2px; }
     .kind-btn[aria-pressed="true"] .color-dot { box-shadow: 0 0 0 1.5px #fff; }
     #kind-filter.sem-cor .color-dot { display: none; }
+    #list-filter { margin: 0.2rem 0 1.2rem; }
+    .pub-year { font-size: 1.15rem; margin: 2rem 0 0.8rem; padding-bottom: 0.25rem; border-bottom: 1px solid #000; }
+    #list-filter + .pub-year { margin-top: 0; }
+    .pub-doi { margin-left: 0.4rem; font-size: 0.88rem; color: var(--texto-2); overflow-wrap: anywhere; }
+    [hidden] { display: none !important; }
     /* Fora do filtro: continua na rede, desfocado */
     .net-node, .net-link { transition: opacity 0.2s; }
     .net-node.fora { opacity: 0.22; filter: blur(1.6px); }
@@ -192,8 +197,10 @@
     </div>
 
     <div class="tab-content" id="pub-published">
-      <ul class="pub-list">
-        <li class="pub-item" data-kind="capitulo">
+      <!-- Novo item: copie um <li> e ajuste data-year e data-kind; o agrupamento por ano e o filtro são automáticos -->
+      <div class="kind-filter" id="list-filter" role="group" aria-label="Filtrar publicações por tipo"></div>
+      <ul class="pub-list" id="published-list">
+        <li class="pub-item" data-year="2027" data-kind="capitulo">
           <span class="pub-kind">Capítulo de livro</span>
           Lages, Mauricio Piatti, e <strong>Guilherme Olímpio Fagundes</strong>. 2027.
           "Mobilidades em rede: aproximações teórico-metodológicas entre análise de redes e mobilities studies."
@@ -201,22 +208,23 @@
           <a class="pub-link" href="https://openaccess.blucher.com.br/download-pdf/393/5706" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.5151/9786555505948-01" target="_blank" rel="noopener">DOI: 10.5151/9786555505948-01</a>
         </li>
-        <li class="pub-item" data-kind="entrevista">
+        <li class="pub-item" data-year="2026" data-kind="entrevista">
           <span class="pub-kind">Entrevista</span>
           Brassaroto, Nayane, Apoena Dias Mano, e <strong>Guilherme Olímpio Fagundes</strong>. 2026.
           "Ancoragens contemporâneas e rumos futuros dos estudos de mobilidades: Entrevista com Mimi Sheller."
           <em>Plural</em> 33 (2): 332–346.
           <a class="pub-link" href="https://revistas.usp.br/plural/pt_BR/article/view/263937/230478" target="_blank" rel="noopener">→ PDF</a>
-          <a class="pub-link" href="https://doi.org/10.11606/issn.2176-8099.pcso.2026.263937" target="_blank" rel="noopener">DOI: 10.11606/issn.2176-8099.pcso.2026.263937</a>
+          <a class="pub-link" href="https://revistas.usp.br/plural/pt_BR/article/view/263937" target="_blank" rel="noopener">→ Página da revista</a>
+          <span class="pub-doi">DOI: 10.11606/issn.2176-8099.pcso.2026.263937</span>
         </li>
-        <li class="pub-item" data-kind="artigo">
+        <li class="pub-item" data-year="2026" data-kind="artigo">
           <span class="pub-kind">Artigo</span>
           <strong>Fagundes, Guilherme Olímpio</strong>, João Pedro Gomes Balanco, Iara Silva Miranda de Oliveira, Hannah Lourdes Ramos, e Antonio José de Medeiros Júnior. 2026.
           "De representações violentas a solidárias? Paraisópolis (pandêmica) segundo a imprensa paulistana."
           <em>Alabastro: revista eletrônica dos alunos da Escola de Sociologia e Política de São Paulo</em> 1 (1), 16ª edição.
           <a class="pub-link" href="https://revistas.fespsp.org.br/alabastro/issue/view/10" target="_blank" rel="noopener">→ Edição</a>
         </li>
-        <li class="pub-item" data-kind="apresentacao">
+        <li class="pub-item" data-year="2025" data-kind="apresentacao">
           <span class="pub-kind">Editorial</span>
           Carvalho, Glória Maria de, Guilherme Marques Santos Silva, <strong>Guilherme Olímpio Fagundes</strong>, Mateus Cardoso de Almeida, Mel Dokter-Palomo, e Milena de Oliveira Silva. 2025.
           "Métodos, ciência e desigualdades: Ares contemporâneos nas Ciências Sociais." Editorial.
@@ -224,7 +232,7 @@
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/248254/222212" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v12i1pe00121001" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v12i1pe00121001</a>
         </li>
-        <li class="pub-item" data-kind="apresentacao">
+        <li class="pub-item" data-year="2025" data-kind="apresentacao">
           <span class="pub-kind">Apresentação</span>
           <strong>Fagundes, Guilherme Olímpio</strong>. 2025.
           "Apresentação do I dossiê 'Métodos em Ação'."
@@ -232,7 +240,7 @@
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/241422/217679" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v12ipe00124001" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v12ipe00124001</a>
         </li>
-        <li class="pub-item" data-kind="capitulo">
+        <li class="pub-item" data-year="2025" data-kind="capitulo">
           <span class="pub-kind">Capítulo de livro</span>
           Stefani, Carolina Bueno, <strong>Guilherme Olímpio Fagundes</strong>, e Murillo Marschner. 2025.
           "Ensino médio para quê, para quem? Desigualdades sociais e expectativas de progressão educacional entre jovens no Brasil."
@@ -242,7 +250,7 @@
           <a class="pub-link" href="https://github.com/GuilhermeOlimpio/Origens-sociais-e-expectativas" target="_blank" rel="noopener">→ Códigos</a>
           <a class="pub-link" href="https://doi.org/10.15448/1832.5" target="_blank" rel="noopener">DOI: 10.15448/1832.5</a>
         </li>
-        <li class="pub-item" data-kind="entrevista">
+        <li class="pub-item" data-year="2024" data-kind="entrevista">
           <span class="pub-kind">Entrevista</span>
           Corvisier, Camila, <strong>Guilherme Olímpio Fagundes</strong>, Henrique Assi Hernandes, Tales Mançano, e Caio Labate. 2024.
           "Por uma sociologia do vínculo social: entrevista com o sociólogo Serge Paugam."
@@ -250,7 +258,7 @@
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/232184/210398" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v10i2pe00115001" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v10i2pe00115001</a>
         </li>
-        <li class="pub-item" data-kind="artigo">
+        <li class="pub-item" data-year="2024" data-kind="artigo">
           <span class="pub-kind">Artigo</span>
           <strong>Fagundes, Guilherme Olímpio</strong>, Guilherme Tannus Guerra Silva, e Glória Maria de Carvalho. 2024.
           "Vala de Perus como trauma cultural: Memória coletiva, performances culturais e movimentos sociais."
@@ -258,7 +266,7 @@
           <a class="pub-link" href="https://revistas.ufpel.edu.br/index.php/percsoc/article/download/26868/20036" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.15210/rps.v10i01.26868" target="_blank" rel="noopener">DOI: 10.15210/rps.v10i01.26868</a>
         </li>
-        <li class="pub-item" data-kind="entrevista">
+        <li class="pub-item" data-year="2024" data-kind="entrevista">
           <span class="pub-kind">Entrevista</span>
           <strong>Fagundes, Guilherme Olímpio</strong>, Henrique Assi Hernandes, e Tales Mançano. 2024.
           "Novas perspectivas sobre W.E.B Du Bois e sociologia pública: Uma conversa com Michael Burawoy."
@@ -266,28 +274,28 @@
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/233275/211625" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v11ip00115002" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v11ip00115002</a>
         </li>
-        <li class="pub-item" data-kind="artigo">
+        <li class="pub-item" data-year="2023" data-kind="artigo">
           <span class="pub-kind">Artigo</span>
           <strong>Fagundes, Guilherme Olímpio</strong>. 2023.
           "Como o trabalho docente é experienciado na educação 4.0?"
           <em>Revista Três Pontos</em> 20 (1): 6–12.
           <a class="pub-link" href="https://periodicos.ufmg.br/index.php/revistatrespontos/article/view/49337/39592" target="_blank" rel="noopener">→ PDF</a>
         </li>
-        <li class="pub-item" data-kind="verbete">
+        <li class="pub-item" data-year="2023" data-kind="verbete">
           <span class="pub-kind">Verbete</span>
           <strong>Fagundes, Guilherme Olímpio</strong>. 2023. "Funcionalismo."
           <em>Enciclopédia de Antropologia da USP</em>.
           <a class="pub-link" href="http://ea.fflch.usp.br/correntes/funcionalismo" target="_blank" rel="noopener">→ Acessar</a>
           <a class="pub-link" href="https://ea.fflch.usp.br/sites/ea.fflch.usp.br/files/inline-files/Funcionalismo.pdf" target="_blank" rel="noopener">→ PDF</a>
         </li>
-        <li class="pub-item" data-kind="entrevista">
+        <li class="pub-item" data-year="2023" data-kind="entrevista">
           <span class="pub-kind">Entrevista</span>
           Corvisier, Camila Monteiro, <strong>Guilherme Olímpio Fagundes</strong>, Henrique Assi Hernandes, João Pedro Gomes Balanco, Lucas de Paula Fonseca, Tales Mançano, Bruna Gisi. 2023.
           "Entrevista com Bruna Gisi." <em>Primeiros Estudos</em> 10 (2), e00102301.
           <a class="pub-link" href="https://revistas.usp.br/primeirosestudos/article/download/211404/194012" target="_blank" rel="noopener">→ PDF</a>
           <a class="pub-link" href="https://doi.org/10.11606/issn.2237-2423.v10i2pe00102301" target="_blank" rel="noopener">DOI: 10.11606/issn.2237-2423.v10i2pe00102301</a>
         </li>
-        <li class="pub-item" data-kind="capitulo">
+        <li class="pub-item" data-year="2023" data-kind="capitulo">
           <span class="pub-kind">Capítulo de livro</span>
           Corvisier, Camila Monteiro, Elisa Fernandes, <strong>Guilherme Olímpio Fagundes</strong>, Hannah Ramos, João Pedro Gomes Balanco. 2023.
           "Onde está a imaginação sociológica para pensar a desindustrialização?"
@@ -296,7 +304,7 @@
           <a class="pub-link" href="https://livrosabertos.abcd.usp.br/portaldelivrosUSP/catalog/book/1105" target="_blank" rel="noopener">→ Livro completo</a>
           <a class="pub-link" href="https://doi.org/10.11606/9788575064627" target="_blank" rel="noopener">DOI do livro: 10.11606/9788575064627</a>
         </li>
-        <li class="pub-item" data-kind="verbete">
+        <li class="pub-item" data-year="2020" data-kind="verbete">
           <span class="pub-kind">Verbete</span>
           Kato, Gabriel Akira, <strong>Guilherme Olímpio Fagundes</strong>, João Pedro Gomes Balanco, e João Victor Magalhães de Almeida. 2020. "Eduardo Galvão."
           <em>Enciclopédia de Antropologia da USP</em>.
@@ -334,7 +342,7 @@
       <span class="net-campo"><label for="filter-author">Coautor:</label>
       <select id="filter-author"><option value="">Todos</option></select></span>
     </div>
-    <div id="kind-filter" role="group" aria-label="Filtrar por tipo de publicação"></div>
+    <div class="kind-filter" id="kind-filter" role="group" aria-label="Filtrar por tipo de publicação"></div>
     <div class="color-key" id="color-key"></div>
     <p style="font-size:0.85rem;color:#777;margin:0.4rem 0 0;">Passe o cursor sobre um nó para ver o nome. Clique para fixar a caixa e, numa publicação, clique de novo para abri-la. Arraste para reorganizar. Os filtros por tipo e por coautor destacam o que você escolher e desfocam o resto.</p>
     <div id="network"><svg id="net-svg" xmlns="http://www.w3.org/2000/svg"></svg></div>
@@ -492,7 +500,7 @@
     { id: "pub8",  year: 2023, shortName: "Desindustrialização (2023)", name: "Onde está a imaginação sociológica para pensar a desindustrialização? (2023)",                     type: "pub", kind: "capitulo", url: "https://doi.org/10.11606/9788575064627" },
     { id: "pub9",  year: 2020, shortName: "Eduardo Galvão (2020)",      name: "Eduardo Galvão (2020)",                                                                            type: "pub", kind: "verbete", url: "https://ea.fflch.usp.br/sites/ea.fflch.usp.br/files/inline-files/Eduardo%20Galva%CC%83o_0.pdf" },
     { id: "pub10", year: 2027, shortName: "Mobilidades em rede (2027)", name: "Mobilidades em rede: análise de redes e mobilities studies (2027)",                               type: "pub", kind: "capitulo", url: "https://doi.org/10.5151/9786555505948-01" },
-    { id: "pub11", year: 2026, shortName: "Entrevista Mimi Sheller (2026)", name: "Ancoragens contemporâneas e rumos futuros dos estudos de mobilidades: Entrevista com Mimi Sheller (2026)",  type: "pub", kind: "entrevista", url: "https://doi.org/10.11606/issn.2176-8099.pcso.2026.263937" },
+    { id: "pub11", year: 2026, shortName: "Entrevista Mimi Sheller (2026)", name: "Ancoragens contemporâneas e rumos futuros dos estudos de mobilidades: Entrevista com Mimi Sheller (2026)",  type: "pub", kind: "entrevista", url: "https://revistas.usp.br/plural/pt_BR/article/view/263937" },
     { id: "pub12", year: 2026, shortName: "Análise de Correspondências Múltiplas (no prelo)", name: "Análise de Correspondências Múltiplas (no prelo)", type: "pub", kind: "verbete", url: "", prelo: true },
     { id: "pub13", year: 2026, shortName: "Paraisópolis (2026)", name: "De representações violentas a solidárias? Paraisópolis (pandêmica) segundo a imprensa paulistana (2026)", type: "pub", kind: "artigo", url: "https://revistas.fespsp.org.br/alabastro/issue/view/10" },
     { id: "pub14", year: 2025, shortName: "Editorial Primeiros Estudos (2025)", name: "Métodos, ciência e desigualdades: Ares contemporâneos nas Ciências Sociais (2025)", type: "pub", kind: "apresentacao", url: "https://doi.org/10.11606/issn.2237-2423.v12i1pe00121001" },
@@ -826,6 +834,38 @@
   }
   function tick() { if (!running) return; const v = forceStep(); render(); frameCount++; if (v > 0.08 || frameCount < 280) requestAnimationFrame(tick); else running = false; }
   tick();
+})();
+</script>
+
+<script>
+(function () {
+  // ── LISTA DE PUBLICADOS: agrupa por ano (decrescente) e filtra por tipo ──
+  const LABELS = { artigo: "Artigo", capitulo: "Capítulo de livro", livro: "Livro", entrevista: "Entrevista", verbete: "Verbete", resenha: "Resenha", apresentacao: "Apresentação / editorial" };
+  const list = document.getElementById("published-list"), bar = document.getElementById("list-filter");
+  const items = [...list.children], sel = new Set();
+  const groups = [...new Set(items.map(li => li.dataset.year))].sort((a, b) => b - a).map(y => {
+    const h = document.createElement("h3"), ul = document.createElement("ul");
+    h.className = "pub-year"; h.textContent = y; ul.className = "pub-list";
+    ul.append(...items.filter(li => li.dataset.year === y));
+    list.before(h, ul);
+    return { h, ul };
+  });
+  list.remove();
+  bar.innerHTML = `<span>Mostrar:</span><button type="button" class="kind-btn" data-tipo="">Todos</button>` +
+    Object.keys(LABELS).filter(k => items.some(li => li.dataset.kind === k)).map(k =>
+      `<button type="button" class="kind-btn" data-tipo="${k}" data-kind="${k}"><span class="color-dot" style="background:var(--kind)"></span>${LABELS[k]}</button>`).join("");
+  function apply() {
+    items.forEach(li => { li.hidden = sel.size > 0 && !sel.has(li.dataset.kind); });
+    groups.forEach(g => { g.h.hidden = g.ul.hidden = [...g.ul.children].every(li => li.hidden); });
+    bar.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.tipo ? sel.has(b.dataset.tipo) : !sel.size));
+  }
+  bar.addEventListener("click", ev => {
+    const b = ev.target.closest("button"); if (!b) return;
+    const k = b.dataset.tipo;
+    if (!k) sel.clear(); else if (sel.has(k)) sel.delete(k); else sel.add(k);
+    apply();
+  });
+  apply();
 })();
 </script>
 
