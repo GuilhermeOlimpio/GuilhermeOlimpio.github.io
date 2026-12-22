@@ -1,4 +1,10 @@
 /* Tema do site: cores, fontes e cabeçalho, comuns a todas as páginas. */
+@font-face { font-family: "Space Grotesk"; src: url("assets/fonts/space-grotesk.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "TeX Gyre Heros"; src: url("assets/fonts/tex-gyre-heros-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "TeX Gyre Heros"; src: url("assets/fonts/tex-gyre-heros-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "TeX Gyre Heros"; src: url("assets/fonts/tex-gyre-heros-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "TeX Gyre Heros"; src: url("assets/fonts/tex-gyre-heros-bolditalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+
 :root {
   --preto: #000;
   --fundo: #fff;
@@ -6,6 +12,9 @@
   --linha: #d6d6d6;     /* bordas finas */
   --texto-2: #444;   /* texto secundário */
   --texto-3: #666;   /* datas e legendas */
+  --fonte-titulo: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --fonte-texto: "Helvetica Neue", "TeX Gyre Heros", Arial, sans-serif; /* Heros: Helvetica livre, para quem não tem a Neue */
+  /* Blog: conteúdo dos posts e da lista */
   --fonte: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --fonte-leitura: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
 }
@@ -15,9 +24,17 @@ a { color: var(--preto); text-underline-offset: 3px; text-decoration-thickness: 
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--preto); outline-offset: 3px; }
 
+/* Página inicial: Space Grotesk nos títulos, Helvetica no texto. O blog mantém as próprias fontes. */
+body.inicio, header { font-family: var(--fonte-texto); }
+header h1, nav, .inicio h2, .inicio h3, .inicio .tab-button, .inicio .pub-kind { font-family: var(--fonte-titulo); }
+header h1 { letter-spacing: -0.025em; }
+.inicio h2 { font-size: 1.6rem; letter-spacing: -0.02em; }
+.inicio select, .inicio button, .inicio .leaflet-container { font-family: inherit; }
+.inicio .tab-button { font-family: var(--fonte-titulo); }
+
 header { max-width: 800px; margin: 2.6rem auto 2.6rem; padding: 0 1rem; display: grid; grid-template-columns: 1fr auto; column-gap: 1.5rem; align-items: end; }
 .header-id { grid-column: 1; grid-row: 1; }
-header h1 { margin: 0; font-size: 1.95rem; line-height: 1.25; }
+header h1 { margin: 0; font-size: 2.1rem; line-height: 1.25; }
 header h1 a { color: inherit; text-decoration: none; }
 header p { margin: 0.35rem 0 0; color: var(--texto-2); }
 .header-foto { grid-column: 2; grid-row: 1 / span 2; }
@@ -35,7 +52,7 @@ nav a:hover, nav a.active { border-bottom-color: var(--preto); }
 
 @media (max-width: 600px) {
   header { margin: 1.6rem auto 2rem; column-gap: 1rem; align-items: start; }
-  header h1 { font-size: 1.5rem; }
+  header h1 { font-size: 1.6rem; }
   header p { font-size: 0.93rem; }
   .header-foto { grid-row: 1; }
   .header-foto img { width: 88px; height: 112px; }

@@ -9,7 +9,8 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <title>Guilherme Olímpio Fagundes</title>
-  <link rel="stylesheet" href="tema.css?v=3d1599b6" />
+  <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="tema.css?v=f89a9aca" />
   <style>
     main { max-width: 800px; margin: 0 auto; padding: 0 1rem; }
     section { margin-bottom: 3rem; }
@@ -62,7 +63,8 @@
 
     #net-controls { display: flex; flex-wrap: wrap; gap: 0.7rem 1.2rem; align-items: center; margin-bottom: 0.8rem; font-size: 0.88rem; }
     #net-controls label { color: var(--texto-2); }
-    #net-controls select { font-size: 0.88rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.2rem 0.5rem; background: var(--fundo); cursor: pointer; color: var(--preto); }
+    .net-campo { display: inline-flex; align-items: center; gap: 0.6rem; max-width: 100%; }
+    #net-controls select { min-width: 0; max-width: 100%; font-size: 0.88rem; border: 1px solid var(--linha); border-radius: 3px; padding: 0.2rem 0.5rem; background: var(--fundo); cursor: pointer; color: var(--preto); }
     #year-slider-row { display: flex; align-items: center; gap: 0.6rem; width: 100%; }
     #year-slider-row label { color: var(--texto-2); white-space: nowrap; }
     #year-display { font-weight: 500; color: var(--preto); min-width: 2.8rem; font-size: 0.88rem; }
@@ -108,7 +110,7 @@
       .leaflet-tile-pane { filter: grayscale(1) contrast(1.05); }
   </style>
 </head>
-<body>
+<body class="inicio">
 
 <header>
   <div class="header-id">
@@ -309,15 +311,18 @@
         <span id="year-display">2027</span>
         <button id="play-btn">▶ Animar</button>
       </div>
-      <label for="color-mode">Colorir por:</label>
+      <span class="net-campo"><label for="color-mode">Colorir por:</label>
       <select id="color-mode">
         <option value="type">Tipo de publicação</option>
         <option value="gender">Gênero do autor</option>
-      </select>
+        <option value="group">Grupo de pesquisa</option>
+      </select></span>
+      <span class="net-campo"><label for="filter-author">Coautor:</label>
+      <select id="filter-author"><option value="">Todos</option></select></span>
     </div>
     <div id="kind-filter" role="group" aria-label="Filtrar por tipo de publicação"></div>
     <div class="color-key" id="color-key"></div>
-    <p style="font-size:0.85rem;color:#777;margin:0.4rem 0 0;">Passe o cursor sobre um nó para ver o nome. Clique para fixar a caixa e, numa publicação, clique de novo para abri-la. Arraste para reorganizar. Escolha um ou mais tipos para destacá-los; os demais ficam desfocados.</p>
+    <p style="font-size:0.85rem;color:#777;margin:0.4rem 0 0;">Passe o cursor sobre um nó para ver o nome. Clique para fixar a caixa e, numa publicação, clique de novo para abri-la. Arraste para reorganizar. Os filtros por tipo e por coautor destacam o que você escolher e desfocam o resto.</p>
     <div id="network"><svg id="net-svg" xmlns="http://www.w3.org/2000/svg"></svg></div>
     <div id="net-tooltip"></div>
   </section>
@@ -433,8 +438,8 @@
 <script>
 (function () {
   const people = [
-    { id: "p2",  name: "Murillo Marschner",               shortName: "Marschner",  type: "person", gender: "m" },
-    { id: "p3",  name: "Carolina Bueno Stefani",           shortName: "Stefani",    type: "person", gender: "f" },
+    { id: "p2",  name: "Murillo Marschner",               shortName: "Marschner",  type: "person", gender: "m", group: "deseduca" },
+    { id: "p3",  name: "Carolina Bueno Stefani",           shortName: "Stefani",    type: "person", gender: "f", group: "deseduca" },
     { id: "p4",  name: "Guilherme Tannus Guerra Silva",    shortName: "Guerra",     type: "person", gender: "m" },
     { id: "p5",  name: "Glória Maria de Carvalho",         shortName: "Carvalho",   type: "person", gender: "f" },
     { id: "p6",  name: "Gabriel Akira Kato",               shortName: "Kato",       type: "person", gender: "m" },
@@ -450,11 +455,11 @@
     { id: "p16", name: "Michael Burawoy",                  shortName: "Burawoy",    type: "person", gender: "m" },
     { id: "p17", name: "Elisa Fernandes",                  shortName: "Fernandes",  type: "person", gender: "f" },
     { id: "p18", name: "Hannah Ramos",                     shortName: "Ramos",      type: "person", gender: "f" },
-    { id: "p19", name: "Mauricio Piatti Lages",            shortName: "Lages",      type: "person", gender: "m" },
-    { id: "p20", name: "Apoena Mano",                      shortName: "Mano",       type: "person", gender: "m" },
-    { id: "p21", name: "Nayane Brassarotto",               shortName: "Brassarotto",type: "person", gender: "f" },
-    { id: "p22", name: "Lucas Flôres Vasques ",            shortName: "Vasques",    type: "person", gender: "m" },
-    { id: "p23", name: "Mimi Sheller ",                    shortName: "Sheller",    type: "person", gender: "f" },
+    { id: "p19", name: "Mauricio Piatti Lages",            shortName: "Lages",      type: "person", gender: "m", group: "mttm" },
+    { id: "p20", name: "Apoena Mano",                      shortName: "Mano",       type: "person", gender: "m", group: "mttm" },
+    { id: "p21", name: "Nayane Brassarotto",               shortName: "Brassarotto",type: "person", gender: "f", group: "mttm" },
+    { id: "p22", name: "Lucas Flôres Vasques",            shortName: "Vasques",    type: "person", gender: "m" },
+    { id: "p23", name: "Mimi Sheller",                    shortName: "Sheller",    type: "person", gender: "f", group: "mttm" },
     { id: "p24", name: "Iara Silva Miranda de Oliveira",   shortName: "Oliveira",   type: "person", gender: "f" },
     { id: "p25", name: "Antonio José de Medeiros Júnior",  shortName: "Medeiros Jr.", type: "person", gender: "m" },
     { id: "p26", name: "Guilherme Marques Santos Silva",   shortName: "Marques Silva", type: "person", gender: "m" },
@@ -514,11 +519,14 @@
   };
   const COLOR = {
     type:   { person: "#000", pub: "#888" },
-    gender: { m: "#000", f: "#c2185b", "?": "#888", pub: "#ccc" }
+    gender: { m: "#000", f: "#c2185b", "?": "#888", pub: "#ccc" },
+    group:  { mttm: "#1259a8", deseduca: "#d1620a", "?": "#8a8a8a", pub: "#ccc" }
   };
   const KEY_LABELS = {
     type:   [ { color: "#000", label: "Autores",     shape: "circle" } ],
-    gender: [ { color: "#000", label: "Masculino",   shape: "circle" }, { color: "#c2185b", label: "Feminino",    shape: "circle" }, { color: "#ccc", label: "Publicações", shape: "square" } ]
+    gender: [ { color: "#000", label: "Masculino",   shape: "circle" }, { color: "#c2185b", label: "Feminino",    shape: "circle" }, { color: "#ccc", label: "Publicações", shape: "square" } ],
+    // Para pôr alguém num grupo: group: "mttm" ou group: "deseduca" na lista de pessoas
+    group:  [ { color: "#1259a8", label: "MTTM", shape: "circle" }, { color: "#d1620a", label: "DESEDUCA", shape: "circle" }, { color: "#8a8a8a", label: "Outros autores", shape: "circle" }, { color: "#ccc", label: "Publicações", shape: "square" } ]
   };
 
   const W = 700, H = 500, NS = "http://www.w3.org/2000/svg";
@@ -561,7 +569,7 @@
     g.appendChild(circle);
     const bg = svgEl("rect", { rx: "3", ry: "3", class: "net-label-bg", fill: "#fff", "pointer-events": "none" });
     g.appendChild(bg);
-    const txt = svgEl("text", { class: "net-label-txt", "font-size": "11", fill: "#000", "font-family": "system-ui, sans-serif", "pointer-events": "none" });
+    const txt = svgEl("text", { class: "net-label-txt", "font-size": "11", fill: "#000", "font-family": "inherit", "pointer-events": "none" });
     txt.textContent = n.shortName;
     g.appendChild(txt);
     nodeLayer.appendChild(g);
@@ -570,8 +578,8 @@
 
   function applyColors(mode) {
     allNodes.forEach(n => {
-      const c = mode === "gender"
-        ? (n.type === "pub" ? COLOR.gender.pub : (COLOR.gender[n.gender] || COLOR.gender["?"]))
+      const c = mode !== "type"
+        ? (n.type === "pub" ? COLOR[mode].pub : (COLOR[mode][n[mode]] || COLOR[mode]["?"]))
         : (n.type === "pub" ? (KINDS[n.kind] ? KINDS[n.kind].color : COLOR.type.pub) : COLOR.type.person);
       nodeGroups[n.id].circle.setAttribute("fill", c);
     });
@@ -584,13 +592,25 @@
   // ── Filtro por tipo de publicação (vazio = todos) ──
   const kindSel = new Set();
   const kindBox = document.getElementById("kind-filter");
+  const authorSel = document.getElementById("filter-author");
+  people.slice().sort((a, b) => a.name.localeCompare(b.name, "pt")).forEach(p => authorSel.add(new Option(p.name, p.id)));
+  authorSel.addEventListener("change", () => {
+    unlock();
+    // Se o ano escolhido é anterior à primeira publicação da pessoa, volta para a rede completa
+    const n = allNodes.find(m => m.id === authorSel.value);
+    if (n && !n.active) { stopAnim(); setYear(2027); } else applyKindFilter();
+  });
   function applyKindFilter() {
-    const inKind = n => !kindSel.size || kindSel.has(n.kind);
+    const who = authorSel.value;
+    // Publicação dentro dos dois filtros: tipo e coautor
+    const pubOk = p => (!kindSel.size || kindSel.has(p.kind)) && (!who || allEdges.some(e => e.active && e.target.id === p.id && e.source.id === who));
     allNodes.forEach(n => {
-      const ok = n.type === "pub" ? inKind(n) : allEdges.some(e => e.active && e.source.id === n.id && inKind(e.target));
+      const ok = n.type === "pub" ? pubOk(n)
+        : who ? n.id === who
+        : allEdges.some(e => e.active && e.source.id === n.id && pubOk(e.target));
       nodeGroups[n.id].g.classList.toggle("fora", !ok);
     });
-    linkEls.forEach(l => l.el.classList.toggle("fora", !inKind(l.edge.target)));
+    linkEls.forEach(l => l.el.classList.toggle("fora", !pubOk(l.edge.target) || (!!who && l.edge.source.id !== who)));
     kindBox.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.kind ? kindSel.has(b.dataset.kind) : !kindSel.size));
   }
   kindBox.innerHTML = `<span>Mostrar:</span><button type="button" class="kind-btn" data-kind="">Todos</button>` +
@@ -1029,7 +1049,7 @@
         const n  = cluster.getChildCount();
         return L.divIcon({
           className: "",
-          html: `<div style="width:32px;height:32px;border-radius:50%;background:${bg};border:2px solid #fff;box-shadow:0 0 0 1.5px ${bg};display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;font-family:system-ui">${n}</div>`,
+          html: `<div style="width:32px;height:32px;border-radius:50%;background:${bg};border:2px solid #fff;box-shadow:0 0 0 1.5px ${bg};display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;font-family:inherit">${n}</div>`,
           iconSize: [32, 32],
           iconAnchor: [16, 16]
         });
