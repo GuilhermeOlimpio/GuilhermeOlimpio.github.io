@@ -6,13 +6,14 @@
   <title>Blog · Guilherme Olímpio Fagundes</title>
   <style>
     body { font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif; margin: 0; padding: 0; color: #222; background: #fff; line-height: 1.6; }
+    .profile-photo { width: 120px; border-radius: 4px; margin-bottom: 1rem; }
     header { max-width: 800px; margin: 3rem auto 2rem; padding: 0 1rem; }
     header h1 { margin-bottom: 0.2rem; }
     header p  { margin-top: 0; color: #555; }
     nav { margin-top: 1rem; }
     nav a { margin-right: 1rem; text-decoration: none; color: #0055aa; }
     nav a:hover { text-decoration: underline; }
-    nav a.active { font-weight: 600; border-bottom: 2px solid #0055aa; }
+    nav a.active { border-bottom: 2px solid #0055aa; }
     main { max-width: 800px; margin: 0 auto; padding: 0 1rem 4rem; }
     footer { max-width: 800px; margin: 2rem auto; padding: 0 1rem; font-size: 0.9rem; color: #666; }
 
@@ -90,14 +91,16 @@
 <body>
 
 <header>
+  <a href="index.html"><img src="assets/images/profile.JPG" alt="Guilherme Olímpio Fagundes" class="profile-photo" /></a>
   <h1><a href="index.html" style="text-decoration:none;color:inherit;">Guilherme Olímpio Fagundes</a></h1>
   <p>Mestrando pelo Programa de Pós-Graduação em Sociologia da Universidade de São Paulo</p>
   <nav>
-    <a href="index.html">Início</a>
+    <a href="index.html#about">Sobre</a>
+    <a href="blog.html" class="active">Blog</a>
     <a href="index.html#research">Pesquisas</a>
     <a href="index.html#publications">Publicações</a>
+    <a href="index.html#courses">Ensino</a>
     <a href="index.html#events">Eventos</a>
-    <a href="blog.html" class="active">Blog</a>
     <a href="index.html#cv">CV</a>
     <a href="index.html#contact">Contato</a>
   </nav>
