@@ -19,12 +19,21 @@ const nomes=[...new Set(livros.map(l=>l.assunto))].sort((a,b)=>conta(b)-conta(a)
 function isbn10(s){if(s.length===10)return s;const b=s.slice(3,12);let t=0;for(let i=0;i<9;i++)t+=(10-i)*b[i];const d=(11-t%11)%11;return b+(d===10?'X':d)}
 function chip(txt,n,v){const b=$('button','area',txt);b.append($('sup','',n));b.setAttribute('aria-pressed',area===v);
   b.onclick=()=>{area=v;aberto=null;desenha()};return b}
+// Capa: foto própria, depois Amazon e Open Library pelo ISBN. Baixada uma vez por livro e guardada em l.img.
+// Imagem ausente vem com 1 pixel; deitada é página interna.
+function buscaCapa(l){return l.busca||=(async()=>{
+  const fontes=l.capa?[l.capa]:l.isbn?[`https://images-na.ssl-images-amazon.com/images/P/${isbn10(l.isbn)}.01.L.jpg`,`https://covers.openlibrary.org/b/isbn/${l.isbn}-L.jpg?default=false`]:[];
+  for(const u of fontes){const i=new Image();i.alt='';i.referrerPolicy='no-referrer';i.src=u;
+    try{await i.decode()}catch(e){continue}
+    if(i.naturalWidth>20&&i.naturalWidth<i.naturalHeight)return l.img=i}
+  return null})()}
+// Adianta as capas das lombadas visíveis (e das próximas), para abrirem sem espera.
+const olho='IntersectionObserver'in window&&!navigator.connection?.saveData?new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){olho.unobserve(e.target);buscaCapa(livros[e.target.dataset.id])}}),{rootMargin:'300px'}):null;
 function capa(l){const c=$('span','capa');c.style.cssText=`background:${l.cor[0]};color:${l.cor[1]}`;
   c.append($('span','capa-t',l.titulo),$('span','capa-a',curtoA(l.autor)));c.style.setProperty('--faixa',l.cor[2]);
-  // Capa: foto própria, depois Amazon e Open Library pelo ISBN. Imagem ausente vem com 1 pixel; deitada é página interna.
-  const fontes=l.capa?[l.capa]:l.isbn?[`https://images-na.ssl-images-amazon.com/images/P/${isbn10(l.isbn)}.01.L.jpg`,`https://covers.openlibrary.org/b/isbn/${l.isbn}-L.jpg?default=false`]:[];
-  const tenta=()=>{const u=fontes.shift();if(!u)return;const i=new Image();i.alt='';i.referrerPolicy='no-referrer';
-    i.onload=()=>i.naturalWidth>20&&i.naturalWidth<i.naturalHeight?c.append(i):tenta();i.onerror=tenta;i.src=u};tenta();
+  if(l.img){l.img.classList.remove('surge');c.append(l.img)}
+  else buscaCapa(l).then(i=>{if(i&&c.isConnected){i.classList.add('surge');c.append(i)}});
   return c}
 function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.titulo} · ${curtoA(l.autor)}`;b.setAttribute('aria-label',b.title);
   const ab=aberto===l.id;b.setAttribute('aria-expanded',ab);
@@ -36,6 +45,7 @@ function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.tit
     const t=$('span','lt',curto);t.style.fontSize=fs+'px';t.style.maxHeight=esp+'px';if(duas)t.style.whiteSpace='normal';s.append(t);
     if(l.larg>=26)s.append($('span','la',(partes(l.autor)[0].match(/((Du|De|Le|Van|Von) )?\S+$/)||[''])[0]));
     b.append(s)}
+  if(!l.busca)olho?.observe(b);b.onpointerenter=()=>buscaCapa(l);
   b.onclick=()=>{aberto=ab?null:l.id;desenha(l.id)};return b}
 function ficha(l){const d=$('div','ficha');const x=$('button','fechar','×');x.setAttribute('aria-label','Fechar');x.onclick=()=>{aberto=null;desenha(l.id)};
   const linha=[l.editora,l.ano,l.paginas&&l.paginas+' p.',l.idioma].filter(Boolean).join(' · ');
@@ -45,7 +55,7 @@ function desenha(foco){
   areas.replaceChildren(chip('Todos',livros.length,''),...nomes.map(n=>chip(n,livros.filter(l=>l.assunto===n).length,n)));
   const q=norm(busca.value.trim());
   const vis=livros.filter(l=>(!area||l.assunto===area)&&(!q||norm(l.titulo+' '+l.autor+' '+(l.editora||'')).includes(q)));
-  raiz.replaceChildren();raiz.className=modo;
+  olho?.disconnect();raiz.replaceChildren();raiz.className=modo;
   if(!vis.length){raiz.append($('p','vazio','Nenhum livro encontrado.'));return}
   for(const n of nomes){const g=vis.filter(l=>l.assunto===n);if(!g.length)continue;
     const larga=g.reduce((s,l)=>s+l.larg+2,0)>300;const s=$('section','secao'+(larga?'':' curta')),h=$('h3','',n);h.append($('sup','',g.length));s.append(h);
