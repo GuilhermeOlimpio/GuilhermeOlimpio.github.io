@@ -5,7 +5,7 @@ const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCas
 // fundo, texto, faixa
 const CORES=[['#b3261e','#fff','#f2d7b6'],['#17345c','#fff','#e8b23a'],['#f3efe4','#111','#b3261e'],['#e0a21b','#111','#111'],['#1f5b3f','#fff','#f3efe4'],['#111','#fff','#b3261e'],['#d9d9d6','#111','#444'],['#d4581f','#fff','#17345c'],['#5a2a4d','#fff','#e0a21b'],['#3f7fa8','#fff','#fff'],['#fff','#111','#1f5b3f'],['#6d4a32','#fff','#e8d9bd'],['#a9c3b0','#111','#1f5b3f'],['#27464a','#fff','#d4581f']];
 const raiz=document.getElementById('estantes'),busca=document.getElementById('busca'),areas=document.getElementById('areas');
-let area='',modo='lombadas',aberto=null;
+let area='',sub='',modo='lombadas',aberto=null;
 let dados;
 try{const r=await fetch('estante/livros.json',{cache:'no-cache'});if(!r.ok)throw 0;dados=await r.json()}
 catch(e){raiz.textContent='Não foi possível carregar a estante agora.';return}
@@ -18,12 +18,17 @@ const livros=dados.map((l,i)=>{const h=hash(l.titulo+l.autor);const p=l.paginas|
 function doTom(t){const c=[1,3,5].map(i=>parseInt(t.slice(i,i+2),16)),claro=c[0]*.3+c[1]*.59+c[2]*.11>140;
   return[t,claro?'#111':'#fff',`rgb(${c.map(v=>Math.round(claro?v*.72:v+(255-v)*.28))})`]}
 let ant=-1;livros.forEach(l=>{let c=l.h%CORES.length;if(c===ant)c=(c+5)%CORES.length;ant=c;l.cor=l.tom?doTom(l.tom):CORES[c]});
+// Sub-áreas de um grupo de livros, da maior para a menor; quem não tem fica por último, sem etiqueta.
+const subs=g=>{const m=new Map();g.forEach(l=>{const k=l.subarea||'';m.set(k,[...(m.get(k)||[]),l])});return[...m].sort((a,b)=>!a[0]-!b[0]||b[1].length-a[1].length)};
+const subareas=$('div');subareas.id='subareas';areas.after(subareas);
 const conta=n=>livros.filter(l=>l.assunto===n).length;
 const nomes=[...new Set(livros.map(l=>l.assunto))].sort((a,b)=>conta(b)-conta(a));
 
 function isbn10(s){if(s.length===10)return s;const b=s.slice(3,12);let t=0;for(let i=0;i<9;i++)t+=(10-i)*b[i];const d=(11-t%11)%11;return b+(d===10?'X':d)}
 function chip(txt,n,v){const b=$('button','area',txt);b.append($('sup','',n));b.setAttribute('aria-pressed',area===v);
-  b.onclick=()=>{area=v;aberto=null;desenha()};return b}
+  b.onclick=()=>{area=v;sub='';aberto=null;desenha()};return b}
+function chipSub(n,q){const b=$('button','area',n);b.append($('sup','',q));b.setAttribute('aria-pressed',sub===n);
+  b.onclick=()=>{sub=sub===n?'':n;aberto=null;desenha()};return b}
 // Capa: foto própria, depois Amazon e Open Library pelo ISBN. Baixada uma vez por livro e guardada em l.img.
 // Imagem ausente vem com 1 pixel; deitada é página interna.
 function buscaCapa(l){return l.busca||=(async()=>{
@@ -70,16 +75,21 @@ function desenha(foco){
 function monta(foco){
   const pos={};raiz.querySelectorAll('.prateleira').forEach(p=>pos[p.dataset.a]=p.scrollLeft);
   areas.replaceChildren(chip('Todos',livros.length,''),...nomes.map(n=>chip(n,livros.filter(l=>l.assunto===n).length,n)));
+  subareas.replaceChildren(...(area?subs(livros.filter(l=>l.assunto===area)).filter(([n])=>n).map(([n,g])=>chipSub(n,g.length)):[]));
   const q=norm(busca.value.trim());
-  const vis=livros.filter(l=>(!area||l.assunto===area)&&(!q||norm(l.titulo+' '+l.autor+' '+(l.editora||'')).includes(q)));
+  const vis=livros.filter(l=>(!area||l.assunto===area)&&(!sub||l.subarea===sub)&&(!q||norm(l.titulo+' '+l.autor+' '+(l.editora||'')+' '+(l.subarea||'')).includes(q)));
   olho?.disconnect();raiz.replaceChildren();raiz.className=modo;
   if(!vis.length){raiz.append($('p','vazio','Nenhum livro encontrado.'));return}
   for(const n of nomes){const g=vis.filter(l=>l.assunto===n);if(!g.length)continue;
-    const larga=g.reduce((s,l)=>s+l.larg+2,0)>300;const s=$('section','secao'+(larga?'':' curta')),h=$('h3'),ht=$('span','',n);ht.append($('sup','',g.length));h.append(ht);s.append(h);
-    if(modo==='lombadas'){const p=$('div','prateleira');p.dataset.a=n;p.style.minHeight=(larga?Math.max(...g.map(l=>l.alt)):288)+14+'px';g.forEach(l=>p.append(livro(l)));s.append(p);
+    const gs=subs(g),div=!sub&&gs.some(([k])=>k);
+    const larga=div||g.reduce((s,l)=>s+l.larg+2,0)>300;const s=$('section','secao'+(larga?'':' curta')),h=$('h3'),ht=$('span','',n);ht.append($('sup','',g.length));h.append(ht);s.append(h);
+    if(modo==='lombadas'){const p=$('div','prateleira');p.dataset.a=n;p.style.minHeight=(larga?Math.max(...g.map(l=>l.alt)):288)+14+'px';
+      if(div)for(const[k,x]of gs){const gr=$('div','grupo'),f=$('div','fila');x.forEach(l=>f.append(livro(l)));gr.append(f,$('span','etiqueta',k));p.append(gr)}
+      else g.forEach(l=>p.append(livro(l)));
+      p.classList.toggle('dividida',div);s.append(p);
       const a=g.find(l=>l.id===aberto);if(a)s.append(ficha(a));raiz.append(s);p.scrollLeft=pos[n]||0}
-    else{const u=$('ul','lista');g.forEach(l=>{const li=$('li');li.append($('span','li-t',l.titulo),$('span','li-a',l.autor));u.append(li)});s.append(u);raiz.append(s)}}
-  if(foco!=null){const b=raiz.querySelector(`[data-id="${foco}"]`);if(b){b.focus({preventScroll:true});const p=b.parentNode,m=b.offsetLeft-p.offsetLeft;
+    else{const u=$('ul','lista');(div?gs:[['',g]]).forEach(([k,x])=>{if(k)u.append($('li','li-sub',k));x.forEach(l=>{const li=$('li');li.append($('span','li-t',l.titulo),$('span','li-a',l.autor));u.append(li)})});s.append(u);raiz.append(s)}}
+  if(foco!=null){const b=raiz.querySelector(`[data-id="${foco}"]`);if(b){b.focus({preventScroll:true});const p=b.closest('.prateleira'),m=b.offsetLeft-p.offsetLeft;
     if(aberto===foco){b.style.animation='none';const w=b.offsetWidth;if(m<p.scrollLeft||m+w>p.scrollLeft+p.clientWidth)p.scrollLeft=m-(p.clientWidth-w)/2}}}}
 busca.oninput=()=>{aberto=null;desenha()};
 document.querySelectorAll('[data-modo]').forEach(b=>b.onclick=()=>{modo=b.dataset.modo;aberto=null;document.querySelectorAll('[data-modo]').forEach(o=>o.setAttribute('aria-pressed',o===b));desenha()});

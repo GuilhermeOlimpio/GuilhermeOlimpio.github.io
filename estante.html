@@ -14,11 +14,16 @@ main{max-width:800px;margin:0 auto;padding:0 1rem 4rem}
 .modos [aria-pressed=true]{background:#fff;color:#000;box-shadow:0 1px 3px #0003}
 #busca{width:100%;box-sizing:border-box;margin:1rem 0 .8rem;padding:.6rem 0;border:0;border-bottom:1px solid var(--linha);border-radius:0;font:inherit;background:none;outline-offset:0}
 #areas{display:flex;flex-wrap:wrap;gap:.1rem 1.1rem;margin-bottom:1.6rem}
+#subareas:empty{display:none}#subareas{display:flex;flex-wrap:wrap;gap:0 1rem;margin:-1.1rem 0 1.6rem}#subareas .area{font-size:.86rem}
 .area{border:0;background:none;padding:.35rem 0;font-size:.95rem;color:var(--texto-3);cursor:pointer}
 .area[aria-pressed=true]{color:#000;font-weight:700}
 .inicio sup{font-size:.68em;margin-left:.15em;font-weight:400;color:var(--texto-3);line-height:0}
 .secao{margin-bottom:2.4rem}.secao h3{margin:0 0 .5rem;font-size:1.1rem}
 .prateleira{display:flex;align-items:flex-end;gap:2px;overflow-x:auto;border-bottom:2px solid #000;scrollbar-width:thin;scrollbar-color:var(--linha) transparent}
+/* Divisórias por sub-área: a tábua é contínua e a etiqueta acompanha a rolagem. */
+.dividida{border-bottom:0;align-items:stretch;gap:0}.grupo{flex:none;display:flex;flex-direction:column;min-width:0}.grupo:last-child{flex:1 0 auto}
+.fila{flex:1;display:flex;align-items:flex-end;gap:2px;padding-right:22px;border-bottom:2px solid #000}
+.etiqueta{position:sticky;left:0;align-self:flex-start;padding:.4rem 1rem .45rem 0;min-height:1.2em;font-size:.8rem;line-height:1.2;color:var(--texto-3);white-space:nowrap}
 .livro{flex:none;width:var(--w);padding:0;border:0;background:none;cursor:pointer;position:relative;transition:transform .18s}
 .livro:focus-visible{outline-offset:-3px}
 @media(hover:hover){.livro[aria-expanded=false]:hover{transform:translateY(-8px)}}
@@ -43,6 +48,7 @@ main{max-width:800px;margin:0 auto;padding:0 1rem 4rem}
 .ficha p{margin:.25rem 0 0}.ficha-d,.ficha-n{color:var(--texto-3);font-size:.92rem}
 .fechar{position:absolute;right:0;top:.6rem;width:40px;height:40px;border:0;background:none;font-size:1.6rem;cursor:pointer}
 .lista{list-style:none;margin:0;padding:0;border-top:2px solid #000}.lista li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1rem;padding:.55rem 0;border-bottom:1px solid var(--linha)}
+.lista .li-sub{padding-top:1.1rem;font-size:.86rem;color:var(--texto-3)}
 .li-t{font-weight:700}.li-a{color:var(--texto-2)}
 @media(prefers-reduced-motion:reduce){.livro{transition:none;animation:none!important}}
 #estantes.lombadas{display:flex;flex-wrap:wrap;column-gap:2rem}.lombadas .secao{flex:1 1 100%;min-width:0}.lombadas .curta{flex:1 1 40%}
@@ -87,6 +93,6 @@ footer{max-width:800px;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var
 
 <footer><p>© 2026 Guilherme Olímpio Fagundes · <a href="blog.html">Blog</a></p></footer>
 
-<script src="estante.js?v=d0061a8d"></script>
+<script src="estante.js?v=001eb40e"></script>
 </body>
 </html>
