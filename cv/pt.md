@@ -116,12 +116,23 @@ Temas de interesse: estratificação social; sociologia econômica do desenvolvi
 
 ## Formação complementar
 
-- 2024 :: Introdução à Análise de Correspondências Múltiplas (12h), Universidade de São Paulo
+- 2026 :: Changement, Technologie et Innovation (30h), Aix-Marseille Université
+- 2026 :: Sociologie du travail et des organisations (30h), Aix-Marseille Université
+- 2025 :: Geometric Data Analysis Workshop (45h), École Normale Supérieure Paris-Saclay
+- 2025 :: Integrating Case Studies and Regression (35h), Universidade de São Paulo
+- 2025 :: Advanced Issues in Multi-Method Research (35h), Universidade de São Paulo
+- 2025 :: Análise reconstrutiva de narrativas biográficas (3h), Sociedade Brasileira de Sociologia
+- 2024 :: Introdução à Análise de Correspondência Múltipla para as Ciências Sociais (9h), Universidade de São Paulo
 - 2023 :: Processamento de linguagem natural aplicado à ciência política e à análise de políticas públicas (60h), Universidade de São Paulo
-- 2023 :: Análise de Correspondências Múltiplas: teoria e prática (4h), Universidade Federal do Pará
+- 2023 :: Análise de Correspondência Múltipla na Sociologia: teoria e prática (2h), Sociedade Brasileira de Sociologia
 - 2023 :: Etnografia multiespécies (4h), Universidade de São Paulo
-- 2023 :: Tecendo territórios por métodos móveis (4h), Universidade de São Paulo
-- 2021 :: Introdução à linguagem R (9h), Universidade de São Paulo
+- 2022 :: Karl Korsch e György Lukács: 100 anos da renovação do marxismo (12h), Universidade de São Paulo
+- 2022 :: Métodos e técnicas de pesquisa em instituições de segurança pública (9h), Universidade de São Paulo
+- 2022 :: Weaving Territories Through Mobile Methods (4h), Universidade de São Paulo
+- 2021 :: Introdução à programação em linguagem R (9h), Universidade de São Paulo
+- 2020 :: Classical Sociological Theory (MOOC, Coursera) (25h), Universiteit van Amsterdam
+- 2019 :: As teorias sociológicas da ignorância (8h), Universidade de São Paulo
+- 2019 :: Introdução à Escola do Capitalismo Global: William I. Robinson (8h), Universidade de São Paulo
 
 ## Idiomas
 

@@ -116,12 +116,23 @@ Research interests: social stratification; economic sociology of development and
 
 ## Complementary training
 
-- 2024 :: Introduction to Multiple Correspondence Analysis (12h), University of São Paulo
+- 2026 :: Changement, Technologie et Innovation (30h), Aix-Marseille Université
+- 2026 :: Sociologie du travail et des organisations (30h), Aix-Marseille Université
+- 2025 :: Geometric Data Analysis Workshop (45h), École Normale Supérieure Paris-Saclay
+- 2025 :: Integrating Case Studies and Regression (35h), University of São Paulo
+- 2025 :: Advanced Issues in Multi-Method Research (35h), University of São Paulo
+- 2025 :: Reconstructive Analysis of Biographical Narratives (3h), Brazilian Sociological Society
+- 2024 :: Introduction to Multiple Correspondence Analysis for the Social Sciences (9h), University of São Paulo
 - 2023 :: Applied Natural Language Processing for Political Science and Policy Analysis (60h), University of São Paulo
-- 2023 :: Multiple Correspondence Analysis: Theory and Practice (4h), Federal University of Pará
+- 2023 :: Multiple Correspondence Analysis in Sociology: Theory and Practice (2h), Brazilian Sociological Society
 - 2023 :: Multispecies Ethnography (4h), University of São Paulo
-- 2023 :: Weaving Territories Through Mobile Methods (4h), University of São Paulo
-- 2021 :: Introduction to the R Language (9h), University of São Paulo
+- 2022 :: Karl Korsch and György Lukács: 100 Years of the Renewal of Marxism (12h), University of São Paulo
+- 2022 :: Research Methods and Techniques in Public Security Institutions (9h), University of São Paulo
+- 2022 :: Weaving Territories Through Mobile Methods (4h), University of São Paulo
+- 2021 :: Introduction to Programming in R (9h), University of São Paulo
+- 2020 :: Classical Sociological Theory (MOOC, Coursera) (25h), Universiteit van Amsterdam
+- 2019 :: Sociological Theories of Ignorance (8h), University of São Paulo
+- 2019 :: Introduction to the Global Capitalism School: William I. Robinson (8h), University of São Paulo
 
 ## Languages
 

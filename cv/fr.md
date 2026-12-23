@@ -116,12 +116,23 @@ Thèmes de recherche : stratification sociale ; sociologie économique du dév
 
 ## Formation complémentaire
 
-- 2024 :: Introduction à l’analyse des correspondances multiples (12 h), Université de São Paulo
+- 2026 :: Changement, Technologie et Innovation (30 h), Aix-Marseille Université
+- 2026 :: Sociologie du travail et des organisations (30 h), Aix-Marseille Université
+- 2025 :: Geometric Data Analysis Workshop (45 h), École Normale Supérieure Paris-Saclay
+- 2025 :: Integrating Case Studies and Regression (35 h), Université de São Paulo
+- 2025 :: Advanced Issues in Multi-Method Research (35 h), Université de São Paulo
+- 2025 :: Analyse reconstructive de récits biographiques (3 h), Société brésilienne de sociologie
+- 2024 :: Introduction à l’analyse des correspondances multiples pour les sciences sociales (9 h), Université de São Paulo
 - 2023 :: Traitement automatique du langage appliqué à la science politique et à l’analyse des politiques publiques (60 h), Université de São Paulo
-- 2023 :: Analyse des correspondances multiples : théorie et pratique (4 h), Université fédérale du Pará
+- 2023 :: Analyse des correspondances multiples en sociologie : théorie et pratique (2 h), Société brésilienne de sociologie
 - 2023 :: Ethnographie multi-espèces (4 h), Université de São Paulo
-- 2023 :: Tisser des territoires par les méthodes mobiles (4 h), Université de São Paulo
-- 2021 :: Introduction au langage R (9 h), Université de São Paulo
+- 2022 :: Karl Korsch et György Lukács : 100 ans du renouveau du marxisme (12 h), Université de São Paulo
+- 2022 :: Méthodes et techniques de recherche dans les institutions de sécurité publique (9 h), Université de São Paulo
+- 2022 :: Weaving Territories Through Mobile Methods (4 h), Université de São Paulo
+- 2021 :: Introduction à la programmation en langage R (9 h), Université de São Paulo
+- 2020 :: Classical Sociological Theory (MOOC, Coursera) (25 h), Universiteit van Amsterdam
+- 2019 :: Les théories sociologiques de l’ignorance (8 h), Université de São Paulo
+- 2019 :: Introduction à l’école du capitalisme global : William I. Robinson (8 h), Université de São Paulo
 
 ## Langues
 

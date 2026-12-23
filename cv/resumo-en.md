@@ -1,4 +1,4 @@
-papel: Sociologist · Research and data analysis
+papel: Sociologist, data analyst, and data scientist
 links: [guilherme.olimpio@usp.br](mailto:guilherme.olimpio@usp.br) | [linkedin.com/in/gofagundes](https://www.linkedin.com/in/gofagundes/) | [github.com/GuilhermeOlimpio](https://github.com/GuilhermeOlimpio) | [guilhermeolimpio.github.io](https://guilhermeolimpio.github.io)
 
 Sociologist with six years of research experience at the University of São Paulo (USP), including the Center for Artificial Intelligence (C4AI), work at Cebrap, and a research stay in France. Covers the full research cycle, from design and data collection to statistical analysis and communication of results, combining quantitative and qualitative methods. Completing an MBA in Data Science and Analytics (USP/ESALQ) in February 2027.
@@ -6,7 +6,7 @@ Sociologist with six years of research experience at the University of São Paul
 ## Skills
 
 - Programming :: R, Python, MySQL
-- Analysis :: Multivariate statistics, regression, multiple correspondence analysis, network analysis, machine learning, natural language processing
+- Analysis :: Multivariate statistics, regression, multiple correspondence analysis, network analysis; basic machine learning and natural language processing
 - Research :: Research design, surveys, interviews, focus groups, observation, and document analysis
 - Tools :: Google Colab, Gephi, Network Canvas, LaTeX, GitHub
 - Languages :: French (intermediate, DELF B2), English (intermediate, excellent reading), and Spanish (basic reading)

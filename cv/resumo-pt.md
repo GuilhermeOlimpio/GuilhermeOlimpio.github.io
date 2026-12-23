@@ -1,4 +1,4 @@
-papel: Sociólogo · Pesquisa e análise de dados
+papel: Sociólogo, analista e cientista de dados
 links: [guilherme.olimpio@usp.br](mailto:guilherme.olimpio@usp.br) | [linkedin.com/in/gofagundes](https://www.linkedin.com/in/gofagundes/) | [github.com/GuilhermeOlimpio](https://github.com/GuilhermeOlimpio) | [guilhermeolimpio.github.io](https://guilhermeolimpio.github.io)
 
 Sociólogo com seis anos de experiência em pesquisa na USP, com passagens pelo Center for Artificial Intelligence (C4AI) e pelo Cebrap e período na França. Trabalha com o ciclo completo da pesquisa, do desenho e da coleta de dados à análise estatística e à comunicação dos resultados, combinando métodos quantitativos e qualitativos. Conclui o MBA em Data Science e Analytics (USP/ESALQ) em fevereiro de 2027.
@@ -6,7 +6,7 @@ Sociólogo com seis anos de experiência em pesquisa na USP, com passagens pelo 
 ## Competências
 
 - Programação :: R, Python, MySQL
-- Análise :: Estatística multivariada, regressão, análise de correspondências múltiplas, análise de redes, aprendizado de máquina, processamento de linguagem natural
+- Análise :: Estatística multivariada, regressão, análise de correspondências múltiplas, análise de redes; noções de aprendizado de máquina e de processamento de linguagem natural
 - Pesquisa :: Desenho de pesquisa, questionários (survey), entrevistas, grupos focais, observação e análise documental
 - Ferramentas :: Google Colab, Gephi, Network Canvas, LaTeX, GitHub
 - Idiomas :: Francês (intermediário, DELF B2), inglês (intermediário, leitura excelente) e espanhol (leitura instrumental)
