@@ -1,7 +1,5 @@
----
 papel: Doutorando em Sociologia
 endereco: Departamento de Sociologia, Universidade de São Paulo (USP) | Av. Prof. Luciano Gualberto, 315, Butantã, São Paulo, SP, 05508-010, Brasil
----
 
 Doutorando no Programa de Pós-Graduação em Sociologia da Universidade de São Paulo (USP), com projeto sobre desigualdades relacionais e permanência no ensino superior brasileiro. Mestre em Sociologia (2026) pela mesma universidade, com dissertação sobre estruturas de desigualdade e empreendedorismo de base tecnológica e estágio de pesquisa no Laboratoire d’Économie et de Sociologie du Travail (LEST), na França. Combina análise geométrica de dados, análise de redes pessoais e métodos qualitativos.
 

@@ -1,7 +1,5 @@
----
 papel: Doctorant en sociologie
 endereco: Département de sociologie, Université de São Paulo (USP) | Av. Prof. Luciano Gualberto, 315, Butantã, São Paulo, SP, 05508-010, Brésil
----
 
 Doctorant au sein du programme d’études supérieures en sociologie de l’Université de São Paulo (USP), avec un projet sur les inégalités relationnelles et la persévérance dans l’enseignement supérieur brésilien. Titulaire d’un master de sociologie (2026) de la même université, avec un mémoire sur les structures d’inégalité et l’entrepreneuriat technologique et un séjour de recherche au Laboratoire d’Économie et de Sociologie du Travail (LEST), en France. Il associe analyse géométrique des données, analyse de réseaux personnels et méthodes qualitatives.
 

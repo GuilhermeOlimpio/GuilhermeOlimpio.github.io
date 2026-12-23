@@ -1,7 +1,5 @@
----
 papel: PhD Student in Sociology
 endereco: Department of Sociology, University of São Paulo (USP) | Av. Prof. Luciano Gualberto, 315, Butantã, São Paulo, SP, 05508-010, Brazil
----
 
 PhD student in the Graduate Program in Sociology at the University of São Paulo (USP), working on relational inequalities and student retention in Brazilian higher education. MA in Sociology (2026) from the same university, with a thesis on structures of inequality and technology-based entrepreneurship and a research stay at the Laboratoire d’Économie et de Sociologie du Travail (LEST), France. His work combines geometric data analysis, personal network analysis, and qualitative methods.
 

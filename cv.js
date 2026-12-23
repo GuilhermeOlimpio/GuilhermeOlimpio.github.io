@@ -11,7 +11,7 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 const linha=s=>esc(s).replace(/\[([^\[\]]+)\]\((https?:[^\s)]+|mailto:[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')
   .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
 function html(md){
-  const m=md.match(/^---\n([\s\S]*?)\n---\n/),dados=Object.fromEntries((m?m[1]:'').split('\n').filter(Boolean).map(l=>{const i=l.indexOf(':');return[l.slice(0,i).trim(),l.slice(i+1).trim()]}));
+  const m=md.match(/^((?:papel|endereco):.*\n)+/),dados=Object.fromEntries((m?m[0]:'').split('\n').filter(Boolean).map(l=>{const i=l.indexOf(':');return[l.slice(0,i).trim(),l.slice(i+1).trim()]}));
   let o='<div class="cv-topo"><p class="cv-nome">Guilherme Olímpio Fagundes</p><p class="cv-papel">'+linha(dados.papel||'')+'</p><p class="cv-end">'+(dados.endereco||'').split(' | ').map(linha).join('<br>')+'</p>'
     +'<p class="cv-end"><a href="mailto:guilherme.olimpio@usp.br">guilherme.olimpio@usp.br</a><span> · </span><a href="https://guilhermeolimpio.github.io">guilhermeolimpio.github.io</a><span> · </span><a href="https://orcid.org/0000-0002-5915-056X">ORCID 0000-0002-5915-056X</a></p></div>';
   let lista=false,secao=false,ano='';
