@@ -42,7 +42,7 @@ function capa(l){const c=$('span','capa');c.style.cssText=`background:${l.cor[0]
   return c}
 function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.titulo} · ${curtoA(l.autor)}`;b.setAttribute('aria-label',b.title);
   const ab=aberto===l.id;b.setAttribute('aria-expanded',ab);
-  b.style.cssText=`height:${l.alt}px;--w:${l.larg}px;--c:${Math.round(l.alt*.67)}px`;
+  b.style.cssText=`height:${l.alt}px;--w:${l.larg}px;--c:${Math.round(l.alt*(l.prop_capa||.67))}px`;
   if(ab)b.append(capa(l));
   else if(l.lombada){const s=$('span','lombada foto'),i=l.foto||=new Image();s.style.background=l.tom;if(!i.src){i.alt='';i.loading='lazy';i.draggable=false;i.src=l.lombada}
     i.onerror=()=>{delete l.lombada;b.replaceWith(livro(l))};s.append(i);b.append(s)}
