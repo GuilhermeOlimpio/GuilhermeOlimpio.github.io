@@ -10,7 +10,7 @@ Temas de interesse: estratificação social; sociologia econômica do desenvolvi
 - 2027– :: **Doutorado em Sociologia**, Universidade de São Paulo
   Projeto: Os mecanismos relacionais da permanência universitária: padrões longitudinais na Universidade de São Paulo, 2028–2030
   Orientação: Murillo Marschner Alves de Brito
-- 2027 :: **MBA em Data Science e Analytics**, ESALQ, Universidade de São Paulo
+- 2025–2027 :: **MBA em Data Science e Analytics**, ESALQ, Universidade de São Paulo
   Conclusão prevista: fevereiro de 2027
 - 2024–2026 :: **Mestrado em Sociologia**, Universidade de São Paulo
   Dissertação: *Estratificando uma incubadora: trajetórias típicas de empreendedores de start-ups de base tecnológica em São José dos Campos (SP)*
@@ -22,7 +22,7 @@ Temas de interesse: estratificação social; sociologia econômica do desenvolvi
 
 ## Experiência de pesquisa
 
-- 2026– :: Centro de Ciência de Dados para Estatísticas Públicas (CCDEP), Fundação Seade e USP
+- 2027– :: Centro de Ciência de Dados para Estatísticas Públicas (CCDEP), Fundação Seade e USP
 - 2025–2026 :: Coordenação Executiva do Eixo Métodos, Laboratório de Pesquisa Social (LAPS/USP)
 - 2022–2024 :: Pesquisador, Center for Artificial Intelligence (C4AI/USP)
   Efeitos sociais da inteligência artificial; mapeamento da pesquisa em IA nas Humanidades
@@ -94,16 +94,25 @@ Temas de interesse: estratificação social; sociologia econômica do desenvolvi
 - 2025 :: “Contribuições da análise de redes para a sociologia das mobilidades”. XXII Congresso Brasileiro de Sociologia, USP
 - 2025 :: “Empreendedorismo e redes pessoais: como redes e trajetórias podem revelar iniquidades sociais em uma aceleradora?”. Seminário Fluminense de Sociologia, UFF, Niterói
 - 2025 :: “A pesquisa em IA no Brasil”. SemioTalks2, USP
+- 2025 :: “Produção de conhecimento de IA nas Humanidades”. IA e Estado, USP
 - 2025 :: Apresentação da revista *Primeiros Estudos*. III Semana de Iniciação Científica em Ciências Sociais, USP
 - 2024 :: “Mapeamento da produção de conhecimento em Humanidades sobre IA”. 32º Simpósio Internacional de Iniciação Científica (SIICUSP), USP
 - 2023 :: “Seguindo políticas de cidades inteligentes”. Prêmio Sociólogos do Futuro, XXI Congresso Brasileiro de Sociologia, UFPA, Belém
 - 2023 :: “Cartografia de grupos de pesquisa em IA no Brasil”, com Glória Maria de Carvalho. 31º Simpósio Internacional de Iniciação Científica (SIICUSP), USP
 - 2023 :: “Sistemas de inovação on the move?”. I Seminário Interno MTTM, USP
 - 2022 :: “Seguindo políticas de cidades inteligentes?”. 30º Simpósio Internacional de Iniciação Científica (SIICUSP), USP
+- 2022 :: “O Programa de Monitoria (PEEG) na disciplina de Métodos e Técnicas de Pesquisa em Ciências Sociais”. VII Congresso de Graduação da USP
 - 2022 :: “Pertencimento e currículo em Ciências Sociais”. XVI Jornada de Ciências Sociais, USP
 - 2022 :: “Como o trabalho docente é experienciado na Educação 4.0?”. Graduação em Foco, UFMG
 - 2021 :: “Como o trabalho docente é experienciado na Educação 4.0?”, com Bernardo Ballardin. 29º Simpósio Internacional de Iniciação Científica (SIICUSP), USP
 - 2021 :: “Repórteres, Paraisópolis e pandemia: uma sociologia das representações individuais e coletivas”, com Hannah Lourdes Ramos, João Pedro Gomes Balanco, Iara Miranda e Antonio José de Medeiros Jr. I Métodos em Ação, USP
+
+## Organização de eventos
+
+- 2026 :: X Seminário Discente do Programa de Pós-Graduação em Sociologia (PPGS-USP)
+- 2024–2026 :: III, IV e V Métodos em Ação (USP)
+- 2025 :: Oficinas metodológicas do LAPS, Eixo Métodos (USP)
+- 2025 :: III Semana de Iniciação Científica em Ciências Sociais (USP)
 
 ## Formação complementar
 
@@ -120,17 +129,31 @@ Temas de interesse: estratificação social; sociologia econômica do desenvolvi
   Leitura: excelente · Oral: boa · Escrita: boa · Compreensão: boa
 - Inglês :: Intermediário
   Leitura: excelente · Oral: pouco · Escrita: boa · Compreensão: muito boa
-- Espanhol :: Instrumental, para leitura
+- Espanhol :: Instrumental
+  Leitura: instrumental · Oral: nenhuma · Escrita: nenhuma · Compreensão: instrumental
 
 ## Participação em eventos
 
-- 2024 :: I Fórum Brasileiro de Sociologia, USP
-- 2024 :: II Business and Science Connection, UNESP, São José dos Campos
-- 2023 :: 47º Encontro Anual da Anpocs, Unicamp
-- 2023 :: IV Escola de Ciência Avançada em Mobilidades: Memória e Futuro, USP
-- 2022 :: 46º Encontro Anual da Anpocs, Unicamp
-- 2022 :: Spatial Methods for Urban Sustainability (SMUS) Brazil, USP
-- 2021 :: Spatial Methods for Urban Sustainability (SMUS) Botswana, University of Botswana
-- 2021 :: III Escola de Ciência Avançada em Mobilidades: Métodos Móveis, USP
-- 2021 :: XX Congresso Brasileiro de Sociologia, UFPA
+- 2026 :: 50º Encontro Anual da Anpocs
+- 2025 :: Como estudar problemas públicos?
+- 2025 :: Democracia: gênese e consolidação
+- 2025 :: Diretrizes para o uso ético e responsável da IAG na pesquisa acadêmica
+- 2025 :: Fronteiras culturais e racialização
+- 2025 :: IX Fórum Brasileiro de Pós-Graduação em Ciência Política
+- 2025 :: O impacto das cotas: duas décadas de ação afirmativa no ensino superior brasileiro
+- 2025 :: Teoria e empiria na abordagem de percepções sobre desigualdades sociais
+- 2025 :: Violências no Brasil, contornos de um fenômeno
+- 2024 :: 48º Encontro Anual da Anpocs
+- 2024 :: I Fórum Brasileiro de Sociologia
+- 2024 :: Crioulo fortificado: enclaves transcoloniais e suas pós-vidas pós-coloniais, Ananya Kabir
+- 2024 :: O tempo na pesquisa sociológica: 55 anos entre a hipótese e a dialética da verificação, José de Souza Martins
+- 2023 :: 47º Encontro Anual da Anpocs
+- 2023 :: IV Escola de Ciência Avançada em Mobilidades: Memória e Futuro
+- 2022 :: 46º Encontro Anual da Anpocs
+- 2022 :: Será que isso é (auto)plágio?
+- 2021 :: Spatial Methods for Urban Sustainability (SMUS) Botswana
+- 2021 :: III Escola de Ciência Avançada em Mobilidades: Métodos Móveis
+- 2021 :: XVII Encontro Nacional da ABET: Crises e horizontes do trabalho a partir da periferia
+- 2021 :: XX Congresso Brasileiro de Sociologia
 - 2020 :: 10th NIC.br Annual Workshop on Survey Methodology
+- 2020 :: Florestan Fernandes: 100 anos

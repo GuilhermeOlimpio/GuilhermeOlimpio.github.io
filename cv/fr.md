@@ -10,7 +10,7 @@ Thèmes de recherche : stratification sociale ; sociologie économique du dév
 - 2027– :: **Doctorat en sociologie**, Université de São Paulo
   Projet : Les mécanismes relationnels de la persévérance universitaire : régularités longitudinales à l’Université de São Paulo, 2028-2030
   Direction : Murillo Marschner Alves de Brito
-- 2027 :: **MBA en science des données et analytique**, ESALQ, Université de São Paulo
+- 2025–2027 :: **MBA en science des données et analytique**, ESALQ, Université de São Paulo
   Fin prévue : février 2027
 - 2024–2026 :: **Master de sociologie**, Université de São Paulo
   Mémoire : *Estratificando uma incubadora* [Stratifier un incubateur : trajectoires typiques d’entrepreneurs de start-up technologiques à São José dos Campos, Brésil]
@@ -22,7 +22,7 @@ Thèmes de recherche : stratification sociale ; sociologie économique du dév
 
 ## Expérience de recherche
 
-- 2026– :: Centre de science des données pour les statistiques publiques (CCDEP), Fondation Seade et USP
+- 2027– :: Centre de science des données pour les statistiques publiques (CCDEP), Fondation Seade et USP
 - 2025–2026 :: Coordination exécutive de l’axe Méthodes, Laboratoire de recherche sociale (LAPS/USP)
 - 2022–2024 :: Chercheur, Center for Artificial Intelligence (C4AI/USP)
   Effets sociaux de l’intelligence artificielle ; cartographie de la recherche sur l’IA en sciences humaines
@@ -94,16 +94,25 @@ Thèmes de recherche : stratification sociale ; sociologie économique du dév
 - 2025 :: « Contribuições da análise de redes para a sociologia das mobilidades » [Apports de l’analyse de réseaux à la sociologie des mobilités]. XXIIe Congrès brésilien de sociologie, USP
 - 2025 :: « Empreendedorismo e redes pessoais: como redes e trajetórias podem revelar iniquidades sociais em uma aceleradora? » [Entrepreneuriat et réseaux personnels : comment réseaux et trajectoires peuvent-ils révéler des iniquités sociales dans un accélérateur ?]. Seminário Fluminense de Sociologia, UFF, Niterói
 - 2025 :: « A pesquisa em IA no Brasil » [La recherche sur l’IA au Brésil]. SemioTalks2, USP
+- 2025 :: « Produção de conhecimento de IA nas Humanidades » [Production de connaissances sur l’IA en sciences humaines]. IA e Estado, USP
 - 2025 :: Présentation de la revue *Primeiros Estudos*. IIIe Semaine d’initiation à la recherche en sciences sociales, USP
 - 2024 :: « Mapeamento da produção de conhecimento em Humanidades sobre IA » [Cartographie de la production de connaissances sur l’IA en sciences humaines]. 32e Symposium international d’initiation à la recherche (SIICUSP), USP
 - 2023 :: « Seguindo políticas de cidades inteligentes » [Suivre les politiques de villes intelligentes]. Prix Sociólogos do Futuro, XXIe Congrès brésilien de sociologie, UFPA, Belém
 - 2023 :: « Cartografia de grupos de pesquisa em IA no Brasil » [Cartographie des groupes de recherche sur l’IA au Brésil], avec Glória Maria de Carvalho. 31e Symposium international d’initiation à la recherche (SIICUSP), USP
 - 2023 :: « Sistemas de inovação on the move? » [Systèmes d’innovation on the move ?]. Ier Séminaire interne MTTM, USP
 - 2022 :: « Seguindo políticas de cidades inteligentes? » [Suivre les politiques de villes intelligentes ?]. 30e Symposium international d’initiation à la recherche (SIICUSP), USP
+- 2022 :: « O Programa de Monitoria (PEEG) na disciplina de Métodos e Técnicas de Pesquisa em Ciências Sociais » [Le programme de monitorat (PEEG) dans le cours de Méthodes et techniques de recherche en sciences sociales]. VIIe Congrès de premier cycle de l’USP
 - 2022 :: « Pertencimento e currículo em Ciências Sociais » [Appartenance et cursus en sciences sociales]. XVIe Journée de sciences sociales, USP
 - 2022 :: « Como o trabalho docente é experienciado na Educação 4.0? » [Comment le travail enseignant est-il vécu dans l’éducation 4.0 ?]. Graduação em Foco, UFMG
 - 2021 :: « Como o trabalho docente é experienciado na Educação 4.0? », avec Bernardo Ballardin. 29e Symposium international d’initiation à la recherche (SIICUSP), USP
 - 2021 :: « Repórteres, Paraisópolis e pandemia: uma sociologia das representações individuais e coletivas » [Reporters, Paraisópolis et pandémie : une sociologie des représentations individuelles et collectives], avec Hannah Lourdes Ramos, João Pedro Gomes Balanco, Iara Miranda et Antonio José de Medeiros Jr. I Métodos em Ação, USP
+
+## Organisation d’événements
+
+- 2026 :: Xe Séminaire doctoral de sociologie (PPGS-USP)
+- 2024–2026 :: IIIe, IVe et Ve Métodos em Ação [Méthodes en action] (USP)
+- 2025 :: Ateliers méthodologiques du LAPS, axe Méthodes (USP)
+- 2025 :: IIIe Semaine d’initiation à la recherche en sciences sociales (USP)
 
 ## Formation complémentaire
 
@@ -120,17 +129,31 @@ Thèmes de recherche : stratification sociale ; sociologie économique du dév
   Lecture : excellente · Expression orale : bonne · Écriture : bonne · Compréhension : bonne
 - Anglais :: Intermédiaire
   Lecture : excellente · Expression orale : limitée · Écriture : bonne · Compréhension : très bonne
-- Espagnol :: Compétence instrumentale, en lecture
+- Espagnol :: Instrumental
+  Lecture : instrumentale · Expression orale : aucune · Écriture : aucune · Compréhension : instrumentale
 
 ## Participation à des événements
 
-- 2024 :: Ier Forum brésilien de sociologie, USP
-- 2024 :: II Business and Science Connection, UNESP, São José dos Campos
-- 2023 :: 47e Rencontre annuelle de l’Anpocs, Unicamp
-- 2023 :: IVe École de sciences avancées sur les mobilités : mémoire et futur, USP
-- 2022 :: 46e Rencontre annuelle de l’Anpocs, Unicamp
-- 2022 :: Spatial Methods for Urban Sustainability (SMUS) Brazil, USP
-- 2021 :: Spatial Methods for Urban Sustainability (SMUS) Botswana, University of Botswana
-- 2021 :: IIIe École de sciences avancées sur les mobilités : méthodes mobiles, USP
-- 2021 :: XXe Congrès brésilien de sociologie, UFPA
+- 2026 :: 50e Rencontre annuelle de l’Anpocs
+- 2025 :: Como estudar problemas públicos? [Comment étudier les problèmes publics ?]
+- 2025 :: Democracia: gênese e consolidação [Démocratie : genèse et consolidation]
+- 2025 :: Diretrizes para o uso ético e responsável da IAG na pesquisa acadêmica [Lignes directrices pour un usage éthique et responsable de l’IA générative dans la recherche universitaire]
+- 2025 :: Fronteiras culturais e racialização [Frontières culturelles et racialisation]
+- 2025 :: IXe Forum brésilien des études supérieures en science politique
+- 2025 :: O impacto das cotas: duas décadas de ação afirmativa no ensino superior brasileiro [L’impact des quotas : deux décennies d’action affirmative dans l’enseignement supérieur brésilien]
+- 2025 :: Teoria e empiria na abordagem de percepções sobre desigualdades sociais [Théorie et empirie dans l’approche des perceptions des inégalités sociales]
+- 2025 :: Violências no Brasil, contornos de um fenômeno [Violences au Brésil, contours d’un phénomène]
+- 2024 :: 48e Rencontre annuelle de l’Anpocs
+- 2024 :: Ier Forum brésilien de sociologie
+- 2024 :: Crioulo fortificado: enclaves transcoloniais e suas pós-vidas pós-coloniais [Créole fortifié : enclaves transcoloniales et leurs après-vies postcoloniales], Ananya Kabir
+- 2024 :: O tempo na pesquisa sociológica: 55 anos entre a hipótese e a dialética da verificação [Le temps dans la recherche sociologique : 55 ans entre l’hypothèse et la dialectique de la vérification], José de Souza Martins
+- 2023 :: 47e Rencontre annuelle de l’Anpocs
+- 2023 :: IVe École de sciences avancées sur les mobilités : mémoire et futur
+- 2022 :: 46e Rencontre annuelle de l’Anpocs
+- 2022 :: Será que isso é (auto)plágio? [Est-ce de l’(auto)plagiat ?]
+- 2021 :: Spatial Methods for Urban Sustainability (SMUS) Botswana
+- 2021 :: IIIe École de sciences avancées sur les mobilités : méthodes mobiles
+- 2021 :: XVIIe Rencontre nationale de l’ABET (Association brésilienne d’études du travail)
+- 2021 :: XXe Congrès brésilien de sociologie
 - 2020 :: 10th NIC.br Annual Workshop on Survey Methodology
+- 2020 :: Florestan Fernandes: 100 anos [Florestan Fernandes : 100 ans]

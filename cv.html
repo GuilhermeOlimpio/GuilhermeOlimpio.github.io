@@ -9,13 +9,17 @@
   <link rel="stylesheet" href="tema.css?v=f89a9aca" />
   <style>
 main{max-width:800px;margin:0 auto;padding:0 1rem 3rem}
-.topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem 1rem;margin-bottom:1.6rem}.topo h2{margin:0}
+.topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem 1rem;margin-bottom:.9rem}.topo h2{margin:0}
 .acoes{display:flex;align-items:center;gap:1.1rem}
 #idiomas{display:flex;gap:.2rem}
 #idiomas a{padding:.45rem .5rem;font-size:.9rem;color:var(--texto-3);text-decoration:none}
 #idiomas a:hover{color:#000}#idiomas [aria-current]{color:#000;font-weight:700;text-decoration:underline;text-decoration-thickness:2px}
 #baixar{display:inline-flex;align-items:center;gap:.5rem;background:#000;color:#fff;text-decoration:none;font-size:.9rem;font-weight:700;padding:.55rem .95rem;border-radius:6px}
 #baixar:hover{background:#333}
+#versoes{display:flex;flex-wrap:wrap;gap:0 1.2rem;margin-bottom:1.6rem}
+#versoes a{font-family:var(--fonte-titulo);padding:.35rem 0;color:var(--texto-3);text-decoration:none;border-bottom:2px solid transparent}
+#versoes a:hover{color:#000}#versoes [aria-current]{color:#000;font-weight:600;border-color:#000}
+.resumo .cv-papel{display:block;font-size:1.1rem;color:#000}
 #cv{min-height:70vh}
 .cv-nome{display:none}.cv-topo{color:var(--texto-2);font-size:.95rem;line-height:1.55;margin-bottom:1.4rem}.cv-topo p{margin:0 0 .5rem}.cv-papel{display:none}
 .bio{margin:0 0 .8rem}
@@ -32,7 +36,7 @@ footer{max-width:800px;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var
 /* PDF e impressão: só o CV, com cabeçalho próprio */
 @page{size:A4;margin:18mm 19mm 17mm}
 @media print{
-  header,.topo,footer{display:none!important}
+  header,.topo,#versoes,footer{display:none!important}
   main{max-width:none;padding:0;margin:0}
   body.inicio{font-size:9.6pt;line-height:1.42}
   body.inicio{--fonte-texto:"TeX Gyre Heros",Arial,sans-serif}
@@ -45,6 +49,10 @@ footer{max-width:800px;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var
   #cv h3{font-size:12pt;margin-bottom:2.6mm;padding-bottom:.8mm;break-after:avoid}
   #cv h4{font-size:9.6pt;margin:3.6mm 0 1.8mm;break-after:avoid}#cv h3+h4{margin-top:0}
   #cv li{grid-template-columns:23mm minmax(0,1fr);gap:0 3mm;font-size:9.6pt;line-height:1.4;margin-bottom:1.7mm;break-inside:avoid}
+  /* Resumo profissional: uma página */
+  .resumo .cv-topo{margin-bottom:3.5mm}.resumo.resumo section{margin-top:4mm}
+  #cv.resumo h3{margin-bottom:1.8mm;font-size:11.5pt}#cv.resumo li{font-size:9.2pt;line-height:1.33;margin-bottom:1.15mm}
+  .resumo .cv-papel{font-size:11pt}
 }
   </style>
 </head>
@@ -80,11 +88,15 @@ footer{max-width:800px;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var
       <a id="baixar" href="cv/Fagundes_CV_pt.pdf" download><span aria-hidden="true">↓</span><span>Baixar PDF</span></a>
     </div>
   </div>
+  <div id="versoes" role="group" aria-label="Versão do CV">
+    <a href="cv.html" data-tipo="completo" aria-current="true">Acadêmico</a>
+    <a href="cv.html?tipo=resumo" data-tipo="resumo">Resumo profissional</a>
+  </div>
   <article id="cv"><noscript><p>Baixe o CV em PDF: <a href="cv/Fagundes_CV_pt.pdf">português</a>, <a href="cv/Fagundes_CV_en.pdf">English</a>, <a href="cv/Fagundes_CV_fr.pdf">français</a>.</p></noscript></article>
 </main>
 
 <footer><p>© 2026 Guilherme Olímpio Fagundes</p></footer>
 
-<script src="cv.js?v=a303b24e"></script>
+<script src="cv.js?v=318bf307"></script>
 </body>
 </html>

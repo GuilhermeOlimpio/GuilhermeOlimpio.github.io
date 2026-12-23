@@ -10,7 +10,7 @@ Research interests: social stratification; economic sociology of development and
 - 2027– :: **PhD in Sociology**, University of São Paulo
   Project: The relational mechanisms of student retention: longitudinal patterns at the University of São Paulo, 2028–2030
   Advisor: Murillo Marschner Alves de Brito
-- 2027 :: **MBA in Data Science and Analytics**, ESALQ, University of São Paulo
+- 2025–2027 :: **MBA in Data Science and Analytics**, ESALQ, University of São Paulo
   Expected completion: February 2027
 - 2024–2026 :: **MA in Sociology**, University of São Paulo
   Thesis: *Estratificando uma incubadora* [Stratifying an incubator: typical trajectories of technology-based start-up entrepreneurs in São José dos Campos, Brazil]
@@ -22,7 +22,7 @@ Research interests: social stratification; economic sociology of development and
 
 ## Research experience
 
-- 2026– :: Data Science Center for Public Statistics (CCDEP), Seade Foundation and USP
+- 2027– :: Data Science Center for Public Statistics (CCDEP), Seade Foundation and USP
 - 2025–2026 :: Executive Coordination, Methods Division, Social Research Laboratory (LAPS/USP)
 - 2022–2024 :: Researcher, Center for Artificial Intelligence (C4AI/USP)
   Social effects of artificial intelligence; mapping of AI research in the humanities
@@ -94,16 +94,25 @@ Research interests: social stratification; economic sociology of development and
 - 2025 :: “Contribuições da análise de redes para a sociologia das mobilidades” [Contributions of network analysis to the sociology of mobilities]. 22nd Brazilian Congress of Sociology, USP
 - 2025 :: “Empreendedorismo e redes pessoais: como redes e trajetórias podem revelar iniquidades sociais em uma aceleradora?” [Entrepreneurship and personal networks: how can networks and trajectories reveal social inequities in an accelerator?]. Seminário Fluminense de Sociologia, UFF, Niterói
 - 2025 :: “A pesquisa em IA no Brasil” [AI research in Brazil]. SemioTalks2, USP
+- 2025 :: “Produção de conhecimento de IA nas Humanidades” [Knowledge production on AI in the humanities]. IA e Estado, USP
 - 2025 :: Presentation of the journal *Primeiros Estudos*. 3rd Undergraduate Research Week in Social Sciences, USP
 - 2024 :: “Mapeamento da produção de conhecimento em Humanidades sobre IA” [Mapping knowledge production on AI in the humanities]. 32nd International Symposium of Undergraduate Research (SIICUSP), USP
 - 2023 :: “Seguindo políticas de cidades inteligentes” [Following smart city policies]. Sociólogos do Futuro Award, 21st Brazilian Congress of Sociology, UFPA, Belém
 - 2023 :: “Cartografia de grupos de pesquisa em IA no Brasil” [Mapping AI research groups in Brazil], with Glória Maria de Carvalho. 31st International Symposium of Undergraduate Research (SIICUSP), USP
 - 2023 :: “Sistemas de inovação on the move?” [Innovation systems on the move?]. 1st MTTM Internal Seminar, USP
 - 2022 :: “Seguindo políticas de cidades inteligentes?” [Following smart city policies?]. 30th International Symposium of Undergraduate Research (SIICUSP), USP
+- 2022 :: “O Programa de Monitoria (PEEG) na disciplina de Métodos e Técnicas de Pesquisa em Ciências Sociais” [The teaching assistantship program (PEEG) in the Methods and Techniques of Social Research course]. 7th USP Undergraduate Education Congress
 - 2022 :: “Pertencimento e currículo em Ciências Sociais” [Belonging and curriculum in the social sciences]. 16th Social Sciences Conference, USP
 - 2022 :: “Como o trabalho docente é experienciado na Educação 4.0?” [How is teaching work experienced in Education 4.0?]. Graduação em Foco, UFMG
 - 2021 :: “Como o trabalho docente é experienciado na Educação 4.0?”, with Bernardo Ballardin. 29th International Symposium of Undergraduate Research (SIICUSP), USP
 - 2021 :: “Repórteres, Paraisópolis e pandemia: uma sociologia das representações individuais e coletivas” [Reporters, Paraisópolis, and the pandemic: a sociology of individual and collective representations], with Hannah Lourdes Ramos, João Pedro Gomes Balanco, Iara Miranda, and Antonio José de Medeiros Jr. I Métodos em Ação, USP
+
+## Event organization
+
+- 2026 :: 10th Graduate Student Seminar in Sociology (PPGS-USP)
+- 2024–2026 :: 3rd, 4th, and 5th Métodos em Ação [Methods in Action] (USP)
+- 2025 :: LAPS methodological workshops, Methods Division (USP)
+- 2025 :: 3rd Undergraduate Research Week in Social Sciences (USP)
 
 ## Complementary training
 
@@ -120,17 +129,31 @@ Research interests: social stratification; economic sociology of development and
   Reading: excellent · Speaking: good · Writing: good · Comprehension: good
 - English :: Intermediate
   Reading: excellent · Speaking: limited · Writing: good · Comprehension: very good
-- Spanish :: Reading knowledge
+- Spanish :: Basic working knowledge, for reading only
+  Reading: working knowledge · Speaking: none · Writing: none · Comprehension: working knowledge
 
 ## Event attendance
 
-- 2024 :: 1st Brazilian Forum of Sociology, USP
-- 2024 :: II Business and Science Connection, UNESP, São José dos Campos
-- 2023 :: 47th Annual Meeting of Anpocs, Unicamp
-- 2023 :: 4th School of Advanced Science in Mobilities: Memory and Future, USP
-- 2022 :: 46th Annual Meeting of Anpocs, Unicamp
-- 2022 :: Spatial Methods for Urban Sustainability (SMUS) Brazil, USP
-- 2021 :: Spatial Methods for Urban Sustainability (SMUS) Botswana, University of Botswana
-- 2021 :: 3rd School of Advanced Science in Mobilities: Mobile Methods, USP
-- 2021 :: 20th Brazilian Congress of Sociology, UFPA
+- 2026 :: 50th Annual Meeting of Anpocs
+- 2025 :: Como estudar problemas públicos? [How to study public problems?]
+- 2025 :: Democracia: gênese e consolidação [Democracy: genesis and consolidation]
+- 2025 :: Diretrizes para o uso ético e responsável da IAG na pesquisa acadêmica [Guidelines for the ethical and responsible use of generative AI in academic research]
+- 2025 :: Fronteiras culturais e racialização [Cultural boundaries and racialization]
+- 2025 :: 9th Brazilian Graduate Forum in Political Science
+- 2025 :: O impacto das cotas: duas décadas de ação afirmativa no ensino superior brasileiro [The impact of quotas: two decades of affirmative action in Brazilian higher education]
+- 2025 :: Teoria e empiria na abordagem de percepções sobre desigualdades sociais [Theory and empirical research on perceptions of social inequalities]
+- 2025 :: Violências no Brasil, contornos de um fenômeno [Violence in Brazil: contours of a phenomenon]
+- 2024 :: 48th Annual Meeting of Anpocs
+- 2024 :: 1st Brazilian Forum of Sociology
+- 2024 :: Crioulo fortificado: enclaves transcoloniais e suas pós-vidas pós-coloniais [Creole fortified: transcolonial enclaves and their postcolonial afterlives], Ananya Kabir
+- 2024 :: O tempo na pesquisa sociológica: 55 anos entre a hipótese e a dialética da verificação [Time in sociological research: 55 years between the hypothesis and the dialectic of verification], José de Souza Martins
+- 2023 :: 47th Annual Meeting of Anpocs
+- 2023 :: 4th School of Advanced Science in Mobilities: Memory and Future
+- 2022 :: 46th Annual Meeting of Anpocs
+- 2022 :: Será que isso é (auto)plágio? [Is this (self-)plagiarism?]
+- 2021 :: Spatial Methods for Urban Sustainability (SMUS) Botswana
+- 2021 :: 3rd School of Advanced Science in Mobilities: Mobile Methods
+- 2021 :: 17th National Meeting of ABET (Brazilian Association of Labor Studies)
+- 2021 :: 20th Brazilian Congress of Sociology
 - 2020 :: 10th NIC.br Annual Workshop on Survey Methodology
+- 2020 :: Florestan Fernandes: 100 anos [Florestan Fernandes: 100 years]
