@@ -7,19 +7,23 @@ Research interests: social stratification; economic sociology of development and
 
 ## Education
 
-- 2027–2030 :: **PhD in Sociology**, University of São Paulo
+- 2027– :: **PhD in Sociology**, University of São Paulo
   Project: The relational mechanisms of student retention: longitudinal patterns at the University of São Paulo, 2028–2030
   Advisor: Murillo Marschner Alves de Brito
+- 2027 :: **MBA in Data Science and Analytics**, ESALQ, University of São Paulo
+  Expected completion: February 2027
 - 2024–2026 :: **MA in Sociology**, University of São Paulo
   Thesis: *Estratificando uma incubadora* [Stratifying an incubator: typical trajectories of technology-based start-up entrepreneurs in São José dos Campos, Brazil]
   Advisor: Alvaro Augusto Comin
 - 2025–2026 :: **Research stay abroad**, Laboratoire d’Économie et de Sociologie du Travail (LEST, CNRS/Aix-Marseille Université), France
   Supervisor: Elisa Klüger
-- 2019–2023 :: **BA and teaching degree in Social Sciences**, University of São Paulo
+- 2019–2025 :: **Teaching degree (Licenciatura) in Social Sciences**, University of São Paulo
+- 2019–2023 :: **BA in Social Sciences**, University of São Paulo
 
 ## Research experience
 
-- 2025–2026 :: Deputy coordinator, Methods Division, Social Research Laboratory (LAPS/USP)
+- 2026– :: Data Science Center for Public Statistics (CCDEP), Seade Foundation and USP
+- 2025–2026 :: Executive Coordination, Methods Division, Social Research Laboratory (LAPS/USP)
 - 2022–2024 :: Researcher, Center for Artificial Intelligence (C4AI/USP)
   Social effects of artificial intelligence; mapping of AI research in the humanities
 - 2020–2024 :: Researcher, Department of Sociology (USP)
@@ -73,12 +77,12 @@ Research interests: social stratification; economic sociology of development and
 
 - 2021–2024 :: Undergraduate teaching assistant, Department of Sociology (USP)
   Methods and Techniques of Social Research I & II (2021, 2022, 2024); Modern Sociological Theory (2023); Contemporary Sociological Theory (2023)
-- 2019–2020 :: Social studies teacher, Cursinho Popular Florestan Fernandes (community college-preparatory course)
+- 2019–2021 :: Volunteer social studies teacher, Cursinho Popular Florestan Fernandes (community college-preparatory course)
 
 ## Editorial and academic service
 
 - 2026 :: Discussant, panel on inequality in social organizations, 2nd Student Research Seminar in Social Sciences (USP)
-- 2024 :: Scientific board member, *Plural* (USP)
+- 2024– :: Internal reviewer, *Plural* (USP)
 - 2022–2025 :: Coordinator, *Primeiros Estudos: Revista de Ciências Sociais* (USP); editorial board member since 2021
 
 ## Conference presentations
@@ -109,6 +113,14 @@ Research interests: social stratification; economic sociology of development and
 - 2023 :: Multispecies Ethnography (4h), University of São Paulo
 - 2023 :: Weaving Territories Through Mobile Methods (4h), University of São Paulo
 - 2021 :: Introduction to the R Language (9h), University of São Paulo
+
+## Languages
+
+- French :: Intermediate, DELF B2 certificate
+  Reading: excellent · Speaking: good · Writing: good · Comprehension: good
+- English :: Intermediate
+  Reading: excellent · Speaking: limited · Writing: good · Comprehension: very good
+- Spanish :: Reading knowledge
 
 ## Event attendance
 

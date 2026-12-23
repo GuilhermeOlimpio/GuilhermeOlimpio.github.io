@@ -7,19 +7,23 @@ Thèmes de recherche : stratification sociale ; sociologie économique du dév
 
 ## Formation
 
-- 2027–2030 :: **Doctorat en sociologie**, Université de São Paulo
+- 2027– :: **Doctorat en sociologie**, Université de São Paulo
   Projet : Les mécanismes relationnels de la persévérance universitaire : régularités longitudinales à l’Université de São Paulo, 2028-2030
   Direction : Murillo Marschner Alves de Brito
+- 2027 :: **MBA en science des données et analytique**, ESALQ, Université de São Paulo
+  Fin prévue : février 2027
 - 2024–2026 :: **Master de sociologie**, Université de São Paulo
   Mémoire : *Estratificando uma incubadora* [Stratifier un incubateur : trajectoires typiques d’entrepreneurs de start-up technologiques à São José dos Campos, Brésil]
   Direction : Alvaro Augusto Comin
 - 2025–2026 :: **Séjour de recherche à l’étranger**, Laboratoire d’Économie et de Sociologie du Travail (LEST, CNRS/Aix-Marseille Université), France
   Encadrement : Elisa Klüger
-- 2019–2023 :: **Licence et diplôme d’enseignement en sciences sociales**, Université de São Paulo
+- 2019–2025 :: **Diplôme d’enseignement (Licenciatura) en sciences sociales**, Université de São Paulo
+- 2019–2023 :: **Licence (Bacharelado) en sciences sociales**, Université de São Paulo
 
 ## Expérience de recherche
 
-- 2025–2026 :: Coordinateur adjoint de l’axe Méthodes, Laboratoire de recherche sociale (LAPS/USP)
+- 2026– :: Centre de science des données pour les statistiques publiques (CCDEP), Fondation Seade et USP
+- 2025–2026 :: Coordination exécutive de l’axe Méthodes, Laboratoire de recherche sociale (LAPS/USP)
 - 2022–2024 :: Chercheur, Center for Artificial Intelligence (C4AI/USP)
   Effets sociaux de l’intelligence artificielle ; cartographie de la recherche sur l’IA en sciences humaines
 - 2020–2024 :: Chercheur, Département de sociologie (USP)
@@ -73,12 +77,12 @@ Thèmes de recherche : stratification sociale ; sociologie économique du dév
 
 - 2021–2024 :: Moniteur en licence, Département de sociologie (USP)
   Méthodes et techniques de recherche I et II (2021, 2022, 2024) ; Théorie sociologique moderne (2023) ; Théorie sociologique contemporaine (2023)
-- 2019–2020 :: Enseignant en questions contemporaines, Cursinho Popular Florestan Fernandes (cours préparatoire populaire)
+- 2019–2021 :: Enseignant bénévole en questions contemporaines, Cursinho Popular Florestan Fernandes (cours préparatoire populaire)
 
 ## Activités éditoriales et académiques
 
 - 2026 :: Discutant, table ronde sur les inégalités dans les organisations sociales, IIe Séminaire étudiant de recherche en sciences sociales (USP)
-- 2024 :: Membre du comité scientifique, *Plural* (USP)
+- 2024– :: Évaluateur interne, *Plural* (USP)
 - 2022–2025 :: Coordinateur, *Primeiros Estudos: Revista de Ciências Sociais* (USP) ; membre du comité de rédaction depuis 2021
 
 ## Communications
@@ -109,6 +113,14 @@ Thèmes de recherche : stratification sociale ; sociologie économique du dév
 - 2023 :: Ethnographie multi-espèces (4 h), Université de São Paulo
 - 2023 :: Tisser des territoires par les méthodes mobiles (4 h), Université de São Paulo
 - 2021 :: Introduction au langage R (9 h), Université de São Paulo
+
+## Langues
+
+- Français :: Intermédiaire, DELF B2
+  Lecture : excellente · Expression orale : bonne · Écriture : bonne · Compréhension : bonne
+- Anglais :: Intermédiaire
+  Lecture : excellente · Expression orale : limitée · Écriture : bonne · Compréhension : très bonne
+- Espagnol :: Compétence instrumentale, en lecture
 
 ## Participation à des événements
 

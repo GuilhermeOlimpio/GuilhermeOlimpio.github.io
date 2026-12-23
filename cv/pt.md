@@ -7,19 +7,23 @@ Temas de interesse: estratificação social; sociologia econômica do desenvolvi
 
 ## Formação
 
-- 2027–2030 :: **Doutorado em Sociologia**, Universidade de São Paulo
+- 2027– :: **Doutorado em Sociologia**, Universidade de São Paulo
   Projeto: Os mecanismos relacionais da permanência universitária: padrões longitudinais na Universidade de São Paulo, 2028–2030
   Orientação: Murillo Marschner Alves de Brito
+- 2027 :: **MBA em Data Science e Analytics**, ESALQ, Universidade de São Paulo
+  Conclusão prevista: fevereiro de 2027
 - 2024–2026 :: **Mestrado em Sociologia**, Universidade de São Paulo
   Dissertação: *Estratificando uma incubadora: trajetórias típicas de empreendedores de start-ups de base tecnológica em São José dos Campos (SP)*
   Orientação: Alvaro Augusto Comin
 - 2025–2026 :: **Estágio de pesquisa no exterior**, Laboratoire d’Économie et de Sociologie du Travail (LEST, CNRS/Aix-Marseille Université), França
   Supervisão: Elisa Klüger
-- 2019–2023 :: **Bacharelado e licenciatura em Ciências Sociais**, Universidade de São Paulo
+- 2019–2025 :: **Licenciatura em Ciências Sociais**, Universidade de São Paulo
+- 2019–2023 :: **Bacharelado em Ciências Sociais**, Universidade de São Paulo
 
 ## Experiência de pesquisa
 
-- 2025–2026 :: Subcoordenador do Eixo Métodos, Laboratório de Pesquisa Social (LAPS/USP)
+- 2026– :: Centro de Ciência de Dados para Estatísticas Públicas (CCDEP), Fundação Seade e USP
+- 2025–2026 :: Coordenação Executiva do Eixo Métodos, Laboratório de Pesquisa Social (LAPS/USP)
 - 2022–2024 :: Pesquisador, Center for Artificial Intelligence (C4AI/USP)
   Efeitos sociais da inteligência artificial; mapeamento da pesquisa em IA nas Humanidades
 - 2020–2024 :: Pesquisador, Departamento de Sociologia (USP)
@@ -73,12 +77,12 @@ Temas de interesse: estratificação social; sociologia econômica do desenvolvi
 
 - 2021–2024 :: Monitor de graduação, Departamento de Sociologia (USP)
   Métodos e Técnicas de Pesquisa I e II (2021, 2022, 2024); Teoria Sociológica Moderna (2023); Teoria Sociológica Contemporânea (2023)
-- 2019–2020 :: Professor de Atualidades, Cursinho Popular Florestan Fernandes
+- 2019–2021 :: Professor voluntário de Atualidades, Cursinho Popular Florestan Fernandes
 
 ## Atividade editorial e acadêmica
 
 - 2026 :: Debatedor da mesa Desigualdade em organizações sociais, II Seminário Discente de Pesquisa em Ciências Sociais (USP)
-- 2024 :: Membro do conselho científico, *Plural* (USP)
+- 2024– :: Parecerista interno, *Plural* (USP)
 - 2022–2025 :: Coordenador, *Primeiros Estudos: Revista de Ciências Sociais* (USP); membro do conselho editorial desde 2021
 
 ## Apresentações em eventos
@@ -109,6 +113,14 @@ Temas de interesse: estratificação social; sociologia econômica do desenvolvi
 - 2023 :: Etnografia multiespécies (4h), Universidade de São Paulo
 - 2023 :: Tecendo territórios por métodos móveis (4h), Universidade de São Paulo
 - 2021 :: Introdução à linguagem R (9h), Universidade de São Paulo
+
+## Idiomas
+
+- Francês :: Intermediário, DELF B2
+  Leitura: excelente · Oral: boa · Escrita: boa · Compreensão: boa
+- Inglês :: Intermediário
+  Leitura: excelente · Oral: pouco · Escrita: boa · Compreensão: muito boa
+- Espanhol :: Instrumental, para leitura
 
 ## Participação em eventos
 
