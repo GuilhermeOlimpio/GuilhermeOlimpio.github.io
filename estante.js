@@ -50,7 +50,14 @@ function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.tit
 function ficha(l){const d=$('div','ficha');const x=$('button','fechar','×');x.setAttribute('aria-label','Fechar');x.onclick=()=>{aberto=null;desenha(l.id)};
   const linha=[l.editora,l.ano,l.paginas&&l.paginas+' p.',l.idioma].filter(Boolean).join(' · ');
   d.append(x,$('h4','',l.titulo),$('p','ficha-a',l.autor));if(linha)d.append($('p','ficha-d',linha));if(l.nota)d.append($('p','ficha-n',l.nota));return d}
+// Redesenha sem mover a página: a altura fica presa durante a troca e a prateleira tocada volta ao mesmo lugar na tela.
 function desenha(foco){
+  const topo=()=>raiz.querySelector(`[data-id="${foco}"]`)?.closest('.prateleira').getBoundingClientRect().top;
+  const antes=foco==null?null:topo();raiz.style.minHeight=raiz.offsetHeight+'px';
+  monta(foco);
+  raiz.style.minHeight='';
+  if(antes!=null){const d=topo()-antes;if(d)window.scrollBy({top:d,behavior:'instant'})}}
+function monta(foco){
   const pos={};raiz.querySelectorAll('.prateleira').forEach(p=>pos[p.dataset.a]=p.scrollLeft);
   areas.replaceChildren(chip('Todos',livros.length,''),...nomes.map(n=>chip(n,livros.filter(l=>l.assunto===n).length,n)));
   const q=norm(busca.value.trim());
