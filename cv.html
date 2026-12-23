@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV · Guilherme Olímpio Fagundes</title>
+  <meta name="description" content="Curriculum vitae de Guilherme Olímpio Fagundes, em português, inglês e francês." />
+  <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="tema.css?v=f89a9aca" />
+  <style>
+main{max-width:800px;margin:0 auto;padding:0 1rem 3rem}
+.topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem 1rem;margin-bottom:1.6rem}.topo h2{margin:0}
+.acoes{display:flex;align-items:center;gap:1.1rem}
+#idiomas{display:flex;gap:.2rem}
+#idiomas a{padding:.45rem .5rem;font-size:.9rem;color:var(--texto-3);text-decoration:none}
+#idiomas a:hover{color:#000}#idiomas [aria-current]{color:#000;font-weight:700;text-decoration:underline;text-decoration-thickness:2px}
+#baixar{display:inline-flex;align-items:center;gap:.5rem;background:#000;color:#fff;text-decoration:none;font-size:.9rem;font-weight:700;padding:.55rem .95rem;border-radius:6px}
+#baixar:hover{background:#333}
+#cv{min-height:70vh}
+.cv-nome{display:none}.cv-topo{color:var(--texto-2);font-size:.95rem;line-height:1.55;margin-bottom:1.4rem}.cv-topo p{margin:0 0 .5rem}.cv-papel{display:none}
+.bio{margin:0 0 .8rem}
+#cv section{margin-top:2.4rem}
+#cv h3{font-size:1.2rem;margin:0 0 .9rem;padding-bottom:.3rem;border-bottom:1px solid #000}
+#cv h4{font-size:.95rem;font-weight:700;margin:1.5rem 0 .6rem}
+#cv h3+h4{margin-top:0}
+#cv ul{list-style:none;margin:0;padding:0}
+#cv li{display:grid;grid-template-columns:6.4rem minmax(0,1fr);gap:0 1rem;margin-bottom:.7rem;font-size:.97rem;line-height:1.55;overflow-wrap:break-word}
+.ano{color:var(--texto-3);font-variant-numeric:tabular-nums}.det{display:block;color:var(--texto-2);font-size:.92em}
+@media screen and (min-width:601px){.ano.igual{visibility:hidden}}
+footer{max-width:800px;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--texto-2)}
+@media screen and (max-width:600px){.ano.igual{display:none}#cv li{grid-template-columns:1fr}.acoes{width:100%;justify-content:space-between}#idiomas{margin-left:-.5rem}}
+/* PDF e impressão: só o CV, com cabeçalho próprio */
+@page{size:A4;margin:18mm 19mm 17mm}
+@media print{
+  header,.topo,footer{display:none!important}
+  main{max-width:none;padding:0;margin:0}
+  body.inicio{font-size:9.6pt;line-height:1.42}
+  body.inicio{--fonte-texto:"TeX Gyre Heros",Arial,sans-serif}
+  a{text-decoration:none}#cv li a:not([href*="doi.org"]){text-decoration:underline}
+  .cv-nome{display:block;font-family:var(--fonte-titulo);font-weight:700;font-size:20pt;letter-spacing:-.02em;line-height:1.15;color:#000}
+  .cv-papel{display:block;font-size:11pt;color:#000}
+  .cv-topo{font-size:9pt;margin-bottom:5mm}.cv-topo p{margin-bottom:1.6mm}
+  .bio{margin-bottom:2mm}
+  #cv section{margin-top:6mm}
+  #cv h3{font-size:12pt;margin-bottom:2.6mm;padding-bottom:.8mm;break-after:avoid}
+  #cv h4{font-size:9.6pt;margin:3.6mm 0 1.8mm;break-after:avoid}#cv h3+h4{margin-top:0}
+  #cv li{grid-template-columns:23mm minmax(0,1fr);gap:0 3mm;font-size:9.6pt;line-height:1.4;margin-bottom:1.7mm;break-inside:avoid}
+}
+  </style>
+</head>
+<body class="inicio">
+
+<header>
+  <div class="header-id">
+    <h1><a href="index.html">Guilherme Olímpio Fagundes</a></h1>
+    <p>Doutorando em Sociologia, Universidade de São Paulo<br />Mestre em Sociologia (2026)</p>
+  </div>
+  <a class="header-foto" href="index.html"><img src="assets/images/perfil-pb.jpg" alt="Retrato de Guilherme Olímpio Fagundes" width="130" height="165" /></a>
+  <nav>
+    <a href="index.html#about">Sobre</a>
+    <a href="blog.html">Blog</a>
+    <a href="index.html#research">Pesquisas</a>
+    <a href="index.html#publications">Publicações</a>
+    <a href="index.html#courses">Ensino</a>
+    <a href="index.html#events">Eventos</a>
+    <a href="estante.html">Estante</a>
+    <a href="cv.html" class="active">CV</a>
+    <a href="index.html#contact">Contato</a>
+  </nav>
+</header>
+<main>
+  <div class="topo">
+    <h2 id="titulo">Curriculum vitae</h2>
+    <div class="acoes">
+      <div id="idiomas" role="group" aria-label="Idioma do CV">
+        <a href="cv.html" data-lang="pt" lang="pt" title="Português" aria-current="true">PT</a>
+        <a href="cv.html?lang=en" data-lang="en" lang="en" title="English">EN</a>
+        <a href="cv.html?lang=fr" data-lang="fr" lang="fr" title="Français">FR</a>
+      </div>
+      <a id="baixar" href="cv/Fagundes_CV_pt.pdf" download><span aria-hidden="true">↓</span><span>Baixar PDF</span></a>
+    </div>
+  </div>
+  <article id="cv"><noscript><p>Baixe o CV em PDF: <a href="cv/Fagundes_CV_pt.pdf">português</a>, <a href="cv/Fagundes_CV_en.pdf">English</a>, <a href="cv/Fagundes_CV_fr.pdf">français</a>.</p></noscript></article>
+</main>
+
+<footer><p>© 2026 Guilherme Olímpio Fagundes</p></footer>
+
+<script src="cv.js?v=62e53fda"></script>
+</body>
+</html>
