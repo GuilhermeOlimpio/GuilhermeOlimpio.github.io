@@ -8,7 +8,10 @@
   "isbn": "9786556923604",
   "ano": 2022,
   "paginas": 168,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/peter-camenzind.webp",
+  "prop": 0.057,
+  "tom": "#a4d3ab"
  },
  {
   "titulo": "Vale do Paraíba: política & sociedade",
@@ -773,7 +776,10 @@
   "isbn": "9788539301423",
   "ano": 2011,
   "paginas": 400,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/consciencia.webp",
+  "prop": 0.101,
+  "tom": "#5c5a58"
  },
  {
   "titulo": "Para explicar o mundo: a descoberta da ciência moderna",
@@ -799,7 +805,10 @@
   "ano": 2016,
   "paginas": 252,
   "altura": 23,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/448601/785541_ampliada.jpg"
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/448601/785541_ampliada.jpg",
+  "lombada": "estante/lombadas/tenentes.webp",
+  "prop": 0.07,
+  "tom": "#e7a49e"
  },
  {
   "titulo": "Sertão, sertões: repensando contradições, reconstruindo veredas",
@@ -1072,7 +1081,12 @@
   "idioma": "português",
   "isbn": "9788578014001",
   "ano": 2016,
-  "paginas": 152
+  "paginas": 152,
+  "lombada": "estante/lombadas/brasil-1968.webp",
+  "prop": 0.038,
+  "tom": "#85786f",
+  "altura_foto": 21,
+  "capa": "estante/capas/brasil-1968.webp"
  },
  {
   "titulo": "1984",
@@ -1251,7 +1265,10 @@
   "isbn": "9788576765578",
   "ano": 2011,
   "paginas": 312,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/uma-breve-historia-do-seculo-xx.webp",
+  "prop": 0.089,
+  "tom": "#877e97"
  },
  {
   "titulo": "Origens do totalitarismo",
@@ -1311,7 +1328,11 @@
   "editora": "Abril",
   "idioma": "português",
   "ano": 1982,
-  "paginas": 287
+  "paginas": 287,
+  "lombada": "estante/lombadas/principios-de-economia-politica-e-tribut.webp",
+  "prop": 0.088,
+  "tom": "#553636",
+  "altura_foto": 24
  },
  {
   "titulo": "1984",
