@@ -19,7 +19,7 @@ function doTom(t){const c=[1,3,5].map(i=>parseInt(t.slice(i,i+2),16)),claro=c[0]
   return[t,claro?'#111':'#fff',`rgb(${c.map(v=>Math.round(claro?v*.72:v+(255-v)*.28))})`]}
 let ant=-1;livros.forEach(l=>{let c=l.h%CORES.length;if(c===ant)c=(c+5)%CORES.length;ant=c;l.cor=l.tom?doTom(l.tom):CORES[c]});
 // Sub-áreas de um grupo de livros, da maior para a menor; quem não tem fica por último, sem etiqueta.
-const subs=g=>{const m=new Map();g.forEach(l=>{const k=l.subarea||'';m.set(k,[...(m.get(k)||[]),l])});return[...m].sort((a,b)=>!a[0]-!b[0]||b[1].length-a[1].length)};
+const subs=g=>{const m=new Map();g.forEach(l=>{const k=l.subarea===l.assunto?'':l.subarea||'';m.set(k,[...(m.get(k)||[]),l])});return[...m].sort((a,b)=>!a[0]-!b[0]||b[1].length-a[1].length)};
 const subareas=$('div');subareas.id='subareas';areas.after(subareas);
 const conta=n=>livros.filter(l=>l.assunto===n).length;
 const nomes=[...new Set(livros.map(l=>l.assunto))].sort((a,b)=>conta(b)-conta(a));
@@ -82,7 +82,7 @@ function monta(foco){
   if(!vis.length){raiz.append($('p','vazio','Nenhum livro encontrado.'));return}
   for(const n of nomes){const g=vis.filter(l=>l.assunto===n);if(!g.length)continue;
     const gs=subs(g),div=!sub&&gs.some(([k])=>k);
-    const larga=div||g.reduce((s,l)=>s+l.larg+2,0)>300;const s=$('section','secao'+(larga?'':' curta')),h=$('h3'),ht=$('span','',n);ht.append($('sup','',g.length));h.append(ht);s.append(h);
+    const larga=g.reduce((s,l)=>s+l.larg+2,0)>300;const s=$('section','secao'+(larga?'':' curta')),h=$('h3'),ht=$('span','',n);ht.append($('sup','',g.length));h.append(ht);s.append(h);
     if(modo==='lombadas'){const p=$('div','prateleira');p.dataset.a=n;p.style.minHeight=(larga?Math.max(...g.map(l=>l.alt)):288)+14+'px';
       if(div)for(const[k,x]of gs){const gr=$('div','grupo'),f=$('div','fila');x.forEach(l=>f.append(livro(l)));gr.append(f,$('span','etiqueta',k));p.append(gr)}
       else g.forEach(l=>p.append(livro(l)));

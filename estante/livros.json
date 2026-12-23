@@ -5,6 +5,7 @@
   "assunto": "Literatura europeia",
   "editora": "Todavia",
   "idioma": "português",
+  "subarea": "Literatura alemã",
   "isbn": "9786556923604",
   "ano": 2022,
   "paginas": 168,
@@ -19,6 +20,7 @@
   "assunto": "Sociologia",
   "editora": "Vale Livros",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "8572650229",
   "capa": "estante/capas/vale-do-paraiba.webp",
   "ano": 1993,
@@ -35,6 +37,7 @@
   "assunto": "Sociologia",
   "editora": "Brasiliense",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "8511080716",
   "capa": "estante/capas/mitologia-da-mineiridade.webp",
   "ano": 1990,
@@ -51,6 +54,7 @@
   "assunto": "Sociologia",
   "editora": "Editorial Presença",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9722322141",
   "capa": "estante/capas/dicionario-breve-de-sociologia.webp",
   "ano": 1997,
@@ -67,6 +71,7 @@
   "assunto": "História social",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "8571395403",
   "ano": 2003,
   "paginas": 151,
@@ -81,6 +86,7 @@
   "assunto": "Sociologia",
   "editora": "Brasiliense",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788511010572",
   "ano": 1997,
   "paginas": 104,
@@ -92,6 +98,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788571393639",
   "ano": 2001
  },
@@ -101,6 +108,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788571391772",
   "capa": "https://editoraunesp.com.br/catalogo/9788571391772,politica-sociologia-e-teoria/capa",
   "ano": 1998,
@@ -112,6 +120,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788539306206"
  },
  {
@@ -120,6 +129,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788532653901",
   "paginas": 656,
   "altura": 23
@@ -130,6 +140,7 @@
   "assunto": "Sociologia",
   "editora": "Editora FGV",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786556522425",
   "ano": 2023,
   "paginas": 300,
@@ -141,6 +152,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788532657688",
   "paginas": 264,
   "altura": 23
@@ -151,6 +163,7 @@
   "assunto": "Sociologia",
   "editora": "Editora UFMG",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788570418098",
   "paginas": 365
  },
@@ -160,6 +173,7 @@
   "assunto": "Sociologia",
   "editora": "Boitempo",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557173190",
   "ano": 2023,
   "paginas": 235,
@@ -171,6 +185,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557135099",
   "ano": 2022,
   "paginas": 573,
@@ -182,6 +197,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Telha",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786554124607",
   "capa": "https://editoratelha.com.br/wp-content/uploads/2024/10/capa-site-894x1280-cienciassociais-16x23-372p-8500.png",
   "ano": 2024,
@@ -194,6 +210,7 @@
   "assunto": "Sociologia",
   "editora": "Zahar",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788571102781",
   "ano": 1994,
   "paginas": 204,
@@ -205,6 +222,7 @@
   "assunto": "Sociologia",
   "editora": "Zahar",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788571105478",
   "ano": 2000,
   "paginas": 228,
@@ -216,6 +234,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788539305667",
   "ano": 2015,
   "paginas": 489,
@@ -227,6 +246,7 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557852170",
   "ano": 2025,
   "paginas": 640,
@@ -238,6 +258,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788532636515",
   "paginas": 280,
   "altura": 19
@@ -248,6 +269,7 @@
   "assunto": "Sociologia",
   "editora": "Edições 70",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9789724416663",
   "ano": 2011,
   "paginas": 460,
@@ -259,6 +281,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788532618184",
   "ano": 2001,
   "paginas": 752,
@@ -270,6 +293,7 @@
   "assunto": "Sociologia",
   "editora": "Bertrand Brasil",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788528607055",
   "ano": 2012,
   "paginas": 208,
@@ -281,6 +305,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Zouk",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788580490121",
   "paginas": 560,
   "altura": 23
@@ -291,6 +316,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788532639288",
   "paginas": 472,
   "altura": 21
@@ -301,6 +327,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Sociologia da educação",
   "isbn": "9786557138830",
   "ano": 2023,
   "paginas": 344,
@@ -312,6 +339,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Perspectiva",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788527301404",
   "ano": 2005,
   "paginas": 337,
@@ -323,6 +351,7 @@
   "assunto": "Sociologia",
   "editora": "Stanford University Press",
   "idioma": "inglês",
+  "subarea": "Teoria social",
   "isbn": "9780804771603",
   "ano": 2013,
   "paginas": 472
@@ -333,6 +362,7 @@
   "assunto": "Sociologia",
   "editora": "Zahar",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9788571103023",
   "ano": 1995,
   "paginas": 152,
@@ -344,6 +374,7 @@
   "assunto": "Sociologia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "9788535926613",
   "ano": 2015,
   "paginas": 536,
@@ -355,6 +386,7 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Sociologia urbana",
   "isbn": "9788531412806",
   "ano": 2011,
   "paginas": 631,
@@ -366,6 +398,7 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Sociologia urbana",
   "isbn": "9788531408373",
   "ano": 2005,
   "paginas": 271,
@@ -377,6 +410,7 @@
   "assunto": "Sociologia",
   "editora": "Todavia",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9786556925707",
   "ano": 2024,
   "paginas": 320,
@@ -388,6 +422,7 @@
   "assunto": "Sociologia",
   "editora": "Humanitas",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788598292229",
   "ano": 2006,
   "paginas": 263
@@ -398,6 +433,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788571398634",
   "ano": 2008,
   "paginas": 360,
@@ -409,6 +445,7 @@
   "assunto": "Sociologia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9788535901139",
   "ano": 2001,
   "paginas": 435,
@@ -420,6 +457,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "9788571391581",
   "ano": 1997,
   "paginas": 254,
@@ -431,6 +469,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557130513",
   "ano": 2021,
   "paginas": 196,
@@ -442,6 +481,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557131152",
   "ano": 2021,
   "paginas": 496,
@@ -453,6 +493,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557137000",
   "ano": 2023,
   "paginas": 496,
@@ -464,6 +505,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557139349",
   "ano": 2023,
   "paginas": 408,
@@ -475,6 +517,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788532670458",
   "ano": 2025,
   "paginas": 352,
@@ -486,6 +529,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Sociologia econômica",
   "isbn": "9788532675934",
   "ano": 2026,
   "paginas": 288,
@@ -497,6 +541,7 @@
   "assunto": "Fotografia",
   "editora": "Instituto Moreira Salles",
   "idioma": "português",
+  "subarea": "Fotografia",
   "isbn": "9788583460442",
   "ano": 2017,
   "paginas": 427,
@@ -508,6 +553,7 @@
   "assunto": "Métodos",
   "editora": "Cambridge University Press",
   "idioma": "inglês",
+  "subarea": "Análise de redes",
   "isbn": "9781107131439",
   "ano": 2018,
   "paginas": 366
@@ -518,6 +564,7 @@
   "assunto": "Sociologia",
   "editora": "Livraria Pioneira Editora",
   "idioma": "português",
+  "subarea": "Teoria social",
   "ano": 1971,
   "paginas": 211,
   "altura": 21,
@@ -533,6 +580,7 @@
   "assunto": "Métodos",
   "editora": "Herder/Edusp",
   "idioma": "português",
+  "subarea": "Desenho de pesquisa",
   "ano": 1972,
   "paginas": 556,
   "capa": "estante/capas/planejamento-de-pesquisa-social.webp",
@@ -548,6 +596,7 @@
   "assunto": "Métodos",
   "editora": "Herder/Edusp",
   "idioma": "português",
+  "subarea": "Desenho de pesquisa",
   "ano": 1972,
   "paginas": 687,
   "capa": "estante/capas/metodos-de-pesquisa-nas-relacoes-sociais.webp",
@@ -563,6 +612,7 @@
   "assunto": "Métodos",
   "editora": "Melhoramentos",
   "idioma": "português",
+  "subarea": "Desenho de pesquisa",
   "ano": 1973,
   "paginas": 336,
   "capa": "estante/capas/teoria-e-pesquisa-em-sociologia.webp",
@@ -578,6 +628,7 @@
   "assunto": "Sociologia",
   "editora": "Melhoramentos",
   "idioma": "português",
+  "subarea": "Teoria social",
   "ano": 1964,
   "paginas": 330,
   "capa": "estante/capas/principios-de-sociologia.webp",
@@ -593,6 +644,7 @@
   "assunto": "Métodos",
   "editora": "Zahar",
   "idioma": "português",
+  "subarea": "Desenho de pesquisa",
   "ano": 1976,
   "paginas": 240,
   "capa": "estante/capas/levantamento-de-dados-em-sociologia.webp",
@@ -608,6 +660,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Global Editora",
   "idioma": "português",
+  "subarea": "Poesia",
   "isbn": "9788526021907",
   "ano": 2015,
   "paginas": 360,
@@ -622,6 +675,7 @@
   "assunto": "Literatura europeia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Literatura norueguesa",
   "isbn": "9788535935424",
   "ano": 2023,
   "paginas": 112,
@@ -636,6 +690,7 @@
   "assunto": "Literatura europeia",
   "editora": "Penguin-Companhia das Letras",
   "idioma": "português",
+  "subarea": "Literatura alemã",
   "isbn": "9788563560230",
   "ano": 2011,
   "paginas": 304,
@@ -692,6 +747,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Nova Fronteira",
   "idioma": "português",
+  "subarea": "Romance",
   "isbn": "9788520921586",
   "capa": "https://img.travessa.com.br/livro/GR/23/239b163e-94a0-4901-8955-6df1b646272d.jpg",
   "ano": 2014,
@@ -706,6 +762,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Nova Fronteira",
   "idioma": "português",
+  "subarea": "Romance",
   "isbn": "9788520921623",
   "capa": "desenhada",
   "ano": 2014,
@@ -720,6 +777,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Nova Fronteira",
   "idioma": "português",
+  "subarea": "Crônica",
   "isbn": "9788520937631",
   "ano": 2014,
   "paginas": 224,
@@ -734,6 +792,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Romance",
   "isbn": "9788535914061",
   "ano": 2008,
   "paginas": 280,
@@ -748,6 +807,7 @@
   "assunto": "Literatura europeia",
   "editora": "Darkside Books",
   "idioma": "português",
+  "subarea": "Literatura inglesa",
   "isbn": "9788594540249",
   "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/394192/802239_ampliada.jpg",
   "ano": 2017,
@@ -763,6 +823,7 @@
   "assunto": "História social",
   "editora": "Objetiva",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788539005727",
   "ano": 2014,
   "paginas": 256,
@@ -805,6 +866,7 @@
   "assunto": "História social",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788535926255",
   "ano": 2015,
   "paginas": 496,
@@ -834,6 +896,7 @@
   "assunto": "História social",
   "editora": "Elefante",
   "idioma": "português",
+  "subarea": "Brasil",
   "isbn": "9788593115332",
   "ano": 2019,
   "paginas": 264,
@@ -891,6 +954,7 @@
   "assunto": "História social",
   "editora": "Boitempo",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788575595855",
   "ano": 2017,
   "paginas": 208,
@@ -945,9 +1009,10 @@
  {
   "titulo": "A máquina de fazer espanhóis",
   "autor": "Valter Hugo Mãe",
-  "assunto": "Literatura portuguesa",
+  "assunto": "Literatura europeia",
   "editora": "Biblioteca Azul",
   "idioma": "português",
+  "subarea": "Literatura portuguesa",
   "isbn": "9788525062529",
   "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162233/789076_ampliada.jpg",
   "ano": 2016,
@@ -960,9 +1025,10 @@
  {
   "titulo": "Poemas",
   "autor": "Vladimir Maiakóvski",
-  "assunto": "Literatura russa",
+  "assunto": "Literatura europeia",
   "editora": "Editora Perspectiva",
   "idioma": "português",
+  "subarea": "Literatura russa",
   "ano": 1992,
   "paginas": 172,
   "capa": "estante/capas/poemas.webp",
@@ -992,6 +1058,7 @@
   "assunto": "História econômica",
   "editora": "Zahar",
   "idioma": "português",
+  "subarea": "História geral",
   "ano": 1983,
   "paginas": 318,
   "lombada": "estante/lombadas/historia-da-riqueza-do-homem.webp",
@@ -1005,6 +1072,7 @@
   "assunto": "História econômica",
   "editora": "Editora Paz e Terra",
   "idioma": "português",
+  "subarea": "Modernidade",
   "ano": 1977,
   "paginas": 196,
   "lombada": "estante/lombadas/a-transicao-do-feudalismo-para-o-capital.webp",
@@ -1018,6 +1086,7 @@
   "assunto": "História social",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788531414992",
   "ano": 2014,
   "paginas": 184,
@@ -1032,6 +1101,7 @@
   "assunto": "História social",
   "editora": "Editora Paz e Terra",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788577532070",
   "ano": 2012,
   "paginas": 456,
@@ -1046,6 +1116,7 @@
   "assunto": "História social",
   "editora": "Editora Paz e Terra",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788577532087",
   "ano": 2012,
   "paginas": 624,
@@ -1060,6 +1131,7 @@
   "assunto": "História social",
   "editora": "Civilização Brasileira",
   "idioma": "português",
+  "subarea": "Modernidade",
   "ano": 1967,
   "paginas": 406,
   "capa": "estante/capas/historia-da-burguesia-brasileira.webp",
@@ -1075,6 +1147,7 @@
   "assunto": "História econômica",
   "editora": "Editora Nacional",
   "idioma": "português",
+  "subarea": "Brasil",
   "ano": 1977,
   "paginas": 248,
   "lombada": "estante/lombadas/formacao-economica-do-brasil.webp",
@@ -1088,6 +1161,7 @@
   "assunto": "História econômica",
   "editora": "Editora Paz e Terra",
   "idioma": "português",
+  "subarea": "Brasil",
   "ano": 1985,
   "paginas": 232,
   "lombada": "estante/lombadas/a-fantasia-organizada.webp",
@@ -1116,6 +1190,7 @@
   "assunto": "Literatura europeia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Literatura inglesa",
   "isbn": "9788535914849",
   "ano": 2009,
   "paginas": 416,
@@ -1157,6 +1232,7 @@
   "assunto": "História social",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "História geral",
   "isbn": "9788531404122",
   "ano": 2021,
   "paginas": 680,
@@ -1171,6 +1247,7 @@
   "assunto": "História social",
   "editora": "Editora Paz e Terra",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788577530991",
   "ano": 2012,
   "paginas": 532,
@@ -1230,6 +1307,7 @@
   "assunto": "Sociologia",
   "editora": "EDIPUCRS",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9786556235387",
   "capa": "https://livrariadavila.vteximg.com.br/arquivos/ids/7733350/9786556235387.jpg",
   "ano": 2025,
@@ -1256,6 +1334,7 @@
   "assunto": "Literatura europeia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Literatura húlgara",
   "isbn": "9786559211159",
   "ano": 2022,
   "paginas": 232,
@@ -1270,6 +1349,7 @@
   "assunto": "História social",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Medievo",
   "isbn": "9788532649072",
   "ano": 2015,
   "paginas": 128,
@@ -1284,6 +1364,7 @@
   "assunto": "História social",
   "editora": "Fundamento Educacional",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788576765578",
   "ano": 2011,
   "paginas": 312,
@@ -1326,6 +1407,7 @@
   "assunto": "História social",
   "editora": "Publicações Europa-América",
   "idioma": "português",
+  "subarea": "Modernidade",
   "ano": 1977,
   "paginas": 213,
   "capa": "estante/capas/a-revolucao-industrial.webp",
@@ -1341,6 +1423,7 @@
   "assunto": "Literatura europeia",
   "editora": "EDDL",
   "idioma": "francês",
+  "subarea": "Literatura francesa",
   "isbn": "9782237000640",
   "ano": 1996,
   "paginas": 633,
@@ -1368,6 +1451,7 @@
   "assunto": "Literatura europeia",
   "editora": "Gallimard",
   "idioma": "francês",
+  "subarea": "Literatura inglesa",
   "isbn": "9782070368228",
   "ano": 1993,
   "paginas": 438,
@@ -1394,6 +1478,7 @@
   "assunto": "Sociologia",
   "editora": "EdUERJ",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9788575115275",
   "ano": 2022,
   "paginas": 616,
@@ -1405,6 +1490,7 @@
   "assunto": "Métodos",
   "editora": "Editora UFRJ",
   "idioma": "português",
+  "subarea": "Desenho de pesquisa",
   "isbn": "9788571083950",
   "ano": 2015,
   "paginas": 272
@@ -1415,6 +1501,7 @@
   "assunto": "Métodos",
   "editora": "Cambridge University Press",
   "idioma": "inglês",
+  "subarea": "Desenho de pesquisa",
   "isbn": "9781108433358",
   "ano": 2022
  },
@@ -1424,6 +1511,7 @@
   "assunto": "Métodos",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Etnografia",
   "isbn": "9788532635730",
   "ano": 2007,
   "paginas": 240,
@@ -1435,6 +1523,7 @@
   "assunto": "Métodos",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Métodos estatísticos",
   "isbn": "9786557134108",
   "ano": 2022,
   "paginas": 578,
@@ -1446,6 +1535,7 @@
   "assunto": "Métodos",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "QCA & Process tracing",
   "isbn": "9786557851418",
   "ano": 2023,
   "paginas": 152,
@@ -1457,6 +1547,7 @@
   "assunto": "Métodos",
   "editora": "Cambridge University Press",
   "idioma": "inglês",
+  "subarea": "Análise de redes",
   "isbn": "9781108841436",
   "ano": 2020,
   "paginas": 225
@@ -1467,6 +1558,7 @@
   "assunto": "Métodos",
   "editora": "Cambridge University Press",
   "idioma": "inglês",
+  "subarea": "Análise de redes",
   "isbn": "9781316610855",
   "ano": 2020
  },
@@ -1476,6 +1568,7 @@
   "assunto": "Métodos",
   "editora": "Cambridge University Press",
   "idioma": "inglês",
+  "subarea": "Análise de redes",
   "isbn": "9781107611900",
   "ano": 2023
  },
@@ -1485,6 +1578,7 @@
   "assunto": "Literatura europeia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Literatura alemã",
   "isbn": "9788535928204",
   "ano": 2016,
   "paginas": 856,
@@ -1496,6 +1590,7 @@
   "assunto": "Literatura europeia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Literatura alemã",
   "isbn": "9788535934052",
   "ano": 2020,
   "paginas": 432,
@@ -1507,6 +1602,7 @@
   "assunto": "Literatura europeia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Literatura alemã",
   "isbn": "9788535926910",
   "ano": 2016,
   "paginas": 712,
@@ -1518,6 +1614,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Todavia",
   "idioma": "português",
+  "subarea": "Romance",
   "isbn": "9786556925790",
   "ano": 2024,
   "paginas": 192,
@@ -1529,6 +1626,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Métailié",
   "idioma": "francês",
+  "subarea": "Romance",
   "isbn": "9782864244127",
   "ano": 2002,
   "paginas": 334
@@ -1539,6 +1637,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Contos",
   "isbn": "9788535910391",
   "ano": 2007,
   "paginas": 496,
@@ -1550,6 +1649,7 @@
   "assunto": "Sociologia",
   "editora": "La Découverte",
   "idioma": "francês",
+  "subarea": "Sociologia urbana",
   "isbn": "9782707174321",
   "ano": 2015,
   "paginas": 121
@@ -1560,6 +1660,7 @@
   "assunto": "Literatura latino-americana",
   "editora": "L&PM",
   "idioma": "português",
+  "subarea": "Literatura uruguaia",
   "isbn": "9786556664224",
   "ano": 2023,
   "paginas": 160,
@@ -1571,6 +1672,7 @@
   "assunto": "Sociologia",
   "editora": "Editora UnB",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788523003142",
   "paginas": 422
  },
@@ -1580,6 +1682,7 @@
   "assunto": "Sociologia",
   "editora": "Editora UnB",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788523003906",
   "paginas": 580
  },
@@ -1589,6 +1692,7 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9786557852873",
   "ano": 2026,
   "paginas": 144,
@@ -1600,6 +1704,7 @@
   "assunto": "Sociologia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788535904703",
   "ano": 2004,
   "paginas": 336,
@@ -1611,6 +1716,7 @@
   "assunto": "Sociologia",
   "editora": "Cortez",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788524923005",
   "paginas": 688,
   "altura": 23
@@ -1632,6 +1738,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9786557112618",
   "ano": 2024,
   "paginas": 392,
@@ -1643,6 +1750,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788539307814"
  },
  {
@@ -1651,6 +1759,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557135761"
  },
  {
@@ -1659,6 +1768,7 @@
   "assunto": "Sociologia",
   "editora": "Zahar",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788571104143"
  },
  {
@@ -1667,6 +1777,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557111345"
  },
  {
@@ -1675,6 +1786,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557111161"
  },
  {
@@ -1683,6 +1795,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786557111178"
  },
  {
@@ -1691,6 +1804,7 @@
   "assunto": "Sociologia",
   "editora": "Free Press",
   "idioma": "inglês",
+  "subarea": "Teoria social",
   "isbn": "9780029242506"
  },
  {
@@ -1699,6 +1813,7 @@
   "assunto": "Sociologia",
   "editora": "Columbia University Press",
   "idioma": "inglês",
+  "subarea": "Teoria social",
   "isbn": "9780231062114"
  },
  {
@@ -1723,6 +1838,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Todavia",
   "idioma": "português",
+  "subarea": "Romance",
   "isbn": "9786556924083"
  },
  {
@@ -1731,6 +1847,7 @@
   "assunto": "Literatura latino-americana",
   "editora": "Todavia",
   "idioma": "português",
+  "subarea": "Literatura chilena",
   "isbn": "9786556922492"
  },
  {
@@ -1738,7 +1855,8 @@
   "autor": "Benjamín Labatut",
   "assunto": "Literatura latino-americana",
   "editora": "Todavia",
-  "idioma": "português"
+  "idioma": "português",
+  "subarea": "Literatura chilena"
  },
  {
   "titulo": "Enquanto os dentes",
@@ -1746,6 +1864,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Todavia",
   "idioma": "português",
+  "subarea": "Romance",
   "isbn": "9788593828300"
  },
  {
@@ -1754,14 +1873,16 @@
   "assunto": "Literatura europeia",
   "editora": "Todavia",
   "idioma": "português",
+  "subarea": "Literatura italiana",
   "isbn": "9788593828089"
  },
  {
   "titulo": "Últimos contos (1898-1903)",
   "autor": "Anton Tchékhov",
-  "assunto": "Literatura russa",
+  "assunto": "Literatura europeia",
   "editora": "Todavia",
   "idioma": "português",
+  "subarea": "Literatura russa",
   "isbn": "9786556924557"
  },
  {
@@ -1770,6 +1891,7 @@
   "assunto": "Literatura africana",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Literatura angolana",
   "isbn": "9788535922820"
  },
  {
@@ -1778,6 +1900,7 @@
   "assunto": "Literatura europeia",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "subarea": "Literatura inglesa",
   "isbn": "9788535909555"
  },
  {
@@ -1786,6 +1909,7 @@
   "assunto": "Literatura brasileira",
   "editora": "Patuá",
   "idioma": "português",
+  "subarea": "Romance",
   "isbn": "9786528105052"
  },
  {
@@ -1794,6 +1918,7 @@
   "assunto": "História social",
   "editora": "Verso",
   "idioma": "inglês",
+  "subarea": "Modernidade",
   "isbn": "9781784781293"
  },
  {
@@ -1802,6 +1927,7 @@
   "assunto": "Sociologia",
   "editora": "Princeton University Press",
   "idioma": "inglês",
+  "subarea": "Sociologia das organizações",
   "isbn": "9780691183589"
  },
  {
@@ -1810,6 +1936,7 @@
   "assunto": "Sociologia",
   "editora": "MIT Press",
   "idioma": "inglês",
+  "subarea": "Teoria social",
   "isbn": "9780262526166"
  },
  {
@@ -1818,6 +1945,7 @@
   "assunto": "Sociologia",
   "editora": "The New Press",
   "idioma": "inglês",
+  "subarea": "Sociologia política",
   "isbn": "9781620973493"
  },
  {
@@ -1826,6 +1954,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788532651358"
  },
  {
@@ -1834,6 +1963,7 @@
   "assunto": "História social",
   "editora": "Companhia de Bolso",
   "idioma": "português",
+  "subarea": "Antiguidade",
   "isbn": "9788535913781"
  },
  {
@@ -1841,7 +1971,8 @@
   "autor": "Georges Duby",
   "assunto": "História social",
   "editora": "Companhia de Bolso",
-  "idioma": "português"
+  "idioma": "português",
+  "subarea": "Medievo"
  },
  {
   "titulo": "História da vida privada 3: da Renascença ao Século das Luzes",
@@ -1849,6 +1980,7 @@
   "assunto": "História social",
   "editora": "Companhia de Bolso",
   "idioma": "português",
+  "subarea": "Medievo",
   "isbn": "9788535914351"
  },
  {
@@ -1856,7 +1988,8 @@
   "autor": "Gerald A. J. Hodgett",
   "assunto": "História econômica",
   "editora": "Zahar",
-  "idioma": "português"
+  "idioma": "português",
+  "subarea": "Medievo"
  },
  {
   "titulo": "Passagens da Antiguidade ao feudalismo",
@@ -1864,6 +1997,7 @@
   "assunto": "História social",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Antiguidade",
   "isbn": "9788539306213"
  },
  {
@@ -1871,7 +2005,8 @@
   "autor": "Barrington Moore Jr.",
   "assunto": "Sociologia",
   "editora": "Edições 70",
-  "idioma": "português"
+  "idioma": "português",
+  "subarea": "Sociologia política"
  },
  {
   "titulo": "Georg Lukács: etapas de seu pensamento estético",
@@ -1887,6 +2022,7 @@
   "assunto": "História social",
   "editora": "n-1 edições",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788566943481"
  },
  {
@@ -1895,6 +2031,7 @@
   "assunto": "Sociologia",
   "editora": "MIT Press",
   "idioma": "inglês",
+  "subarea": "Sociologia da IA",
   "isbn": "9780262046664"
  },
  {
@@ -1911,6 +2048,7 @@
   "assunto": "Métodos",
   "editora": "Novatec",
   "idioma": "português",
+  "subarea": "Ciência de dados",
   "isbn": "9788575228418"
  },
  {
@@ -1919,6 +2057,7 @@
   "assunto": "Métodos",
   "editora": "Novatec",
   "idioma": "português",
+  "subarea": "Ciência de dados",
   "isbn": "9788575228869"
  },
  {
@@ -1935,6 +2074,7 @@
   "assunto": "Métodos",
   "editora": "Editora Perspectiva",
   "idioma": "português",
+  "subarea": "Desenho de pesquisa",
   "isbn": "9788527300797"
  },
  {
@@ -1943,6 +2083,7 @@
   "assunto": "Métodos",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Métodos estatísticos",
   "isbn": "9788531403996"
  },
  {
@@ -1951,6 +2092,7 @@
   "assunto": "Sociologia",
   "editora": "New York University Press",
   "idioma": "inglês",
+  "subarea": "Estratificação social",
   "isbn": "9781479803828"
  },
  {
@@ -1959,6 +2101,7 @@
   "assunto": "Métodos",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Métodos estatísticos",
   "isbn": "9786557852910"
  },
  {
@@ -1967,6 +2110,7 @@
   "assunto": "Métodos",
   "editora": "Cambridge University Press",
   "idioma": "inglês",
+  "subarea": "Desenho de pesquisa",
   "isbn": "9781009100397"
  },
  {
@@ -1975,6 +2119,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788532651341"
  },
  {
@@ -1983,6 +2128,7 @@
   "assunto": "Métodos",
   "editora": "Editora UFMG",
   "idioma": "português",
+  "subarea": "Métodos estatísticos",
   "isbn": "9788570411754"
  },
  {
@@ -1991,6 +2137,7 @@
   "assunto": "Métodos",
   "editora": "SAGE",
   "idioma": "inglês",
+  "subarea": "Análise de redes",
   "isbn": "9781529722475"
  },
  {
@@ -1998,7 +2145,8 @@
   "autor": "Luiz Paulo Fávero e Patrícia Belfiore",
   "assunto": "Métodos",
   "editora": "LTC",
-  "idioma": "português"
+  "idioma": "português",
+  "subarea": "Ciência de dados"
  },
  {
   "titulo": "Sociologia",
@@ -2006,6 +2154,7 @@
   "assunto": "Sociologia",
   "editora": "Penso",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788563899262"
  },
  {
@@ -2014,6 +2163,7 @@
   "assunto": "Sociologia",
   "editora": "Routledge",
   "idioma": "inglês",
+  "subarea": "Ensino",
   "isbn": "9781032100234"
  },
  {
@@ -2021,7 +2171,8 @@
   "autor": "Émile Durkheim",
   "assunto": "Sociologia",
   "editora": "",
-  "idioma": "inglês"
+  "idioma": "inglês",
+  "subarea": "Teoria social"
  },
  {
   "titulo": "Da divisão do trabalho social",
@@ -2029,6 +2180,7 @@
   "assunto": "Sociologia",
   "editora": "Edipro",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "9788572839495"
  },
  {
@@ -2037,6 +2189,7 @@
   "assunto": "Sociologia",
   "editora": "Edipro",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788572839143"
  },
  {
@@ -2045,6 +2198,7 @@
   "assunto": "Sociologia",
   "editora": "Edipro",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788572838061"
  },
  {
@@ -2053,6 +2207,7 @@
   "assunto": "Sociologia",
   "editora": "Edipro",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9786556600543",
   "capa": "desenhada"
  },
@@ -2061,14 +2216,16 @@
   "autor": "Émile Durkheim",
   "assunto": "Sociologia",
   "editora": "Edipro",
-  "idioma": "português"
+  "idioma": "português",
+  "subarea": "Sociologia moral"
  },
  {
   "titulo": "O socialismo",
   "autor": "Émile Durkheim",
   "assunto": "Sociologia",
   "editora": "Edipro",
-  "idioma": "português"
+  "idioma": "português",
+  "subarea": "Sociologia política"
  },
  {
   "titulo": "Sociologia e antropologia",
@@ -2076,6 +2233,7 @@
   "assunto": "Sociologia",
   "editora": "Ubu Editora",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788592886301"
  },
  {
@@ -2084,6 +2242,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Perspectiva",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788527301930"
  },
  {
@@ -2092,6 +2251,7 @@
   "assunto": "Sociologia",
   "editora": "Ubu Editora",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9788592886202"
  },
  {
@@ -2100,6 +2260,7 @@
   "assunto": "Sociologia",
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9786586972412"
  },
  {
@@ -2108,14 +2269,16 @@
   "assunto": "Sociologia",
   "editora": "Editora UFRJ",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788571084483"
  },
  {
   "titulo": "Os intelectuais: profissionalização, politização, internacionalização",
   "autor": "Gisèle Sapiro",
   "assunto": "Sociologia",
-  "editora": "",
-  "idioma": "português"
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
  },
  {
   "titulo": "Antropologia estrutural",
@@ -2139,6 +2302,7 @@
   "assunto": "Sociologia",
   "editora": "Editora UFMG",
   "idioma": "português",
+  "subarea": "Sociologia urbana",
   "isbn": "9788570411952"
  },
  {
@@ -2147,6 +2311,7 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Sociologia urbana",
   "isbn": "9788531412936"
  },
  {
@@ -2155,6 +2320,7 @@
   "assunto": "Sociologia",
   "editora": "Columbia University Press",
   "idioma": "inglês",
+  "subarea": "Sociologia da cultura",
   "isbn": "9780231180290"
  },
  {
@@ -2162,14 +2328,16 @@
   "autor": "Jane Austen",
   "assunto": "Literatura europeia",
   "editora": "",
-  "idioma": "inglês"
+  "idioma": "inglês",
+  "subarea": "Literatura inglesa"
  },
  {
   "titulo": "Les Contemplations",
   "autor": "Victor Hugo",
   "assunto": "Literatura europeia",
   "editora": "",
-  "idioma": "francês"
+  "idioma": "francês",
+  "subarea": "Literatura francesa"
  },
  {
   "titulo": "Casa-grande & senzala",
@@ -2185,6 +2353,7 @@
   "assunto": "História social",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Medievo",
   "isbn": "9788532665607"
  },
  {
@@ -2193,6 +2362,7 @@
   "assunto": "História social",
   "editora": "Brasiliense",
   "idioma": "português",
+  "subarea": "Medievo",
   "isbn": "9788511000559"
  },
  {
@@ -2201,6 +2371,7 @@
   "assunto": "História social",
   "editora": "Contexto",
   "idioma": "português",
+  "subarea": "Modernidade",
   "isbn": "9788572448208"
  },
  {
@@ -2209,6 +2380,7 @@
   "assunto": "História social",
   "editora": "Afrontamento",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9789723602302"
  },
  {
@@ -2217,6 +2389,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788532653413"
  },
  {
@@ -2225,6 +2398,7 @@
   "assunto": "História social",
   "editora": "Zahar",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788537818763"
  },
  {
@@ -2233,6 +2407,7 @@
   "assunto": "Sociologia",
   "editora": "Harvard University Press",
   "idioma": "inglês",
+  "subarea": "Sociologia da cultura",
   "isbn": "9780674813908"
  },
  {
@@ -2241,6 +2416,7 @@
   "assunto": "Literatura latino-americana",
   "editora": "Editora Record",
   "idioma": "português",
+  "subarea": "Literatura colombiana",
   "isbn": "9788501012074"
  },
  {
@@ -2249,6 +2425,7 @@
   "assunto": "Literatura latino-americana",
   "editora": "Pinard",
   "idioma": "português",
+  "subarea": "Literatura mexicana",
   "isbn": "9786583919038",
   "ano": 2025,
   "paginas": 200,
@@ -2260,6 +2437,7 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9786557852491"
  },
  {
@@ -2324,6 +2502,7 @@
   "assunto": "Sociologia",
   "editora": "Boitempo",
   "idioma": "português",
+  "subarea": "Sociologia do trabalho",
   "isbn": "9788575597545"
  },
  {
@@ -2332,6 +2511,7 @@
   "assunto": "Sociologia",
   "editora": "Boitempo",
   "idioma": "português",
+  "subarea": "Sociologia do trabalho",
   "isbn": "9786557170113"
  },
  {
@@ -2348,6 +2528,7 @@
   "assunto": "Sociologia",
   "editora": "Hucitec",
   "idioma": "português",
+  "subarea": "Sociologia do trabalho",
   "isbn": "9788564806467"
  },
  {
@@ -2356,6 +2537,7 @@
   "assunto": "Sociologia",
   "editora": "Editora 34",
   "idioma": "português",
+  "subarea": "Sociologia do trabalho",
   "isbn": "9788573262803"
  },
  {
@@ -2364,6 +2546,7 @@
   "assunto": "Sociologia",
   "editora": "Editora 34",
   "idioma": "português",
+  "subarea": "Sociologia urbana",
   "isbn": "9788573262049"
  },
  {
@@ -2372,6 +2555,7 @@
   "assunto": "História social",
   "editora": "Verso",
   "idioma": "inglês",
+  "subarea": "Sociologia da IA",
   "isbn": "9781788730068"
  },
  {
@@ -2380,6 +2564,7 @@
   "assunto": "Sociologia",
   "editora": "Polity",
   "idioma": "inglês",
+  "subarea": "Sociologia da IA",
   "isbn": "9781509543281"
  },
  {
@@ -2388,6 +2573,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9788532675521"
  },
  {
@@ -2396,6 +2582,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9788532671097"
  },
  {
@@ -2403,7 +2590,8 @@
   "autor": "Pierre Bourdieu",
   "assunto": "Sociologia",
   "editora": "Edusp",
-  "idioma": "português"
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
  },
  {
   "titulo": "Um convite à sociologia reflexiva",
@@ -2411,6 +2599,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Teoria social",
   "isbn": "9788532673602"
  },
  {
@@ -2419,6 +2608,7 @@
   "assunto": "Sociologia",
   "editora": "Contracorrente",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "9788569220749"
  },
  {
@@ -2426,7 +2616,8 @@
   "autor": "Florestan Fernandes",
   "assunto": "Sociologia",
   "editora": "Contracorrente",
-  "idioma": "português"
+  "idioma": "português",
+  "subarea": "Sociologia política"
  },
  {
   "titulo": "A integração do negro na sociedade de classes",
@@ -2434,6 +2625,7 @@
   "assunto": "Sociologia",
   "editora": "Contracorrente",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9786588470350"
  },
  {
@@ -2442,6 +2634,7 @@
   "assunto": "Sociologia",
   "editora": "Todavia",
   "idioma": "português",
+  "subarea": "Sociologia da cultura",
   "isbn": "9786556924069"
  },
  {
@@ -2450,6 +2643,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "9786557112014"
  },
  {
@@ -2458,6 +2652,7 @@
   "assunto": "Sociologia",
   "editora": "Contexto",
   "idioma": "português",
+  "subarea": "Pensamento social",
   "isbn": "9788572448109"
  },
  {
@@ -2466,6 +2661,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Paz e Terra",
   "idioma": "português",
+  "subarea": "Pensamento social",
   "isbn": "9788521902744"
  },
  {
@@ -2474,6 +2670,7 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Pensamento social",
   "isbn": "9788531410628"
  },
  {
@@ -2482,14 +2679,16 @@
   "assunto": "Sociologia",
   "editora": "Editora UFMG",
   "idioma": "português",
+  "subarea": "Pensamento social",
   "isbn": "9788570412676"
  },
  {
   "titulo": "Conversas com sociólogos brasileiros",
   "autor": "Elide Rugai Bastos, Fernando Abrucio, Maria Rita Loureiro e José Marcio Rego",
-  "assunto": "História social",
+  "assunto": "Sociologia",
   "editora": "Editora 34",
   "idioma": "português",
+  "subarea": "Pensamento social",
   "isbn": "9788573263619"
  },
  {
@@ -2498,6 +2697,7 @@
   "assunto": "História social",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Brasil",
   "isbn": "9788571398320"
  },
  {
@@ -2506,6 +2706,7 @@
   "assunto": "História social",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Brasil",
   "isbn": "9788571397408"
  },
  {
@@ -2514,6 +2715,7 @@
   "assunto": "Sociologia",
   "editora": "Autêntica",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9786559282616"
  },
  {
@@ -2522,6 +2724,7 @@
   "assunto": "História social",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Brasil",
   "isbn": "9788531402401"
  },
  {
@@ -2530,6 +2733,7 @@
   "assunto": "História social",
   "editora": "Edusp",
   "idioma": "português",
+  "subarea": "Brasil",
   "isbn": "9788531405921"
  },
  {
@@ -2546,6 +2750,7 @@
   "assunto": "Sociologia",
   "editora": "Editora UFRJ",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788571084759"
  },
  {
@@ -2554,6 +2759,7 @@
   "assunto": "Sociologia",
   "editora": "Hucitec",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9788584041732"
  },
  {
@@ -2562,6 +2768,7 @@
   "assunto": "Sociologia",
   "editora": "Autêntica",
   "idioma": "português",
+  "subarea": "Estratificação social",
   "isbn": "9786559285334"
  },
  {
@@ -2578,6 +2785,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "9788532663504",
   "ano": 2020,
   "paginas": 648,
@@ -2589,6 +2797,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "9786557133446",
   "ano": 2022,
   "paginas": 896,
@@ -2600,6 +2809,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "9786557133774",
   "ano": 2021,
   "paginas": 608,
@@ -2611,6 +2821,7 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
+  "subarea": "Sociologia política",
   "isbn": "9786557133781",
   "ano": 2021,
   "paginas": 576,
