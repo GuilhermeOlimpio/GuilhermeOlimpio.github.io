@@ -11,8 +11,13 @@ try{const r=await fetch('estante/livros.json',{cache:'no-cache'});if(!r.ok)throw
 catch(e){raiz.textContent='Não foi possível carregar a estante agora.';return}
 const partes=a=>(a||'').split(/, | e /),curtoA=a=>partes(a).length>3?partes(a)[0]+' et al.':a||'';
 const livros=dados.map((l,i)=>{const h=hash(l.titulo+l.autor);const p=l.paginas||180+h%420;
-  return{...l,id:i,h,alt:Math.round(Math.max(150,Math.min(262,(l.altura||20+(h>>>5)%4)*10.5))),larg:Math.round(Math.min(56,Math.max(21,12+p/14)))}});
-let ant=-1;livros.forEach(l=>{let c=l.h%CORES.length;if(c===ant)c=(c+5)%CORES.length;ant=c;l.cor=CORES[c]});
+  // 12 px por cm; com foto da lombada, a grossura é a do livro.
+  const alt=Math.round(Math.max(172,Math.min(300,(l.altura_foto||l.altura||20+(h>>>5)%4)*12)));
+  return{...l,id:i,h,alt,larg:l.lombada?Math.max(15,Math.round(alt*l.prop)):Math.round(Math.min(64,Math.max(24,14+p/12.5)))}});
+// Cores da capa desenhada tiradas da própria lombada.
+function doTom(t){const c=[1,3,5].map(i=>parseInt(t.slice(i,i+2),16)),claro=c[0]*.3+c[1]*.59+c[2]*.11>140;
+  return[t,claro?'#111':'#fff',`rgb(${c.map(v=>Math.round(claro?v*.72:v+(255-v)*.28))})`]}
+let ant=-1;livros.forEach(l=>{let c=l.h%CORES.length;if(c===ant)c=(c+5)%CORES.length;ant=c;l.cor=l.tom?doTom(l.tom):CORES[c]});
 const conta=n=>livros.filter(l=>l.assunto===n).length;
 const nomes=[...new Set(livros.map(l=>l.assunto))].sort((a,b)=>conta(b)-conta(a));
 
@@ -39,6 +44,8 @@ function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.tit
   const ab=aberto===l.id;b.setAttribute('aria-expanded',ab);
   b.style.cssText=`height:${l.alt}px;--w:${l.larg}px;--c:${Math.round(l.alt*.67)}px`;
   if(ab)b.append(capa(l));
+  else if(l.lombada){const s=$('span','lombada foto'),i=l.foto||=new Image();s.style.background=l.tom;if(!i.src){i.alt='';i.loading='lazy';i.draggable=false;i.src=l.lombada}
+    i.onerror=()=>{delete l.lombada;b.replaceWith(livro(l))};s.append(i);b.append(s)}
   else{const s=$('span','lombada tipo'+(l.h>>>9)%4);s.style.cssText=`background:${l.cor[0]};color:${l.cor[1]};--faixa:${l.cor[2]}`;
     const curto=l.titulo.match(/^[^:]*?[?!](?=\s)|^[^:]+/)[0],esp=l.alt-(l.larg>=26?82:34);
     const duas=l.larg>=38,fs=Math.max(8.5,Math.min(l.larg*(duas?.36:.5),17,esp*(duas?1.75:1)/(curto.length*.62)));
@@ -66,7 +73,7 @@ function monta(foco){
   if(!vis.length){raiz.append($('p','vazio','Nenhum livro encontrado.'));return}
   for(const n of nomes){const g=vis.filter(l=>l.assunto===n);if(!g.length)continue;
     const larga=g.reduce((s,l)=>s+l.larg+2,0)>300;const s=$('section','secao'+(larga?'':' curta')),h=$('h3'),ht=$('span','',n);ht.append($('sup','',g.length));h.append(ht);s.append(h);
-    if(modo==='lombadas'){const p=$('div','prateleira');p.dataset.a=n;p.style.minHeight=(larga?Math.max(...g.map(l=>l.alt)):250)+14+'px';g.forEach(l=>p.append(livro(l)));s.append(p);
+    if(modo==='lombadas'){const p=$('div','prateleira');p.dataset.a=n;p.style.minHeight=(larga?Math.max(...g.map(l=>l.alt)):288)+14+'px';g.forEach(l=>p.append(livro(l)));s.append(p);
       const a=g.find(l=>l.id===aberto);if(a)s.append(ficha(a));raiz.append(s);p.scrollLeft=pos[n]||0}
     else{const u=$('ul','lista');g.forEach(l=>{const li=$('li');li.append($('span','li-t',l.titulo),$('span','li-a',l.autor));u.append(li)});s.append(u);raiz.append(s)}}
   if(foco!=null){const b=raiz.querySelector(`[data-id="${foco}"]`);if(b){b.focus({preventScroll:true});const p=b.parentNode,m=b.offsetLeft-p.offsetLeft;

@@ -19,7 +19,10 @@
   "isbn": "8572650229",
   "ano": 1993,
   "paginas": 157,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/vale-do-paraiba.webp",
+  "tom": "#eae8e0",
+  "prop": 0.04
  },
  {
   "titulo": "Mitologia da mineiridade: o imaginário mineiro na vida política e cultural do Brasil",
@@ -30,7 +33,10 @@
   "isbn": "8511080716",
   "ano": 1990,
   "paginas": 379,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/mitologia-da-mineiridade.webp",
+  "tom": "#1d1d1f",
+  "prop": 0.098
  },
  {
   "titulo": "Dicionário breve de sociologia",
@@ -41,7 +47,10 @@
   "isbn": "9722322141",
   "ano": 1997,
   "paginas": 162,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/dicionario-breve-de-sociologia.webp",
+  "tom": "#0273a4",
+  "prop": 0.058
  },
  {
   "titulo": "Modernização urbana na belle époque paulista",
@@ -52,7 +61,10 @@
   "isbn": "8571395403",
   "ano": 2003,
   "paginas": 151,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/modernizacao-urbana-na-belle-epoque-paul.webp",
+  "tom": "#b3b4ce",
+  "prop": 0.04
  },
  {
   "titulo": "O que é sociologia",
@@ -499,7 +511,10 @@
   "idioma": "português",
   "ano": 1971,
   "paginas": 211,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/sociologia-sistematica.webp",
+  "tom": "#2a577a",
+  "prop": 0.068
  },
  {
   "titulo": "Planejamento de pesquisa social",
@@ -508,7 +523,11 @@
   "editora": "Herder/Edusp",
   "idioma": "português",
   "ano": 1972,
-  "paginas": 556
+  "paginas": 556,
+  "lombada": "estante/lombadas/planejamento-de-pesquisa-social.webp",
+  "tom": "#e3c8ae",
+  "prop": 0.182,
+  "altura_foto": 21.7
  },
  {
   "titulo": "Métodos de pesquisa nas relações sociais",
@@ -517,7 +536,11 @@
   "editora": "Herder/Edusp",
   "idioma": "português",
   "ano": 1972,
-  "paginas": 687
+  "paginas": 687,
+  "lombada": "estante/lombadas/metodos-de-pesquisa-nas-relacoes-sociais.webp",
+  "tom": "#d6bfa6",
+  "prop": 0.214,
+  "altura_foto": 21.7
  },
  {
   "titulo": "Teoria e pesquisa em sociologia",
@@ -526,7 +549,11 @@
   "editora": "Melhoramentos",
   "idioma": "português",
   "ano": 1973,
-  "paginas": 336
+  "paginas": 336,
+  "lombada": "estante/lombadas/teoria-e-pesquisa-em-sociologia.webp",
+  "tom": "#bfbb90",
+  "prop": 0.087,
+  "altura_foto": 23.9
  },
  {
   "titulo": "Princípios de sociologia: pequena introdução ao estudo de sociologia geral",
@@ -535,7 +562,11 @@
   "editora": "Melhoramentos",
   "idioma": "português",
   "ano": 1964,
-  "paginas": 330
+  "paginas": 330,
+  "lombada": "estante/lombadas/principios-de-sociologia.webp",
+  "tom": "#b2b2b5",
+  "prop": 0.107,
+  "altura_foto": 23.9
  },
  {
   "titulo": "Levantamento de dados em sociologia",
@@ -544,7 +575,11 @@
   "editora": "Zahar",
   "idioma": "português",
   "ano": 1976,
-  "paginas": 240
+  "paginas": 240,
+  "lombada": "estante/lombadas/levantamento-de-dados-em-sociologia.webp",
+  "tom": "#c89b7a",
+  "prop": 0.074,
+  "altura_foto": 20.9
  },
  {
   "titulo": "Romanceiro da inconfidência",
@@ -555,7 +590,10 @@
   "isbn": "9788526021907",
   "ano": 2015,
   "paginas": 360,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/romanceiro-da-inconfidencia.webp",
+  "tom": "#dbd4cf",
+  "prop": 0.093
  },
  {
   "titulo": "É a Ales",
@@ -566,7 +604,10 @@
   "isbn": "9788535935424",
   "ano": 2023,
   "paginas": 112,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/e-a-ales.webp",
+  "tom": "#e7dedc",
+  "prop": 0.046
  },
  {
   "titulo": "Essencial Franz Kafka",
@@ -577,7 +618,10 @@
   "isbn": "9788563560230",
   "ano": 2011,
   "paginas": 304,
-  "altura": 20
+  "altura": 20,
+  "lombada": "estante/lombadas/essencial-franz-kafka.webp",
+  "tom": "#241f20",
+  "prop": 0.071
  },
  {
   "titulo": "Esperando Godot",
@@ -588,7 +632,10 @@
   "isbn": "9788535929607",
   "ano": 2017,
   "paginas": 192,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/esperando-godot.webp",
+  "tom": "#dd5802",
+  "prop": 0.082
  },
  {
   "titulo": "Maus",
@@ -599,7 +646,10 @@
   "isbn": "9788535906288",
   "ano": 2005,
   "paginas": 296,
-  "altura": 22.5
+  "altura": 22.5,
+  "lombada": "estante/lombadas/maus.webp",
+  "tom": "#968794",
+  "prop": 0.103
  },
  {
   "titulo": "O homem do castelo alto",
@@ -610,7 +660,10 @@
   "isbn": "9788576574415",
   "ano": 2019,
   "paginas": 312,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/o-homem-do-castelo-alto.webp",
+  "tom": "#cc7771",
+  "prop": 0.083
  },
  {
   "titulo": "Triste fim de Policarpo Quaresma",
@@ -620,7 +673,11 @@
   "idioma": "português",
   "isbn": "9788520921586",
   "ano": 2014,
-  "capa": "https://img.travessa.com.br/livro/GR/23/239b163e-94a0-4901-8955-6df1b646272d.jpg"
+  "capa": "https://img.travessa.com.br/livro/GR/23/239b163e-94a0-4901-8955-6df1b646272d.jpg",
+  "lombada": "estante/lombadas/triste-fim-de-policarpo-quaresma.webp",
+  "tom": "#c9995a",
+  "prop": 0.064,
+  "altura_foto": 20.8
  },
  {
   "titulo": "O cortiço",
@@ -630,7 +687,11 @@
   "idioma": "português",
   "isbn": "9788520921623",
   "ano": 2014,
-  "capa": "desenhada"
+  "capa": "desenhada",
+  "lombada": "estante/lombadas/o-cortico.webp",
+  "tom": "#2f4047",
+  "prop": 0.073,
+  "altura_foto": 21.0
  },
  {
   "titulo": "O ato e o fato: o som e a fúria do que se viu no golpe de 1964",
@@ -641,7 +702,10 @@
   "isbn": "9788520937631",
   "ano": 2014,
   "paginas": 224,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/o-ato-e-o-fato.webp",
+  "tom": "#f5f2f0",
+  "prop": 0.057
  },
  {
   "titulo": "Capitães da areia",
@@ -652,7 +716,10 @@
   "isbn": "9788535914061",
   "ano": 2008,
   "paginas": 280,
-  "altura": 18
+  "altura": 18,
+  "lombada": "estante/lombadas/capitaes-da-areia.webp",
+  "tom": "#eeeeef",
+  "prop": 0.087
  },
  {
   "titulo": "Edgar Allan Poe: medo clássico",
@@ -664,7 +731,10 @@
   "ano": 2017,
   "paginas": 384,
   "altura": 23,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/394192/802239_ampliada.jpg"
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/394192/802239_ampliada.jpg",
+  "lombada": "estante/lombadas/edgar-allan-poe.webp",
+  "tom": "#484341",
+  "prop": 0.112
  },
  {
   "titulo": "Nazismo e guerra",
@@ -675,7 +745,10 @@
   "isbn": "9788539005727",
   "ano": 2014,
   "paginas": 256,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/nazismo-e-guerra.webp",
+  "tom": "#5f5c5f",
+  "prop": 0.066
  },
  {
   "titulo": "Gramática integral da língua portuguesa: uma visão prática funcional",
@@ -685,7 +758,11 @@
   "idioma": "português",
   "isbn": "9788574807874",
   "ano": 2018,
-  "paginas": 608
+  "paginas": 608,
+  "lombada": "estante/lombadas/gramatica-integral-da-lingua-portuguesa.webp",
+  "tom": "#b0d2d1",
+  "prop": 0.15,
+  "altura_foto": 24.2
  },
  {
   "titulo": "Consciência",
@@ -707,7 +784,10 @@
   "isbn": "9788535926255",
   "ano": 2015,
   "paginas": 496,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/para-explicar-o-mundo.webp",
+  "tom": "#272526",
+  "prop": 0.137
  },
  {
   "titulo": "Tenentes: a guerra civil brasileira",
@@ -730,7 +810,10 @@
   "isbn": "9788593115332",
   "ano": 2019,
   "paginas": 264,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/sertao-sertoes.webp",
+  "tom": "#c3e8df",
+  "prop": 0.064
  },
  {
   "titulo": "Donnie Darko",
@@ -742,7 +825,10 @@
   "ano": 2016,
   "paginas": 240,
   "altura": 21,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162003/779291_ampliada.jpg"
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162003/779291_ampliada.jpg",
+  "lombada": "estante/lombadas/donnie-darko.webp",
+  "tom": "#373636",
+  "prop": 0.084
  },
  {
   "titulo": "Política",
@@ -752,7 +838,11 @@
   "idioma": "português",
   "isbn": "9788502638341",
   "ano": 2015,
-  "paginas": 288
+  "paginas": 288,
+  "lombada": "estante/lombadas/politica.webp",
+  "tom": "#0e0e11",
+  "prop": 0.059,
+  "altura_foto": 24.4
  },
  {
   "titulo": "Reivindicação dos direitos da mulher",
@@ -763,7 +853,10 @@
   "isbn": "9788575594704",
   "ano": 2016,
   "paginas": 256,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/reivindicacao-dos-direitos-da-mulher.webp",
+  "tom": "#c3c1c1",
+  "prop": 0.063
  },
  {
   "titulo": "1917: o ano que abalou o mundo: cem anos da Revolução Russa",
@@ -773,7 +866,11 @@
   "idioma": "português",
   "isbn": "9788575595855",
   "ano": 2017,
-  "paginas": 208
+  "paginas": 208,
+  "lombada": "estante/lombadas/1917.webp",
+  "tom": "#842c28",
+  "prop": 0.054,
+  "altura_foto": 22.9
  },
  {
   "titulo": "A origem das espécies",
@@ -784,7 +881,10 @@
   "isbn": "9788572329859",
   "ano": 2014,
   "paginas": 574,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/a-origem-das-especies.webp",
+  "tom": "#47413b",
+  "prop": 0.142
  },
  {
   "titulo": "O gene egoísta",
@@ -796,7 +896,10 @@
   "ano": 2007,
   "paginas": 544,
   "altura": 21,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1039949/254055_ampliada.jpg"
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1039949/254055_ampliada.jpg",
+  "lombada": "estante/lombadas/o-gene-egoista.webp",
+  "tom": "#48c5ac",
+  "prop": 0.145
  },
  {
   "titulo": "Muito além do nosso eu",
@@ -807,7 +910,10 @@
   "isbn": "9788542207958",
   "ano": 2017,
   "paginas": 512,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/muito-alem-do-nosso-eu.webp",
+  "tom": "#f7eeec",
+  "prop": 0.133
  },
  {
   "titulo": "A máquina de fazer espanhóis",
@@ -819,7 +925,10 @@
   "ano": 2016,
   "paginas": 264,
   "altura": 22,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162233/789076_ampliada.jpg"
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162233/789076_ampliada.jpg",
+  "lombada": "estante/lombadas/a-maquina-de-fazer-espanhois.webp",
+  "tom": "#fa7fb1",
+  "prop": 0.073
  },
  {
   "titulo": "Poemas",
@@ -828,7 +937,11 @@
   "editora": "Editora Perspectiva",
   "idioma": "português",
   "ano": 1992,
-  "paginas": 172
+  "paginas": 172,
+  "lombada": "estante/lombadas/poemas.webp",
+  "tom": "#ebdcc5",
+  "prop": 0.048,
+  "altura_foto": 20.8
  },
  {
   "titulo": "A casa na Rua Mango",
@@ -838,7 +951,11 @@
   "idioma": "português",
   "isbn": "9786555530001",
   "ano": 2020,
-  "paginas": 144
+  "paginas": 144,
+  "lombada": "estante/lombadas/a-casa-na-rua-mango.webp",
+  "tom": "#b7859d",
+  "prop": 0.069,
+  "altura_foto": 21.9
  },
  {
   "titulo": "História da riqueza do homem",
@@ -847,7 +964,11 @@
   "editora": "Zahar",
   "idioma": "português",
   "ano": 1983,
-  "paginas": 318
+  "paginas": 318,
+  "lombada": "estante/lombadas/historia-da-riqueza-do-homem.webp",
+  "tom": "#5c5653",
+  "prop": 0.09,
+  "altura_foto": 21.0
  },
  {
   "titulo": "A transição do feudalismo para o capitalismo",
@@ -856,7 +977,11 @@
   "editora": "Editora Paz e Terra",
   "idioma": "português",
   "ano": 1977,
-  "paginas": 196
+  "paginas": 196,
+  "lombada": "estante/lombadas/a-transicao-do-feudalismo-para-o-capital.webp",
+  "tom": "#beada5",
+  "prop": 0.057,
+  "altura_foto": 21.0
  },
  {
   "titulo": "1914",
@@ -867,7 +992,10 @@
   "isbn": "9788531414992",
   "ano": 2014,
   "paginas": 184,
-  "altura": 18.5
+  "altura": 18.5,
+  "lombada": "estante/lombadas/1914.webp",
+  "tom": "#f1eef4",
+  "prop": 0.109
  },
  {
   "titulo": "A formação da classe operária inglesa: a maldição de Adão",
@@ -878,7 +1006,10 @@
   "isbn": "9788577532070",
   "ano": 2012,
   "paginas": 456,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/a-formacao-da-classe-operaria-inglesa-2.webp",
+  "tom": "#6c6b6f",
+  "prop": 0.111
  },
  {
   "titulo": "A formação da classe operária inglesa: a força dos trabalhadores",
@@ -889,7 +1020,10 @@
   "isbn": "9788577532087",
   "ano": 2012,
   "paginas": 624,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/a-formacao-da-classe-operaria-inglesa-3.webp",
+  "tom": "#4d5b61",
+  "prop": 0.156
  },
  {
   "titulo": "História da burguesia brasileira",
@@ -898,7 +1032,11 @@
   "editora": "Civilização Brasileira",
   "idioma": "português",
   "ano": 1967,
-  "paginas": 406
+  "paginas": 406,
+  "lombada": "estante/lombadas/historia-da-burguesia-brasileira.webp",
+  "tom": "#bbac98",
+  "prop": 0.148,
+  "altura_foto": 21.2
  },
  {
   "titulo": "Formação econômica do Brasil",
@@ -907,7 +1045,11 @@
   "editora": "Editora Nacional",
   "idioma": "português",
   "ano": 1977,
-  "paginas": 248
+  "paginas": 248,
+  "lombada": "estante/lombadas/formacao-economica-do-brasil.webp",
+  "tom": "#8c745b",
+  "prop": 0.081,
+  "altura_foto": 20.6
  },
  {
   "titulo": "A fantasia organizada",
@@ -916,7 +1058,11 @@
   "editora": "Editora Paz e Terra",
   "idioma": "português",
   "ano": 1985,
-  "paginas": 232
+  "paginas": 232,
+  "lombada": "estante/lombadas/a-fantasia-organizada.webp",
+  "tom": "#c7b17c",
+  "prop": 0.072,
+  "altura_foto": 20.6
  },
  {
   "titulo": "Brasil 1968",
@@ -937,7 +1083,10 @@
   "isbn": "9788535914849",
   "ano": 2009,
   "paginas": 416,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/1984-companhia.webp",
+  "tom": "#d72585",
+  "prop": 0.115
  },
  {
   "titulo": "Política e trabalho no Brasil",
@@ -946,7 +1095,11 @@
   "editora": "Editora Paz e Terra",
   "idioma": "português",
   "ano": 1975,
-  "paginas": 191
+  "paginas": 191,
+  "lombada": "estante/lombadas/politica-e-trabalho-no-brasil.webp",
+  "tom": "#dcc9b2",
+  "prop": 0.049,
+  "altura_foto": 21.0
  },
  {
   "titulo": "Getúlio: dos anos de formação à conquista do poder (1882-1930)",
@@ -957,7 +1110,10 @@
   "isbn": "9788535920932",
   "ano": 2012,
   "paginas": 664,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/getulio.webp",
+  "tom": "#fada62",
+  "prop": 0.15
  },
  {
   "titulo": "História da América Latina, vol. 1: América Latina colonial",
@@ -967,7 +1123,11 @@
   "idioma": "português",
   "isbn": "9788531404122",
   "ano": 2021,
-  "paginas": 680
+  "paginas": 680,
+  "lombada": "estante/lombadas/historia-da-america-latina-vol-1.webp",
+  "tom": "#444346",
+  "prop": 0.162,
+  "altura_foto": 23.2
  },
  {
   "titulo": "A era das revoluções: 1789-1848",
@@ -978,7 +1138,10 @@
   "isbn": "9788577530991",
   "ano": 2012,
   "paginas": 532,
-  "altura": 22.5
+  "altura": 22.5,
+  "lombada": "estante/lombadas/a-era-das-revolucoes.webp",
+  "tom": "#818388",
+  "prop": 0.152
  },
  {
   "titulo": "Utilitarismo",
@@ -989,7 +1152,11 @@
   "isbn": "9788565042390",
   "ano": 2014,
   "paginas": 208,
-  "capa": "desenhada"
+  "capa": "desenhada",
+  "lombada": "estante/lombadas/utilitarismo.webp",
+  "tom": "#71599a",
+  "prop": 0.051,
+  "altura_foto": 20.3
  },
  {
   "titulo": "Compêndio de O capital",
@@ -1000,7 +1167,11 @@
   "isbn": "9788565042376",
   "ano": 2014,
   "paginas": 160,
-  "capa": "desenhada"
+  "capa": "desenhada",
+  "lombada": "estante/lombadas/compendio-de-o-capital.webp",
+  "tom": "#b8cae0",
+  "prop": 0.043,
+  "altura_foto": 19.8
  },
  {
   "titulo": "Compêndio de A riqueza das nações",
@@ -1011,7 +1182,11 @@
   "isbn": "9788565042413",
   "ano": 2014,
   "paginas": 208,
-  "capa": "desenhada"
+  "capa": "desenhada",
+  "lombada": "estante/lombadas/compendio-de-a-riqueza-das-nacoes.webp",
+  "tom": "#476fa2",
+  "prop": 0.048,
+  "altura_foto": 19.9
  },
  {
   "titulo": "Expansão educacional, desigualdades e estratificação social: do desenvolvimento infantil ao mercado de trabalho",
@@ -1033,7 +1208,11 @@
   "idioma": "português",
   "isbn": "9788525427120",
   "ano": 2016,
-  "paginas": 172
+  "paginas": 172,
+  "lombada": "estante/lombadas/psicologia-das-massas-e-analise-do-eu.webp",
+  "tom": "#4f4e50",
+  "prop": 0.052,
+  "altura_foto": 17.2
  },
  {
   "titulo": "Sátántangó",
@@ -1044,7 +1223,10 @@
   "isbn": "9786559211159",
   "ano": 2022,
   "paginas": 232,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/satantango.webp",
+  "tom": "#e0e0e2",
+  "prop": 0.06
  },
  {
   "titulo": "História medieval do Ocidente",
@@ -1055,7 +1237,10 @@
   "isbn": "9788532649072",
   "ano": 2015,
   "paginas": 128,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/historia-medieval-do-ocidente.webp",
+  "tom": "#695b57",
+  "prop": 0.032
  },
  {
   "titulo": "Uma breve história do século XX",
@@ -1077,7 +1262,10 @@
   "isbn": "9788535922042",
   "ano": 2013,
   "paginas": 832,
-  "altura": 18
+  "altura": 18,
+  "lombada": "estante/lombadas/origens-do-totalitarismo.webp",
+  "tom": "#edecf2",
+  "prop": 0.231
  },
  {
   "titulo": "Trilogia do adeus",
@@ -1088,7 +1276,10 @@
   "isbn": "9788556520364",
   "ano": 2017,
   "paginas": 400,
-  "altura": 18
+  "altura": 18,
+  "lombada": "estante/lombadas/trilogia-do-adeus.webp",
+  "tom": "#dfe5c5",
+  "prop": 0.204
  },
  {
   "titulo": "A revolução industrial",
@@ -1107,7 +1298,11 @@
   "idioma": "francês",
   "isbn": "9782237000640",
   "ano": 1996,
-  "paginas": 633
+  "paginas": 633,
+  "lombada": "estante/lombadas/les-trois-mousquetaires.webp",
+  "tom": "#9e4264",
+  "prop": 0.163,
+  "altura_foto": 17.2
  },
  {
   "titulo": "Princípios de economia política e tributação",
@@ -1126,7 +1321,11 @@
   "idioma": "francês",
   "isbn": "9782070368228",
   "ano": 1993,
-  "paginas": 438
+  "paginas": 438,
+  "lombada": "estante/lombadas/1984-folio.webp",
+  "tom": "#ebe3d4",
+  "prop": 0.108,
+  "altura_foto": 17.7
  },
  {
   "titulo": "Nós e o marxismo",
