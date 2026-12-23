@@ -538,7 +538,9 @@
   "lombada": "estante/lombadas/planejamento-de-pesquisa-social.webp",
   "tom": "#e3c8ae",
   "prop": 0.182,
-  "altura_foto": 21.7
+  "altura_foto": 21.7,
+  "capa": "estante/capas/planejamento-de-pesquisa-social.webp",
+  "prop_capa": 0.65
  },
  {
   "titulo": "Métodos de pesquisa nas relações sociais",
@@ -551,7 +553,9 @@
   "lombada": "estante/lombadas/metodos-de-pesquisa-nas-relacoes-sociais.webp",
   "tom": "#d6bfa6",
   "prop": 0.214,
-  "altura_foto": 21.7
+  "altura_foto": 21.7,
+  "capa": "estante/capas/metodos-de-pesquisa-nas-relacoes-sociais.webp",
+  "prop_capa": 0.655
  },
  {
   "titulo": "Teoria e pesquisa em sociologia",
