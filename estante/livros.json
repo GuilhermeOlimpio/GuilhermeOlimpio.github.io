@@ -580,7 +580,7 @@
  {
   "titulo": "Esperando Godot",
   "autor": "Samuel Beckett",
-  "assunto": "Literatura europeia",
+  "assunto": "Teatro",
   "editora": "Companhia das Letras",
   "idioma": "português",
   "isbn": "9788535929607",
@@ -591,7 +591,7 @@
  {
   "titulo": "Maus",
   "autor": "Art Spiegelman",
-  "assunto": "Quadrinhos",
+  "assunto": "História em quadrinhos",
   "editora": "Companhia das Letras",
   "idioma": "português",
   "isbn": "9788535906288",
@@ -653,7 +653,7 @@
  {
   "titulo": "Edgar Allan Poe: medo clássico",
   "autor": "Edgar Allan Poe",
-  "assunto": "Literatura inglesa",
+  "assunto": "Literatura europeia",
   "editora": "Darkside Books",
   "idioma": "português",
   "isbn": "9788594540249",
@@ -707,7 +707,7 @@
  {
   "titulo": "Tenentes: a guerra civil brasileira",
   "autor": "Pedro Doria",
-  "assunto": "História social",
+  "assunto": "Jornalismo histórico",
   "editora": "Editora Record",
   "idioma": "português",
   "isbn": "9788501073150",
@@ -922,7 +922,7 @@
  {
   "titulo": "1984",
   "autor": "George Orwell",
-  "assunto": "Literatura inglesa",
+  "assunto": "Literatura europeia",
   "editora": "Companhia das Letras",
   "idioma": "português",
   "isbn": "9788535914849",
@@ -942,7 +942,7 @@
  {
   "titulo": "Getúlio: dos anos de formação à conquista do poder (1882-1930)",
   "autor": "Lira Neto",
-  "assunto": "História social",
+  "assunto": "Jornalismo histórico",
   "editora": "Companhia das Letras",
   "idioma": "português",
   "isbn": "9788535920932",
@@ -970,5 +970,159 @@
   "ano": 2012,
   "paginas": 532,
   "altura": 22.5
+ },
+ {
+  "titulo": "Utilitarismo",
+  "autor": "John Stuart Mill",
+  "assunto": "Filosofia",
+  "editora": "Hunter Books",
+  "idioma": "português",
+  "isbn": "9788565042390",
+  "ano": 2014,
+  "paginas": 208
+ },
+ {
+  "titulo": "Compêndio de O capital",
+  "autor": "Carlo Cafiero",
+  "assunto": "Filosofia",
+  "editora": "Hunter Books",
+  "idioma": "português",
+  "isbn": "9788565042376",
+  "ano": 2014,
+  "paginas": 160
+ },
+ {
+  "titulo": "Compêndio de A riqueza das nações",
+  "autor": "Adam Smith",
+  "assunto": "Filosofia",
+  "editora": "Hunter Books",
+  "idioma": "português",
+  "isbn": "9788565042413",
+  "ano": 2014,
+  "paginas": 208
+ },
+ {
+  "titulo": "Expansão educacional, desigualdades e estratificação social: do desenvolvimento infantil ao mercado de trabalho",
+  "autor": "André Salata",
+  "assunto": "Sociologia",
+  "editora": "EDIPUCRS",
+  "idioma": "português",
+  "isbn": "9786556235387",
+  "ano": 2025,
+  "paginas": 329,
+  "altura": 21
+ },
+ {
+  "titulo": "Psicologia das massas e análise do eu",
+  "autor": "Sigmund Freud",
+  "assunto": "Psicanálise",
+  "editora": "L&PM",
+  "idioma": "português",
+  "isbn": "9788525427120",
+  "ano": 2016,
+  "paginas": 172
+ },
+ {
+  "titulo": "Sátántangó",
+  "autor": "László Krasznahorkai",
+  "assunto": "Literatura europeia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9786559211159",
+  "ano": 2022,
+  "paginas": 232,
+  "altura": 23
+ },
+ {
+  "titulo": "História medieval do Ocidente",
+  "autor": "Daniela Buono Calainho",
+  "assunto": "História social",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532649072",
+  "ano": 2015,
+  "paginas": 128,
+  "altura": 23
+ },
+ {
+  "titulo": "Uma breve história do século XX",
+  "autor": "Geoffrey Blainey",
+  "assunto": "História social",
+  "editora": "Fundamento Educacional",
+  "idioma": "português",
+  "isbn": "9788576765578",
+  "ano": 2011,
+  "paginas": 312,
+  "altura": 23
+ },
+ {
+  "titulo": "Origens do totalitarismo",
+  "autor": "Hannah Arendt",
+  "assunto": "Filosofia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535922042",
+  "ano": 2013,
+  "paginas": 832,
+  "altura": 18
+ },
+ {
+  "titulo": "Trilogia do adeus",
+  "autor": "João Anzanello Carrascoza",
+  "assunto": "Literatura brasileira",
+  "editora": "Alfaguara",
+  "idioma": "português",
+  "isbn": "9788556520364",
+  "ano": 2017,
+  "paginas": 400,
+  "altura": 18
+ },
+ {
+  "titulo": "A revolução industrial",
+  "autor": "T. S. Ashton",
+  "assunto": "História social",
+  "editora": "Publicações Europa-América",
+  "idioma": "português",
+  "ano": 1977,
+  "paginas": 213
+ },
+ {
+  "titulo": "Les trois mousquetaires",
+  "autor": "Alexandre Dumas",
+  "assunto": "Literatura europeia",
+  "editora": "EDDL",
+  "idioma": "francês",
+  "isbn": "9782237000640",
+  "ano": 1996,
+  "paginas": 633
+ },
+ {
+  "titulo": "Princípios de economia política e tributação",
+  "autor": "David Ricardo",
+  "assunto": "Economia política",
+  "editora": "Abril",
+  "idioma": "português",
+  "ano": 1982,
+  "paginas": 287
+ },
+ {
+  "titulo": "1984",
+  "autor": "George Orwell",
+  "assunto": "Literatura europeia",
+  "editora": "Gallimard",
+  "idioma": "francês",
+  "isbn": "9782070368228",
+  "ano": 1993,
+  "paginas": 438
+ },
+ {
+  "titulo": "Nós e o marxismo",
+  "autor": "Florestan Fernandes",
+  "assunto": "Filosofia",
+  "editora": "Expressão Popular",
+  "idioma": "português",
+  "isbn": "9788577430901",
+  "ano": 2009,
+  "paginas": 54
  }
 ]
