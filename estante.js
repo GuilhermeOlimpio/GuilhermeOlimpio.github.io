@@ -22,7 +22,7 @@ function chip(txt,n,v){const b=$('button','area',txt);b.append($('sup','',n));b.
 // Capa: foto própria, depois Amazon e Open Library pelo ISBN. Baixada uma vez por livro e guardada em l.img.
 // Imagem ausente vem com 1 pixel; deitada é página interna.
 function buscaCapa(l){return l.busca||=(async()=>{
-  const fontes=l.capa?[l.capa]:l.isbn?[`https://images-na.ssl-images-amazon.com/images/P/${isbn10(l.isbn)}.01.L.jpg`,`https://covers.openlibrary.org/b/isbn/${l.isbn}-L.jpg?default=false`]:[];
+  const fontes=l.capa==='desenhada'?[]:l.capa?[l.capa]:l.isbn?[`https://images-na.ssl-images-amazon.com/images/P/${isbn10(l.isbn)}.01.L.jpg`,`https://covers.openlibrary.org/b/isbn/${l.isbn}-L.jpg?default=false`]:[];
   for(const u of fontes){const i=new Image();i.alt='';i.referrerPolicy='no-referrer';i.src=u;
     try{await i.decode()}catch(e){continue}
     if(i.naturalWidth>20&&i.naturalWidth<i.naturalHeight)return l.img=i}

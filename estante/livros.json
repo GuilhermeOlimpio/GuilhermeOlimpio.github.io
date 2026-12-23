@@ -617,7 +617,8 @@
   "editora": "Nova Fronteira",
   "idioma": "português",
   "isbn": "9788520921586",
-  "ano": 2014
+  "ano": 2014,
+  "capa": "https://img.travessa.com.br/livro/GR/23/239b163e-94a0-4901-8955-6df1b646272d.jpg"
  },
  {
   "titulo": "O cortiço",
@@ -626,7 +627,8 @@
   "editora": "Nova Fronteira",
   "idioma": "português",
   "isbn": "9788520921623",
-  "ano": 2014
+  "ano": 2014,
+  "capa": "desenhada"
  },
  {
   "titulo": "O ato e o fato: o som e a fúria do que se viu no golpe de 1964",
@@ -659,7 +661,8 @@
   "isbn": "9788594540249",
   "ano": 2017,
   "paginas": 384,
-  "altura": 23
+  "altura": 23,
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/394192/802239_ampliada.jpg"
  },
  {
   "titulo": "Nazismo e guerra",
@@ -713,7 +716,8 @@
   "isbn": "9788501073150",
   "ano": 2016,
   "paginas": 252,
-  "altura": 23
+  "altura": 23,
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/448601/785541_ampliada.jpg"
  },
  {
   "titulo": "Sertão, sertões: repensando contradições, reconstruindo veredas",
@@ -735,7 +739,8 @@
   "isbn": "9788566636994",
   "ano": 2016,
   "paginas": 240,
-  "altura": 21
+  "altura": 21,
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162003/779291_ampliada.jpg"
  },
  {
   "titulo": "Política",
@@ -788,7 +793,8 @@
   "isbn": "9788535911299",
   "ano": 2007,
   "paginas": 544,
-  "altura": 21
+  "altura": 21,
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1039949/254055_ampliada.jpg"
  },
  {
   "titulo": "Muito além do nosso eu",
@@ -810,7 +816,8 @@
   "isbn": "9788525062529",
   "ano": 2016,
   "paginas": 264,
-  "altura": 22
+  "altura": 22,
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162233/789076_ampliada.jpg"
  },
  {
   "titulo": "Poemas",
@@ -979,7 +986,8 @@
   "idioma": "português",
   "isbn": "9788565042390",
   "ano": 2014,
-  "paginas": 208
+  "paginas": 208,
+  "capa": "desenhada"
  },
  {
   "titulo": "Compêndio de O capital",
@@ -989,7 +997,8 @@
   "idioma": "português",
   "isbn": "9788565042376",
   "ano": 2014,
-  "paginas": 160
+  "paginas": 160,
+  "capa": "desenhada"
  },
  {
   "titulo": "Compêndio de A riqueza das nações",
@@ -999,7 +1008,8 @@
   "idioma": "português",
   "isbn": "9788565042413",
   "ano": 2014,
-  "paginas": 208
+  "paginas": 208,
+  "capa": "desenhada"
  },
  {
   "titulo": "Expansão educacional, desigualdades e estratificação social: do desenvolvimento infantil ao mercado de trabalho",
@@ -1010,7 +1020,8 @@
   "isbn": "9786556235387",
   "ano": 2025,
   "paginas": 329,
-  "altura": 21
+  "altura": 21,
+  "capa": "https://livrariadavila.vteximg.com.br/arquivos/ids/7733350/9786556235387.jpg"
  },
  {
   "titulo": "Psicologia das massas e análise do eu",
