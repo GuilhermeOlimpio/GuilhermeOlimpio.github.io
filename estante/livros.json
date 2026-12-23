@@ -20,13 +20,13 @@
   "editora": "Vale Livros",
   "idioma": "português",
   "isbn": "8572650229",
+  "capa": "estante/capas/vale-do-paraiba.webp",
   "ano": 1993,
   "paginas": 157,
   "altura": 21,
   "lombada": "estante/lombadas/vale-do-paraiba.webp",
-  "tom": "#eae8e0",
   "prop": 0.04,
-  "capa": "estante/capas/vale-do-paraiba.webp",
+  "tom": "#eae8e0",
   "prop_capa": 0.661
  },
  {
@@ -36,13 +36,13 @@
   "editora": "Brasiliense",
   "idioma": "português",
   "isbn": "8511080716",
+  "capa": "estante/capas/mitologia-da-mineiridade.webp",
   "ano": 1990,
   "paginas": 379,
   "altura": 21,
   "lombada": "estante/lombadas/mitologia-da-mineiridade.webp",
-  "tom": "#1d1d1f",
   "prop": 0.098,
-  "capa": "estante/capas/mitologia-da-mineiridade.webp",
+  "tom": "#1d1d1f",
   "prop_capa": 0.609
  },
  {
@@ -52,13 +52,13 @@
   "editora": "Editorial Presença",
   "idioma": "português",
   "isbn": "9722322141",
+  "capa": "estante/capas/dicionario-breve-de-sociologia.webp",
   "ano": 1997,
   "paginas": 162,
   "altura": 21,
   "lombada": "estante/lombadas/dicionario-breve-de-sociologia.webp",
-  "tom": "#0273a4",
   "prop": 0.058,
-  "capa": "estante/capas/dicionario-breve-de-sociologia.webp",
+  "tom": "#0273a4",
   "prop_capa": 0.621
  },
  {
@@ -72,8 +72,8 @@
   "paginas": 151,
   "altura": 21,
   "lombada": "estante/lombadas/modernizacao-urbana-na-belle-epoque-paul.webp",
-  "tom": "#b3b4ce",
-  "prop": 0.04
+  "prop": 0.04,
+  "tom": "#b3b4ce"
  },
  {
   "titulo": "O que é sociologia",
@@ -102,9 +102,9 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "isbn": "9788571391772",
+  "capa": "https://editoraunesp.com.br/catalogo/9788571391772,politica-sociologia-e-teoria/capa",
   "ano": 1998,
-  "paginas": 336,
-  "capa": "https://editoraunesp.com.br/catalogo/9788571391772,politica-sociologia-e-teoria/capa"
+  "paginas": 336
  },
  {
   "titulo": "Conceitos essenciais da sociologia",
@@ -183,10 +183,10 @@
   "editora": "Editora Telha",
   "idioma": "português",
   "isbn": "9786554124607",
+  "capa": "https://editoratelha.com.br/wp-content/uploads/2024/10/capa-site-894x1280-cienciassociais-16x23-372p-8500.png",
   "ano": 2024,
   "paginas": 372,
-  "altura": 23,
-  "capa": "https://editoratelha.com.br/wp-content/uploads/2024/10/capa-site-894x1280-cienciassociais-16x23-372p-8500.png"
+  "altura": 23
  },
  {
   "titulo": "A sociedade dos indivíduos",
@@ -494,7 +494,7 @@
  {
   "titulo": "Conflitos: fotografia e violência política no Brasil, 1889-1964",
   "autor": "Angela Alonso, Heloísa Espada e Tiê Higashi",
-  "assunto": "História social",
+  "assunto": "Fotografia",
   "editora": "Instituto Moreira Salles",
   "idioma": "português",
   "isbn": "9788583460442",
@@ -521,10 +521,10 @@
   "ano": 1971,
   "paginas": 211,
   "altura": 21,
-  "lombada": "estante/lombadas/sociologia-sistematica.webp",
-  "tom": "#2a577a",
-  "prop": 0.068,
   "capa": "estante/capas/sociologia-sistematica.webp",
+  "lombada": "estante/lombadas/sociologia-sistematica.webp",
+  "prop": 0.068,
+  "tom": "#2a577a",
   "prop_capa": 0.648
  },
  {
@@ -535,11 +535,11 @@
   "idioma": "português",
   "ano": 1972,
   "paginas": 556,
-  "lombada": "estante/lombadas/planejamento-de-pesquisa-social.webp",
-  "tom": "#e3c8ae",
-  "prop": 0.182,
-  "altura_foto": 21.7,
   "capa": "estante/capas/planejamento-de-pesquisa-social.webp",
+  "lombada": "estante/lombadas/planejamento-de-pesquisa-social.webp",
+  "prop": 0.182,
+  "tom": "#e3c8ae",
+  "altura_foto": 21.7,
   "prop_capa": 0.65
  },
  {
@@ -550,11 +550,11 @@
   "idioma": "português",
   "ano": 1972,
   "paginas": 687,
-  "lombada": "estante/lombadas/metodos-de-pesquisa-nas-relacoes-sociais.webp",
-  "tom": "#d6bfa6",
-  "prop": 0.214,
-  "altura_foto": 21.7,
   "capa": "estante/capas/metodos-de-pesquisa-nas-relacoes-sociais.webp",
+  "lombada": "estante/lombadas/metodos-de-pesquisa-nas-relacoes-sociais.webp",
+  "prop": 0.214,
+  "tom": "#d6bfa6",
+  "altura_foto": 21.7,
   "prop_capa": 0.655
  },
  {
@@ -565,11 +565,11 @@
   "idioma": "português",
   "ano": 1973,
   "paginas": 336,
-  "lombada": "estante/lombadas/teoria-e-pesquisa-em-sociologia.webp",
-  "tom": "#bfbb90",
-  "prop": 0.087,
-  "altura_foto": 23.9,
   "capa": "estante/capas/teoria-e-pesquisa-em-sociologia.webp",
+  "lombada": "estante/lombadas/teoria-e-pesquisa-em-sociologia.webp",
+  "prop": 0.087,
+  "tom": "#bfbb90",
+  "altura_foto": 23.9,
   "prop_capa": 0.683
  },
  {
@@ -580,11 +580,11 @@
   "idioma": "português",
   "ano": 1964,
   "paginas": 330,
-  "lombada": "estante/lombadas/principios-de-sociologia.webp",
-  "tom": "#b2b2b5",
-  "prop": 0.107,
-  "altura_foto": 23.9,
   "capa": "estante/capas/principios-de-sociologia.webp",
+  "lombada": "estante/lombadas/principios-de-sociologia.webp",
+  "prop": 0.107,
+  "tom": "#b2b2b5",
+  "altura_foto": 23.9,
   "prop_capa": 0.687
  },
  {
@@ -595,11 +595,11 @@
   "idioma": "português",
   "ano": 1976,
   "paginas": 240,
-  "lombada": "estante/lombadas/levantamento-de-dados-em-sociologia.webp",
-  "tom": "#c89b7a",
-  "prop": 0.074,
-  "altura_foto": 20.9,
   "capa": "estante/capas/levantamento-de-dados-em-sociologia.webp",
+  "lombada": "estante/lombadas/levantamento-de-dados-em-sociologia.webp",
+  "prop": 0.074,
+  "tom": "#c89b7a",
+  "altura_foto": 20.9,
   "prop_capa": 0.67
  },
  {
@@ -613,8 +613,8 @@
   "paginas": 360,
   "altura": 23,
   "lombada": "estante/lombadas/romanceiro-da-inconfidencia.webp",
-  "tom": "#dbd4cf",
-  "prop": 0.093
+  "prop": 0.093,
+  "tom": "#dbd4cf"
  },
  {
   "titulo": "É a Ales",
@@ -627,8 +627,8 @@
   "paginas": 112,
   "altura": 21,
   "lombada": "estante/lombadas/e-a-ales.webp",
-  "tom": "#e7dedc",
-  "prop": 0.046
+  "prop": 0.046,
+  "tom": "#e7dedc"
  },
  {
   "titulo": "Essencial Franz Kafka",
@@ -641,8 +641,8 @@
   "paginas": 304,
   "altura": 20,
   "lombada": "estante/lombadas/essencial-franz-kafka.webp",
-  "tom": "#241f20",
-  "prop": 0.071
+  "prop": 0.071,
+  "tom": "#241f20"
  },
  {
   "titulo": "Esperando Godot",
@@ -655,8 +655,8 @@
   "paginas": 192,
   "altura": 21,
   "lombada": "estante/lombadas/esperando-godot.webp",
-  "tom": "#dd5802",
-  "prop": 0.082
+  "prop": 0.082,
+  "tom": "#dd5802"
  },
  {
   "titulo": "Maus",
@@ -669,8 +669,8 @@
   "paginas": 296,
   "altura": 22.5,
   "lombada": "estante/lombadas/maus.webp",
-  "tom": "#968794",
-  "prop": 0.103
+  "prop": 0.103,
+  "tom": "#968794"
  },
  {
   "titulo": "O homem do castelo alto",
@@ -683,8 +683,8 @@
   "paginas": 312,
   "altura": 21,
   "lombada": "estante/lombadas/o-homem-do-castelo-alto.webp",
-  "tom": "#cc7771",
-  "prop": 0.083
+  "prop": 0.083,
+  "tom": "#cc7771"
  },
  {
   "titulo": "Triste fim de Policarpo Quaresma",
@@ -693,11 +693,11 @@
   "editora": "Nova Fronteira",
   "idioma": "português",
   "isbn": "9788520921586",
-  "ano": 2014,
   "capa": "https://img.travessa.com.br/livro/GR/23/239b163e-94a0-4901-8955-6df1b646272d.jpg",
+  "ano": 2014,
   "lombada": "estante/lombadas/triste-fim-de-policarpo-quaresma.webp",
-  "tom": "#c9995a",
   "prop": 0.064,
+  "tom": "#c9995a",
   "altura_foto": 20.8
  },
  {
@@ -707,11 +707,11 @@
   "editora": "Nova Fronteira",
   "idioma": "português",
   "isbn": "9788520921623",
-  "ano": 2014,
   "capa": "desenhada",
+  "ano": 2014,
   "lombada": "estante/lombadas/o-cortico.webp",
-  "tom": "#2f4047",
   "prop": 0.073,
+  "tom": "#2f4047",
   "altura_foto": 21.0
  },
  {
@@ -725,8 +725,8 @@
   "paginas": 224,
   "altura": 23,
   "lombada": "estante/lombadas/o-ato-e-o-fato.webp",
-  "tom": "#f5f2f0",
-  "prop": 0.057
+  "prop": 0.057,
+  "tom": "#f5f2f0"
  },
  {
   "titulo": "Capitães da areia",
@@ -739,8 +739,8 @@
   "paginas": 280,
   "altura": 18,
   "lombada": "estante/lombadas/capitaes-da-areia.webp",
-  "tom": "#eeeeef",
-  "prop": 0.087
+  "prop": 0.087,
+  "tom": "#eeeeef"
  },
  {
   "titulo": "Edgar Allan Poe: medo clássico",
@@ -749,13 +749,13 @@
   "editora": "Darkside Books",
   "idioma": "português",
   "isbn": "9788594540249",
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/394192/802239_ampliada.jpg",
   "ano": 2017,
   "paginas": 384,
   "altura": 23,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/394192/802239_ampliada.jpg",
   "lombada": "estante/lombadas/edgar-allan-poe.webp",
-  "tom": "#484341",
-  "prop": 0.112
+  "prop": 0.112,
+  "tom": "#484341"
  },
  {
   "titulo": "Nazismo e guerra",
@@ -768,8 +768,8 @@
   "paginas": 256,
   "altura": 23,
   "lombada": "estante/lombadas/nazismo-e-guerra.webp",
-  "tom": "#5f5c5f",
-  "prop": 0.066
+  "prop": 0.066,
+  "tom": "#5f5c5f"
  },
  {
   "titulo": "Gramática integral da língua portuguesa: uma visão prática funcional",
@@ -781,8 +781,8 @@
   "ano": 2018,
   "paginas": 608,
   "lombada": "estante/lombadas/gramatica-integral-da-lingua-portuguesa.webp",
-  "tom": "#b0d2d1",
   "prop": 0.15,
+  "tom": "#b0d2d1",
   "altura_foto": 24.2
  },
  {
@@ -810,8 +810,8 @@
   "paginas": 496,
   "altura": 21,
   "lombada": "estante/lombadas/para-explicar-o-mundo.webp",
-  "tom": "#272526",
-  "prop": 0.137
+  "prop": 0.137,
+  "tom": "#272526"
  },
  {
   "titulo": "Tenentes: a guerra civil brasileira",
@@ -820,10 +820,10 @@
   "editora": "Editora Record",
   "idioma": "português",
   "isbn": "9788501073150",
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/448601/785541_ampliada.jpg",
   "ano": 2016,
   "paginas": 252,
   "altura": 23,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/448601/785541_ampliada.jpg",
   "lombada": "estante/lombadas/tenentes.webp",
   "prop": 0.07,
   "tom": "#e7a49e"
@@ -839,8 +839,8 @@
   "paginas": 264,
   "altura": 23,
   "lombada": "estante/lombadas/sertao-sertoes.webp",
-  "tom": "#c3e8df",
-  "prop": 0.064
+  "prop": 0.064,
+  "tom": "#c3e8df"
  },
  {
   "titulo": "Donnie Darko",
@@ -849,13 +849,13 @@
   "editora": "Darkside Books",
   "idioma": "português",
   "isbn": "9788566636994",
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162003/779291_ampliada.jpg",
   "ano": 2016,
   "paginas": 240,
   "altura": 21,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162003/779291_ampliada.jpg",
   "lombada": "estante/lombadas/donnie-darko.webp",
-  "tom": "#373636",
-  "prop": 0.084
+  "prop": 0.084,
+  "tom": "#373636"
  },
  {
   "titulo": "Política",
@@ -867,8 +867,8 @@
   "ano": 2015,
   "paginas": 288,
   "lombada": "estante/lombadas/politica.webp",
-  "tom": "#0e0e11",
   "prop": 0.059,
+  "tom": "#0e0e11",
   "altura_foto": 24.4
  },
  {
@@ -882,8 +882,8 @@
   "paginas": 256,
   "altura": 23,
   "lombada": "estante/lombadas/reivindicacao-dos-direitos-da-mulher.webp",
-  "tom": "#c3c1c1",
-  "prop": 0.063
+  "prop": 0.063,
+  "tom": "#c3c1c1"
  },
  {
   "titulo": "1917: o ano que abalou o mundo: cem anos da Revolução Russa",
@@ -895,8 +895,8 @@
   "ano": 2017,
   "paginas": 208,
   "lombada": "estante/lombadas/1917.webp",
-  "tom": "#842c28",
   "prop": 0.054,
+  "tom": "#842c28",
   "altura_foto": 22.9
  },
  {
@@ -910,8 +910,8 @@
   "paginas": 574,
   "altura": 23,
   "lombada": "estante/lombadas/a-origem-das-especies.webp",
-  "tom": "#47413b",
-  "prop": 0.142
+  "prop": 0.142,
+  "tom": "#47413b"
  },
  {
   "titulo": "O gene egoísta",
@@ -920,13 +920,13 @@
   "editora": "Companhia das Letras",
   "idioma": "português",
   "isbn": "9788535911299",
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1039949/254055_ampliada.jpg",
   "ano": 2007,
   "paginas": 544,
   "altura": 21,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1039949/254055_ampliada.jpg",
   "lombada": "estante/lombadas/o-gene-egoista.webp",
-  "tom": "#48c5ac",
-  "prop": 0.145
+  "prop": 0.145,
+  "tom": "#48c5ac"
  },
  {
   "titulo": "Muito além do nosso eu",
@@ -939,8 +939,8 @@
   "paginas": 512,
   "altura": 23,
   "lombada": "estante/lombadas/muito-alem-do-nosso-eu.webp",
-  "tom": "#f7eeec",
-  "prop": 0.133
+  "prop": 0.133,
+  "tom": "#f7eeec"
  },
  {
   "titulo": "A máquina de fazer espanhóis",
@@ -949,13 +949,13 @@
   "editora": "Biblioteca Azul",
   "idioma": "português",
   "isbn": "9788525062529",
+  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162233/789076_ampliada.jpg",
   "ano": 2016,
   "paginas": 264,
   "altura": 22,
-  "capa": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/162233/789076_ampliada.jpg",
   "lombada": "estante/lombadas/a-maquina-de-fazer-espanhois.webp",
-  "tom": "#fa7fb1",
-  "prop": 0.073
+  "prop": 0.073,
+  "tom": "#fa7fb1"
  },
  {
   "titulo": "Poemas",
@@ -965,11 +965,11 @@
   "idioma": "português",
   "ano": 1992,
   "paginas": 172,
-  "lombada": "estante/lombadas/poemas.webp",
-  "tom": "#ebdcc5",
-  "prop": 0.048,
-  "altura_foto": 20.8,
   "capa": "estante/capas/poemas.webp",
+  "lombada": "estante/lombadas/poemas.webp",
+  "prop": 0.048,
+  "tom": "#ebdcc5",
+  "altura_foto": 20.8,
   "prop_capa": 0.726
  },
  {
@@ -982,8 +982,8 @@
   "ano": 2020,
   "paginas": 144,
   "lombada": "estante/lombadas/a-casa-na-rua-mango.webp",
-  "tom": "#b7859d",
   "prop": 0.069,
+  "tom": "#b7859d",
   "altura_foto": 21.9
  },
  {
@@ -995,8 +995,8 @@
   "ano": 1983,
   "paginas": 318,
   "lombada": "estante/lombadas/historia-da-riqueza-do-homem.webp",
-  "tom": "#5c5653",
   "prop": 0.09,
+  "tom": "#5c5653",
   "altura_foto": 21.0
  },
  {
@@ -1008,8 +1008,8 @@
   "ano": 1977,
   "paginas": 196,
   "lombada": "estante/lombadas/a-transicao-do-feudalismo-para-o-capital.webp",
-  "tom": "#beada5",
   "prop": 0.057,
+  "tom": "#beada5",
   "altura_foto": 21.0
  },
  {
@@ -1023,8 +1023,8 @@
   "paginas": 184,
   "altura": 18.5,
   "lombada": "estante/lombadas/1914.webp",
-  "tom": "#f1eef4",
-  "prop": 0.109
+  "prop": 0.109,
+  "tom": "#f1eef4"
  },
  {
   "titulo": "A formação da classe operária inglesa: a maldição de Adão",
@@ -1037,8 +1037,8 @@
   "paginas": 456,
   "altura": 21,
   "lombada": "estante/lombadas/a-formacao-da-classe-operaria-inglesa-2.webp",
-  "tom": "#6c6b6f",
-  "prop": 0.111
+  "prop": 0.111,
+  "tom": "#6c6b6f"
  },
  {
   "titulo": "A formação da classe operária inglesa: a força dos trabalhadores",
@@ -1051,8 +1051,8 @@
   "paginas": 624,
   "altura": 21,
   "lombada": "estante/lombadas/a-formacao-da-classe-operaria-inglesa-3.webp",
-  "tom": "#4d5b61",
-  "prop": 0.156
+  "prop": 0.156,
+  "tom": "#4d5b61"
  },
  {
   "titulo": "História da burguesia brasileira",
@@ -1062,11 +1062,11 @@
   "idioma": "português",
   "ano": 1967,
   "paginas": 406,
-  "lombada": "estante/lombadas/historia-da-burguesia-brasileira.webp",
-  "tom": "#bbac98",
-  "prop": 0.148,
-  "altura_foto": 21.2,
   "capa": "estante/capas/historia-da-burguesia-brasileira.webp",
+  "lombada": "estante/lombadas/historia-da-burguesia-brasileira.webp",
+  "prop": 0.148,
+  "tom": "#bbac98",
+  "altura_foto": 21.2,
   "prop_capa": 0.632
  },
  {
@@ -1078,8 +1078,8 @@
   "ano": 1977,
   "paginas": 248,
   "lombada": "estante/lombadas/formacao-economica-do-brasil.webp",
-  "tom": "#8c745b",
   "prop": 0.081,
+  "tom": "#8c745b",
   "altura_foto": 20.6
  },
  {
@@ -1091,8 +1091,8 @@
   "ano": 1985,
   "paginas": 232,
   "lombada": "estante/lombadas/a-fantasia-organizada.webp",
-  "tom": "#c7b17c",
   "prop": 0.072,
+  "tom": "#c7b17c",
   "altura_foto": 20.6
  },
  {
@@ -1102,13 +1102,13 @@
   "editora": "Quártica Editora",
   "idioma": "português",
   "isbn": "9788578014001",
+  "capa": "estante/capas/brasil-1968.webp",
   "ano": 2016,
   "paginas": 152,
   "lombada": "estante/lombadas/brasil-1968.webp",
   "prop": 0.038,
   "tom": "#85786f",
-  "altura_foto": 21,
-  "capa": "estante/capas/brasil-1968.webp"
+  "altura_foto": 21
  },
  {
   "titulo": "1984",
@@ -1121,8 +1121,8 @@
   "paginas": 416,
   "altura": 21,
   "lombada": "estante/lombadas/1984-companhia.webp",
-  "tom": "#d72585",
-  "prop": 0.115
+  "prop": 0.115,
+  "tom": "#d72585"
  },
  {
   "titulo": "Política e trabalho no Brasil",
@@ -1133,8 +1133,8 @@
   "ano": 1975,
   "paginas": 191,
   "lombada": "estante/lombadas/politica-e-trabalho-no-brasil.webp",
-  "tom": "#dcc9b2",
   "prop": 0.049,
+  "tom": "#dcc9b2",
   "altura_foto": 21.0
  },
  {
@@ -1148,8 +1148,8 @@
   "paginas": 664,
   "altura": 23,
   "lombada": "estante/lombadas/getulio.webp",
-  "tom": "#fada62",
-  "prop": 0.15
+  "prop": 0.15,
+  "tom": "#fada62"
  },
  {
   "titulo": "História da América Latina, vol. 1: América Latina colonial",
@@ -1161,8 +1161,8 @@
   "ano": 2021,
   "paginas": 680,
   "lombada": "estante/lombadas/historia-da-america-latina-vol-1.webp",
-  "tom": "#444346",
   "prop": 0.162,
+  "tom": "#444346",
   "altura_foto": 23.2
  },
  {
@@ -1176,8 +1176,8 @@
   "paginas": 532,
   "altura": 22.5,
   "lombada": "estante/lombadas/a-era-das-revolucoes.webp",
-  "tom": "#818388",
-  "prop": 0.152
+  "prop": 0.152,
+  "tom": "#818388"
  },
  {
   "titulo": "Utilitarismo",
@@ -1186,12 +1186,12 @@
   "editora": "Hunter Books",
   "idioma": "português",
   "isbn": "9788565042390",
+  "capa": "desenhada",
   "ano": 2014,
   "paginas": 208,
-  "capa": "desenhada",
   "lombada": "estante/lombadas/utilitarismo.webp",
-  "tom": "#71599a",
   "prop": 0.051,
+  "tom": "#71599a",
   "altura_foto": 20.3
  },
  {
@@ -1201,12 +1201,12 @@
   "editora": "Hunter Books",
   "idioma": "português",
   "isbn": "9788565042376",
+  "capa": "desenhada",
   "ano": 2014,
   "paginas": 160,
-  "capa": "desenhada",
   "lombada": "estante/lombadas/compendio-de-o-capital.webp",
-  "tom": "#b8cae0",
   "prop": 0.043,
+  "tom": "#b8cae0",
   "altura_foto": 19.8
  },
  {
@@ -1216,12 +1216,12 @@
   "editora": "Hunter Books",
   "idioma": "português",
   "isbn": "9788565042413",
+  "capa": "desenhada",
   "ano": 2014,
   "paginas": 208,
-  "capa": "desenhada",
   "lombada": "estante/lombadas/compendio-de-a-riqueza-das-nacoes.webp",
-  "tom": "#476fa2",
   "prop": 0.048,
+  "tom": "#476fa2",
   "altura_foto": 19.9
  },
  {
@@ -1231,10 +1231,10 @@
   "editora": "EDIPUCRS",
   "idioma": "português",
   "isbn": "9786556235387",
+  "capa": "https://livrariadavila.vteximg.com.br/arquivos/ids/7733350/9786556235387.jpg",
   "ano": 2025,
   "paginas": 329,
-  "altura": 21,
-  "capa": "https://livrariadavila.vteximg.com.br/arquivos/ids/7733350/9786556235387.jpg"
+  "altura": 21
  },
  {
   "titulo": "Psicologia das massas e análise do eu",
@@ -1246,8 +1246,8 @@
   "ano": 2016,
   "paginas": 172,
   "lombada": "estante/lombadas/psicologia-das-massas-e-analise-do-eu.webp",
-  "tom": "#4f4e50",
   "prop": 0.052,
+  "tom": "#4f4e50",
   "altura_foto": 17.2
  },
  {
@@ -1261,8 +1261,8 @@
   "paginas": 232,
   "altura": 23,
   "lombada": "estante/lombadas/satantango.webp",
-  "tom": "#e0e0e2",
-  "prop": 0.06
+  "prop": 0.06,
+  "tom": "#e0e0e2"
  },
  {
   "titulo": "História medieval do Ocidente",
@@ -1275,8 +1275,8 @@
   "paginas": 128,
   "altura": 23,
   "lombada": "estante/lombadas/historia-medieval-do-ocidente.webp",
-  "tom": "#695b57",
-  "prop": 0.032
+  "prop": 0.032,
+  "tom": "#695b57"
  },
  {
   "titulo": "Uma breve história do século XX",
@@ -1303,8 +1303,8 @@
   "paginas": 832,
   "altura": 18,
   "lombada": "estante/lombadas/origens-do-totalitarismo.webp",
-  "tom": "#edecf2",
-  "prop": 0.231
+  "prop": 0.231,
+  "tom": "#edecf2"
  },
  {
   "titulo": "Trilogia do adeus",
@@ -1317,8 +1317,8 @@
   "paginas": 400,
   "altura": 18,
   "lombada": "estante/lombadas/trilogia-do-adeus.webp",
-  "tom": "#dfe5c5",
-  "prop": 0.204
+  "prop": 0.204,
+  "tom": "#dfe5c5"
  },
  {
   "titulo": "A revolução industrial",
@@ -1329,11 +1329,11 @@
   "ano": 1977,
   "paginas": 213,
   "capa": "estante/capas/a-revolucao-industrial.webp",
-  "prop_capa": 0.619,
   "lombada": "estante/lombadas/a-revolucao-industrial.webp",
   "prop": 0.066,
+  "tom": "#dac9ba",
   "altura_foto": 17.6,
-  "tom": "#dac9ba"
+  "prop_capa": 0.619
  },
  {
   "titulo": "Les trois mousquetaires",
@@ -1345,8 +1345,8 @@
   "ano": 1996,
   "paginas": 633,
   "lombada": "estante/lombadas/les-trois-mousquetaires.webp",
-  "tom": "#9e4264",
   "prop": 0.163,
+  "tom": "#9e4264",
   "altura_foto": 17.2
  },
  {
@@ -1372,8 +1372,8 @@
   "ano": 1993,
   "paginas": 438,
   "lombada": "estante/lombadas/1984-folio.webp",
-  "tom": "#ebe3d4",
   "prop": 0.108,
+  "tom": "#ebe3d4",
   "altura_foto": 17.7
  },
  {
@@ -1383,9 +1383,1237 @@
   "editora": "Expressão Popular",
   "idioma": "português",
   "isbn": "9788577430901",
+  "capa": "https://images-na.ssl-images-amazon.com/images/P/8577430901.01._SCRM_SL1000_.jpg",
   "ano": 2009,
   "paginas": 54,
-  "capa": "https://images-na.ssl-images-amazon.com/images/P/8577430901.01._SCRM_SL1000_.jpg",
   "prop_capa": 0.627
+ },
+ {
+  "titulo": "Anjos de fuzil: uma etnografia das relações entre pentecostalismo e vida do crime na favela Cidade de Deus",
+  "autor": "Diogo Silva Corrêa",
+  "assunto": "Sociologia",
+  "editora": "EdUERJ",
+  "idioma": "português",
+  "isbn": "9788575115275",
+  "ano": 2022,
+  "paginas": 616,
+  "altura": 21
+ },
+ {
+  "titulo": "Acertar as contas: aprimorando a teoria e a pesquisa social",
+  "autor": "Stanley Lieberson",
+  "assunto": "Métodos",
+  "editora": "Editora UFRJ",
+  "idioma": "português",
+  "isbn": "9788571083950",
+  "ano": 2015,
+  "paginas": 272
+ },
+ {
+  "titulo": "Social Inquiry and Bayesian Inference: Rethinking Qualitative Research",
+  "autor": "Andrew E. Charman e Tasha Fairfield",
+  "assunto": "Métodos",
+  "editora": "Cambridge University Press",
+  "idioma": "inglês",
+  "isbn": "9781108433358",
+  "ano": 2022
+ },
+ {
+  "titulo": "Guia para a pesquisa de campo",
+  "autor": "Stéphane Beaud e Florence Weber",
+  "assunto": "Métodos",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532635730",
+  "ano": 2007,
+  "paginas": 240,
+  "altura": 24
+ },
+ {
+  "titulo": "Manual de metodologia quantitativa para as ciências sociais",
+  "autor": "David Kaplan",
+  "assunto": "Métodos",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557134108",
+  "ano": 2022,
+  "paginas": 578,
+  "altura": 24
+ },
+ {
+  "titulo": "Introdução aos métodos qualitativos: comparação histórica, QCA e process tracing",
+  "autor": "Renato Perissinotto e Wellington Nunes",
+  "assunto": "Métodos",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9786557851418",
+  "ano": 2023,
+  "paginas": 152,
+  "altura": 23
+ },
+ {
+  "titulo": "Living in Networks: The Dynamics of Social Relations",
+  "autor": "Claire Bidart, Alain Degenne e Michel Grossetti",
+  "assunto": "Métodos",
+  "editora": "Cambridge University Press",
+  "idioma": "inglês",
+  "isbn": "9781108841436",
+  "ano": 2020,
+  "paginas": 225
+ },
+ {
+  "titulo": "Inferential Network Analysis",
+  "autor": "Skyler J. Cranmer, Bruce A. Desmarais e Jason W. Morgan",
+  "assunto": "Métodos",
+  "editora": "Cambridge University Press",
+  "idioma": "inglês",
+  "isbn": "9781316610855",
+  "ano": 2020
+ },
+ {
+  "titulo": "Network Analysis: Integrating Social Network Theory, Method, and Application with R",
+  "autor": "Craig M. Rawlings, Jeffrey A. Smith, James Moody e Daniel A. McFarland",
+  "assunto": "Métodos",
+  "editora": "Cambridge University Press",
+  "idioma": "inglês",
+  "isbn": "9781107611900",
+  "ano": 2023
+ },
+ {
+  "titulo": "A montanha mágica",
+  "autor": "Thomas Mann",
+  "assunto": "Literatura europeia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535928204",
+  "ano": 2016,
+  "paginas": 856,
+  "altura": 23.6
+ },
+ {
+  "titulo": "Contos",
+  "autor": "Thomas Mann",
+  "assunto": "Literatura europeia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535934052",
+  "ano": 2020,
+  "paginas": 432,
+  "altura": 23.5
+ },
+ {
+  "titulo": "Os Buddenbrook: decadência de uma família",
+  "autor": "Thomas Mann",
+  "assunto": "Literatura europeia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535926910",
+  "ano": 2016,
+  "paginas": 712,
+  "altura": 23.4
+ },
+ {
+  "titulo": "Vidas secas",
+  "autor": "Graciliano Ramos",
+  "assunto": "Literatura brasileira",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556925790",
+  "ano": 2024,
+  "paginas": 192,
+  "altura": 20.8
+ },
+ {
+  "titulo": "Dom Casmurro et les yeux de ressac",
+  "autor": "Machado de Assis",
+  "assunto": "Literatura brasileira",
+  "editora": "Métailié",
+  "idioma": "francês",
+  "isbn": "9782864244127",
+  "ano": 2002,
+  "paginas": 334
+ },
+ {
+  "titulo": "50 contos de Machado de Assis",
+  "autor": "Machado de Assis",
+  "assunto": "Literatura brasileira",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535910391",
+  "ano": 2007,
+  "paginas": 496,
+  "altura": 23
+ },
+ {
+  "titulo": "Sociologie de Marseille",
+  "autor": "Michel Peraldi, Claire Duport e Michel Samson",
+  "assunto": "Sociologia",
+  "editora": "La Découverte",
+  "idioma": "francês",
+  "isbn": "9782707174321",
+  "ano": 2015,
+  "paginas": 121
+ },
+ {
+  "titulo": "Vagamundo",
+  "autor": "Eduardo Galeano",
+  "assunto": "Literatura latino-americana",
+  "editora": "L&PM",
+  "idioma": "português",
+  "isbn": "9786556664224",
+  "ano": 2023,
+  "paginas": 160,
+  "altura": 21
+ },
+ {
+  "titulo": "Economia e sociedade, vol. 1",
+  "autor": "Max Weber",
+  "assunto": "Sociologia",
+  "editora": "Editora UnB",
+  "idioma": "português",
+  "isbn": "9788523003142",
+  "paginas": 422
+ },
+ {
+  "titulo": "Economia e sociedade, vol. 2",
+  "autor": "Max Weber",
+  "assunto": "Sociologia",
+  "editora": "Editora UnB",
+  "idioma": "português",
+  "isbn": "9788523003906",
+  "paginas": 580
+ },
+ {
+  "titulo": "Sociologia da música: os fundamentos racionais e sociológicos da música",
+  "autor": "Max Weber",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9786557852873",
+  "ano": 2026,
+  "paginas": 144,
+  "altura": 25.5
+ },
+ {
+  "titulo": "A ética protestante e o “espírito” do capitalismo",
+  "autor": "Max Weber",
+  "assunto": "Sociologia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535904703",
+  "ano": 2004,
+  "paginas": 336,
+  "altura": 21
+ },
+ {
+  "titulo": "Metodologia das ciências sociais",
+  "autor": "Max Weber",
+  "assunto": "Sociologia",
+  "editora": "Cortez",
+  "idioma": "português",
+  "isbn": "9788524923005",
+  "paginas": 688,
+  "altura": 23
+ },
+ {
+  "titulo": "Moderna pelo avesso: fotografia e cidade, Brasil, 1890-1930",
+  "autor": "Heloisa Espada",
+  "assunto": "Fotografia",
+  "editora": "Instituto Moreira Salles",
+  "idioma": "português",
+  "isbn": "9786588251119",
+  "ano": 2022,
+  "paginas": 216,
+  "altura": 23
+ },
+ {
+  "titulo": "Cultura homeopática: uma investigação sobre a comunicação do desconhecimento",
+  "autor": "Lenin Bicudo Bárbara",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9786557112618",
+  "ano": 2024,
+  "paginas": 392,
+  "altura": 23
+ },
+ {
+  "titulo": "Aceleração",
+  "autor": "Hartmut Rosa",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788539307814"
+ },
+ {
+  "titulo": "Alienação e aceleração",
+  "autor": "Hartmut Rosa",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557135761"
+ },
+ {
+  "titulo": "Dialética do esclarecimento",
+  "autor": "Theodor W. Adorno e Max Horkheimer",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "isbn": "9788571104143"
+ },
+ {
+  "titulo": "Introdução à dialética",
+  "autor": "Theodor W. Adorno",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9786557111345"
+ },
+ {
+  "titulo": "Teoria da ação comunicativa – Volume 1",
+  "autor": "Jürgen Habermas",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9786557111161"
+ },
+ {
+  "titulo": "Teoria da ação comunicativa – Volume 2",
+  "autor": "Jürgen Habermas",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9786557111178"
+ },
+ {
+  "titulo": "The Structure of Social Action, vol. 2",
+  "autor": "Talcott Parsons",
+  "assunto": "Sociologia",
+  "editora": "Free Press",
+  "idioma": "inglês",
+  "isbn": "9780029242506"
+ },
+ {
+  "titulo": "Twenty Lectures: Sociological Theory Since World War II",
+  "autor": "Jeffrey C. Alexander",
+  "assunto": "Sociologia",
+  "editora": "Columbia University Press",
+  "idioma": "inglês",
+  "isbn": "9780231062114"
+ },
+ {
+  "titulo": "A morte de Vivek Oji",
+  "autor": "Akwaeke Emezi",
+  "assunto": "Literatura africana",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556923178"
+ },
+ {
+  "titulo": "Clara da luz do mar",
+  "autor": "Edwidge Danticat",
+  "assunto": "Literatura caribenha",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556922041"
+ },
+ {
+  "titulo": "O crime do bom nazista",
+  "autor": "Samir Machado de Machado",
+  "assunto": "Literatura brasileira",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556924083"
+ },
+ {
+  "titulo": "Quando deixamos de entender o mundo",
+  "autor": "Benjamín Labatut",
+  "assunto": "Literatura latino-americana",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556922492"
+ },
+ {
+  "titulo": "MANIAC",
+  "autor": "Benjamín Labatut",
+  "assunto": "Literatura latino-americana",
+  "editora": "Todavia",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Enquanto os dentes",
+  "autor": "Carlos Eduardo Pereira",
+  "assunto": "Literatura brasileira",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9788593828300"
+ },
+ {
+  "titulo": "Laços",
+  "autor": "Domenico Starnone",
+  "assunto": "Literatura europeia",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9788593828089"
+ },
+ {
+  "titulo": "Últimos contos (1898-1903)",
+  "autor": "Anton Tchékhov",
+  "assunto": "Literatura russa",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556924557"
+ },
+ {
+  "titulo": "Os transparentes",
+  "autor": "Ondjaki",
+  "assunto": "Literatura africana",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535922820"
+ },
+ {
+  "titulo": "A revolução dos bichos",
+  "autor": "George Orwell",
+  "assunto": "Literatura europeia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535909555"
+ },
+ {
+  "titulo": "O afrouxa-membros",
+  "autor": "Ana Clara Nogueira",
+  "assunto": "Literatura brasileira",
+  "editora": "Patuá",
+  "idioma": "português",
+  "isbn": "9786528105052"
+ },
+ {
+  "titulo": "Fossil Capital",
+  "autor": "Andreas Malm",
+  "assunto": "História social",
+  "editora": "Verso",
+  "idioma": "inglês",
+  "isbn": "9781784781293"
+ },
+ {
+  "titulo": "Blood, Powder, and Residue",
+  "autor": "Beth A. Bechky",
+  "assunto": "Sociologia",
+  "editora": "Princeton University Press",
+  "idioma": "inglês",
+  "isbn": "9780691183589"
+ },
+ {
+  "titulo": "Networked",
+  "autor": "Lee Rainie e Barry Wellman",
+  "assunto": "Sociologia",
+  "editora": "MIT Press",
+  "idioma": "inglês",
+  "isbn": "9780262526166"
+ },
+ {
+  "titulo": "Strangers in Their Own Land",
+  "autor": "Arlie Russell Hochschild",
+  "assunto": "Sociologia",
+  "editora": "The New Press",
+  "idioma": "inglês",
+  "isbn": "9781620973493"
+ },
+ {
+  "titulo": "Análise de classe: abordagens",
+  "autor": "Erik Olin Wright",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532651358"
+ },
+ {
+  "titulo": "História da vida privada 1: do Império Romano ao ano mil",
+  "autor": "Paul Veyne",
+  "assunto": "História social",
+  "editora": "Companhia de Bolso",
+  "idioma": "português",
+  "isbn": "9788535913781"
+ },
+ {
+  "titulo": "História da vida privada 2: da Europa feudal à Renascença",
+  "autor": "Georges Duby",
+  "assunto": "História social",
+  "editora": "Companhia de Bolso",
+  "idioma": "português"
+ },
+ {
+  "titulo": "História da vida privada 3: da Renascença ao Século das Luzes",
+  "autor": "Roger Chartier",
+  "assunto": "História social",
+  "editora": "Companhia de Bolso",
+  "idioma": "português",
+  "isbn": "9788535914351"
+ },
+ {
+  "titulo": "História social e econômica da Idade Média",
+  "autor": "Gerald A. J. Hodgett",
+  "assunto": "História econômica",
+  "editora": "Zahar",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Passagens da Antiguidade ao feudalismo",
+  "autor": "Perry Anderson",
+  "assunto": "História social",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788539306213"
+ },
+ {
+  "titulo": "As origens sociais da ditadura e da democracia",
+  "autor": "Barrington Moore Jr.",
+  "assunto": "Sociologia",
+  "editora": "Edições 70",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Georg Lukács: etapas de seu pensamento estético",
+  "autor": "Nicolas Tertulian",
+  "assunto": "Filosofia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788571398337"
+ },
+ {
+  "titulo": "Hegel e o Haiti",
+  "autor": "Susan Buck-Morss",
+  "assunto": "História social",
+  "editora": "n-1 edições",
+  "idioma": "português",
+  "isbn": "9788566943481"
+ },
+ {
+  "titulo": "Artificial Communication",
+  "autor": "Elena Esposito",
+  "assunto": "Sociologia",
+  "editora": "MIT Press",
+  "idioma": "inglês",
+  "isbn": "9780262046664"
+ },
+ {
+  "titulo": "Executivos negros",
+  "autor": "Pedro Jaime",
+  "assunto": "Antropologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531416224"
+ },
+ {
+  "titulo": "Python para análise de dados",
+  "autor": "Wes McKinney",
+  "assunto": "Métodos",
+  "editora": "Novatec",
+  "idioma": "português",
+  "isbn": "9788575228418"
+ },
+ {
+  "titulo": "Introdução à programação com Python",
+  "autor": "Nilo Ney Coutinho Menezes",
+  "assunto": "Métodos",
+  "editora": "Novatec",
+  "idioma": "português",
+  "isbn": "9788575228869"
+ },
+ {
+  "titulo": "Cálculo – Volume 1",
+  "autor": "James Stewart",
+  "assunto": "Ciências da natureza",
+  "editora": "Cengage",
+  "idioma": "português",
+  "isbn": "9788522125838"
+ },
+ {
+  "titulo": "Como se faz uma tese",
+  "autor": "Umberto Eco",
+  "assunto": "Métodos",
+  "editora": "Editora Perspectiva",
+  "idioma": "português",
+  "isbn": "9788527300797"
+ },
+ {
+  "titulo": "Probabilidade: um curso introdutório",
+  "autor": "Carlos A. B. Dantas",
+  "assunto": "Métodos",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531403996"
+ },
+ {
+  "titulo": "Geek Girls",
+  "autor": "France Winddance Twine",
+  "assunto": "Sociologia",
+  "editora": "New York University Press",
+  "idioma": "inglês",
+  "isbn": "9781479803828"
+ },
+ {
+  "titulo": "Pesquisa quantitativa nas ciências sociais",
+  "autor": "Frédéric Lebaron",
+  "assunto": "Métodos",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9786557852910"
+ },
+ {
+  "titulo": "Finding Your Social Science Project",
+  "autor": "John Gerring e Jason Seawright",
+  "assunto": "Métodos",
+  "editora": "Cambridge University Press",
+  "idioma": "inglês",
+  "isbn": "9781009100397"
+ },
+ {
+  "titulo": "A emergência da teoria sociológica",
+  "autor": "Jonathan H. Turner, Leonard Beeghley e Charles H. Powers",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532651341"
+ },
+ {
+  "titulo": "Métodos de pesquisas de survey",
+  "autor": "Earl Babbie",
+  "assunto": "Métodos",
+  "editora": "Editora UFMG",
+  "idioma": "português",
+  "isbn": "9788570411754"
+ },
+ {
+  "titulo": "Analyzing Social Networks Using R",
+  "autor": "Stephen P. Borgatti, Martin G. Everett, Jeffrey C. Johnson e Filip Agneessens",
+  "assunto": "Métodos",
+  "editora": "SAGE",
+  "idioma": "inglês",
+  "isbn": "9781529722475"
+ },
+ {
+  "titulo": "Manual de análise de dados",
+  "autor": "Luiz Paulo Fávero e Patrícia Belfiore",
+  "assunto": "Métodos",
+  "editora": "LTC",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Sociologia",
+  "autor": "Anthony Giddens",
+  "assunto": "Sociologia",
+  "editora": "Penso",
+  "idioma": "português",
+  "isbn": "9788563899262"
+ },
+ {
+  "titulo": "Handbook of Teaching Qualitative and Mixed Research Methods",
+  "autor": "Alissa Ruth, Amber Wutich e H. Russell Bernard",
+  "assunto": "Sociologia",
+  "editora": "Routledge",
+  "idioma": "inglês",
+  "isbn": "9781032100234"
+ },
+ {
+  "titulo": "The Rules of Sociological Method",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "",
+  "idioma": "inglês"
+ },
+ {
+  "titulo": "Da divisão do trabalho social",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Edipro",
+  "idioma": "português",
+  "isbn": "9788572839495"
+ },
+ {
+  "titulo": "Lições de sociologia",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Edipro",
+  "idioma": "português",
+  "isbn": "9788572839143"
+ },
+ {
+  "titulo": "As regras do método sociológico",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Edipro",
+  "idioma": "português",
+  "isbn": "9788572838061"
+ },
+ {
+  "titulo": "As formas elementares da vida religiosa",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Edipro",
+  "idioma": "português",
+  "isbn": "9786556600543",
+  "capa": "desenhada"
+ },
+ {
+  "titulo": "A educação moral",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Edipro",
+  "idioma": "português"
+ },
+ {
+  "titulo": "O socialismo",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Edipro",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Sociologia e antropologia",
+  "autor": "Marcel Mauss",
+  "assunto": "Sociologia",
+  "editora": "Ubu Editora",
+  "idioma": "português",
+  "isbn": "9788592886301"
+ },
+ {
+  "titulo": "Ensaios de sociologia",
+  "autor": "Marcel Mauss",
+  "assunto": "Sociologia",
+  "editora": "Editora Perspectiva",
+  "idioma": "português",
+  "isbn": "9788527301930"
+ },
+ {
+  "titulo": "Sobre o sacrifício",
+  "autor": "Marcel Mauss e Henri Hubert",
+  "assunto": "Sociologia",
+  "editora": "Ubu Editora",
+  "idioma": "português",
+  "isbn": "9788592886202"
+ },
+ {
+  "titulo": "A sociedade em laços",
+  "autor": "Serge Paugam",
+  "assunto": "Sociologia",
+  "editora": "Ateliê de Humanidades",
+  "idioma": "português",
+  "isbn": "9786586972412"
+ },
+ {
+  "titulo": "A justificação: sobre as economias da grandeza",
+  "autor": "Luc Boltanski e Laurent Thévenot",
+  "assunto": "Sociologia",
+  "editora": "Editora UFRJ",
+  "idioma": "português",
+  "isbn": "9788571084483"
+ },
+ {
+  "titulo": "Os intelectuais: profissionalização, politização, internacionalização",
+  "autor": "Gisèle Sapiro",
+  "assunto": "Sociologia",
+  "editora": "",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Antropologia estrutural",
+  "autor": "Claude Lévi-Strauss",
+  "assunto": "Antropologia",
+  "editora": "Ubu Editora",
+  "idioma": "português",
+  "isbn": "9788592886448"
+ },
+ {
+  "titulo": "Antropologia estrutural dois",
+  "autor": "Claude Lévi-Strauss",
+  "assunto": "Antropologia",
+  "editora": "Ubu Editora",
+  "idioma": "português",
+  "isbn": "9788592886394"
+ },
+ {
+  "titulo": "A revolução urbana",
+  "autor": "Henri Lefebvre",
+  "assunto": "Sociologia",
+  "editora": "Editora UFMG",
+  "idioma": "português",
+  "isbn": "9788570411952"
+ },
+ {
+  "titulo": "O vale de Campan: estudo de sociologia rural",
+  "autor": "Henri Lefebvre",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531412936"
+ },
+ {
+  "titulo": "Measuring Culture",
+  "autor": "John W. Mohr et al.",
+  "assunto": "Sociologia",
+  "editora": "Columbia University Press",
+  "idioma": "inglês",
+  "isbn": "9780231180290"
+ },
+ {
+  "titulo": "Pride and Prejudice",
+  "autor": "Jane Austen",
+  "assunto": "Literatura europeia",
+  "editora": "",
+  "idioma": "inglês"
+ },
+ {
+  "titulo": "Les Contemplations",
+  "autor": "Victor Hugo",
+  "assunto": "Literatura europeia",
+  "editora": "",
+  "idioma": "francês"
+ },
+ {
+  "titulo": "Casa-grande & senzala",
+  "autor": "Gilberto Freyre",
+  "assunto": "Antropologia",
+  "editora": "Global Editora",
+  "idioma": "português",
+  "isbn": "9788526008694"
+ },
+ {
+  "titulo": "A civilização feudal",
+  "autor": "Jérôme Baschet",
+  "assunto": "História social",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532665607"
+ },
+ {
+  "titulo": "A Idade Média: nascimento do Ocidente",
+  "autor": "Hilário Franco Júnior",
+  "assunto": "História social",
+  "editora": "Brasiliense",
+  "idioma": "português",
+  "isbn": "9788511000559"
+ },
+ {
+  "titulo": "História moderna",
+  "autor": "Paulo Miceli",
+  "assunto": "História social",
+  "editora": "Contexto",
+  "idioma": "português",
+  "isbn": "9788572448208"
+ },
+ {
+  "titulo": "Sociologia e história",
+  "autor": "Peter Burke",
+  "assunto": "História social",
+  "editora": "Afrontamento",
+  "idioma": "português",
+  "isbn": "9789723602302"
+ },
+ {
+  "titulo": "Lógicas da história",
+  "autor": "William H. Sewell Jr.",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532653413"
+ },
+ {
+  "titulo": "Violência e a história da desigualdade",
+  "autor": "Walter Scheidel",
+  "assunto": "História social",
+  "editora": "Zahar",
+  "idioma": "português",
+  "isbn": "9788537818763"
+ },
+ {
+  "titulo": "Social Mindscapes",
+  "autor": "Eviatar Zerubavel",
+  "assunto": "Sociologia",
+  "editora": "Harvard University Press",
+  "idioma": "inglês",
+  "isbn": "9780674813908"
+ },
+ {
+  "titulo": "Cem anos de solidão",
+  "autor": "Gabriel García Márquez",
+  "assunto": "Literatura latino-americana",
+  "editora": "Editora Record",
+  "idioma": "português",
+  "isbn": "9788501012074"
+ },
+ {
+  "titulo": "As mortas",
+  "autor": "Jorge Ibargüengoitia",
+  "assunto": "Literatura latino-americana",
+  "editora": "Pinard",
+  "idioma": "português",
+  "isbn": "9786583919038",
+  "ano": 2025,
+  "paginas": 200,
+  "altura": 21.7
+ },
+ {
+  "titulo": "Mercado de opinião política",
+  "autor": "Allana Meirelles Vieira",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9786557852491"
+ },
+ {
+  "titulo": "Lukács e seus contemporâneos",
+  "autor": "Nicolas Tertulian",
+  "assunto": "Filosofia",
+  "editora": "Editora Perspectiva",
+  "idioma": "português",
+  "isbn": "9788527310673"
+ },
+ {
+  "titulo": "O conceito de dialética em Lukács",
+  "autor": "István Mészáros",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575593554"
+ },
+ {
+  "titulo": "O jovem Hegel e os problemas da sociedade capitalista",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575596562"
+ },
+ {
+  "titulo": "Prolegômenos para uma ontologia do ser social",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575591161"
+ },
+ {
+  "titulo": "História e consciência de classe",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "WMF Martins Fontes",
+  "idioma": "português",
+  "isbn": "9788578275037"
+ },
+ {
+  "titulo": "Marxismo e teoria da literatura",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Expressão Popular",
+  "idioma": "português",
+  "isbn": "9788577431670"
+ },
+ {
+  "titulo": "A destruição da razão",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Instituto Lukács",
+  "idioma": "português",
+  "isbn": "9786588554012"
+ },
+ {
+  "titulo": "O privilégio da servidão",
+  "autor": "Ricardo Antunes",
+  "assunto": "Sociologia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575597545"
+ },
+ {
+  "titulo": "Uberização, trabalho digital e indústria 4.0",
+  "autor": "Ricardo Antunes",
+  "assunto": "Sociologia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9786557170113"
+ },
+ {
+  "titulo": "Retorno à condição operária",
+  "autor": "Stéphane Beaud e Michel Pialoux",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575591390"
+ },
+ {
+  "titulo": "Trabalho e sindicalismo no Brasil e na Argentina",
+  "autor": "Heloisa Helena T. de Souza Martins e Patricia Alejandra Collado",
+  "assunto": "Sociologia",
+  "editora": "Hucitec",
+  "idioma": "português",
+  "isbn": "9788564806467"
+ },
+ {
+  "titulo": "Trabalho em grupo e sociabilidade privada",
+  "autor": "Leonardo Mello e Silva",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "isbn": "9788573262803"
+ },
+ {
+  "titulo": "Pobreza e cidadania",
+  "autor": "Vera da Silva Telles",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "isbn": "9788573262049"
+ },
+ {
+  "titulo": "The Eye of the Master",
+  "autor": "Matteo Pasquinelli",
+  "assunto": "História social",
+  "editora": "Verso",
+  "idioma": "inglês",
+  "isbn": "9781788730068"
+ },
+ {
+  "titulo": "Machine Habitus",
+  "autor": "Massimo Airoldi",
+  "assunto": "Sociologia",
+  "editora": "Polity",
+  "idioma": "inglês",
+  "isbn": "9781509543281"
+ },
+ {
+  "titulo": "Uma arte média",
+  "autor": "Pierre Bourdieu et al.",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532675521"
+ },
+ {
+  "titulo": "O interesse no desinteresse",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532671097"
+ },
+ {
+  "titulo": "Manet: uma revolução simbólica",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Um convite à sociologia reflexiva",
+  "autor": "Pierre Bourdieu e Loïc Wacquant",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532673602"
+ },
+ {
+  "titulo": "A revolução burguesa no Brasil",
+  "autor": "Florestan Fernandes",
+  "assunto": "Sociologia",
+  "editora": "Contracorrente",
+  "idioma": "português",
+  "isbn": "9788569220749"
+ },
+ {
+  "titulo": "A função social da guerra na sociedade tupinambá",
+  "autor": "Florestan Fernandes",
+  "assunto": "Sociologia",
+  "editora": "Contracorrente",
+  "idioma": "português"
+ },
+ {
+  "titulo": "A integração do negro na sociedade de classes",
+  "autor": "Florestan Fernandes",
+  "assunto": "Sociologia",
+  "editora": "Contracorrente",
+  "idioma": "português",
+  "isbn": "9786588470350"
+ },
+ {
+  "titulo": "Os parceiros do Rio Bonito",
+  "autor": "Antonio Candido",
+  "assunto": "Sociologia",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556924069"
+ },
+ {
+  "titulo": "Capitalismo e escravidão na sociedade pós-escravista",
+  "autor": "José de Souza Martins",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9786557112014"
+ },
+ {
+  "titulo": "A sociologia como aventura",
+  "autor": "José de Souza Martins",
+  "assunto": "Sociologia",
+  "editora": "Contexto",
+  "idioma": "português",
+  "isbn": "9788572448109"
+ },
+ {
+  "titulo": "Sentido da formação",
+  "autor": "Otília B. Fiori Arantes e Paulo Eduardo Arantes",
+  "assunto": "Sociologia",
+  "editora": "Editora Paz e Terra",
+  "idioma": "português",
+  "isbn": "9788521902744"
+ },
+ {
+  "titulo": "Entre sociólogos",
+  "autor": "Carolina Pulici",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531410628"
+ },
+ {
+  "titulo": "A tradição esquecida",
+  "autor": "Luiz Carlos Jackson",
+  "assunto": "Sociologia",
+  "editora": "Editora UFMG",
+  "idioma": "português",
+  "isbn": "9788570412676"
+ },
+ {
+  "titulo": "Conversas com sociólogos brasileiros",
+  "autor": "Elide Rugai Bastos, Fernando Abrucio, Maria Rita Loureiro e José Marcio Rego",
+  "assunto": "História social",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "isbn": "9788573263619"
+ },
+ {
+  "titulo": "A abolição",
+  "autor": "Emília Viotti da Costa",
+  "assunto": "História social",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788571398320"
+ },
+ {
+  "titulo": "Da Monarquia à República",
+  "autor": "Emília Viotti da Costa",
+  "assunto": "História social",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788571397408"
+ },
+ {
+  "titulo": "O negro da Filadélfia",
+  "autor": "W. E. B. Du Bois",
+  "assunto": "Sociologia",
+  "editora": "Autêntica",
+  "idioma": "português",
+  "isbn": "9786559282616"
+ },
+ {
+  "titulo": "História do Brasil",
+  "autor": "Boris Fausto",
+  "assunto": "História social",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531402401"
+ },
+ {
+  "titulo": "História concisa do Brasil",
+  "autor": "Boris Fausto",
+  "assunto": "História social",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531405921"
+ },
+ {
+  "titulo": "Ideias econômicas, decisões políticas",
+  "autor": "Lourdes Sola",
+  "assunto": "Ciência política",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9786557851654"
+ },
+ {
+  "titulo": "Classes médias no Brasil",
+  "autor": "Adalberto Cardoso e Edmond Préteceille",
+  "assunto": "Sociologia",
+  "editora": "Editora UFRJ",
+  "idioma": "português",
+  "isbn": "9788571084759"
+ },
+ {
+  "titulo": "Uma história de desigualdade",
+  "autor": "Pedro H. G. Ferreira de Souza",
+  "assunto": "Sociologia",
+  "editora": "Hucitec",
+  "idioma": "português",
+  "isbn": "9788584041732"
+ },
+ {
+  "titulo": "O impacto das cotas",
+  "autor": "Luiz Augusto Campos e Márcia Lima",
+  "assunto": "Sociologia",
+  "editora": "Autêntica",
+  "idioma": "português",
+  "isbn": "9786559285334"
+ },
+ {
+  "titulo": "Ciência em ação",
+  "autor": "Bruno Latour",
+  "assunto": "Antropologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788539301904"
+ },
+ {
+  "titulo": "As fontes do poder social, vol. 1: uma história do poder desde o início até 1760 d.C.",
+  "autor": "Michael Mann",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532663504",
+  "ano": 2020,
+  "paginas": 648,
+  "altura": 23
+ },
+ {
+  "titulo": "As fontes do poder social, vol. 2: o surgimento das classes e dos Estados-nações, 1760-1914",
+  "autor": "Michael Mann",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557133446",
+  "ano": 2022,
+  "paginas": 896,
+  "altura": 23
+ },
+ {
+  "titulo": "As fontes do poder social, vol. 3: impérios globais e revolução, 1890-1945",
+  "autor": "Michael Mann",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557133774",
+  "ano": 2021,
+  "paginas": 608,
+  "altura": 23
+ },
+ {
+  "titulo": "As fontes do poder social, vol. 4: globalizações, 1945-2011",
+  "autor": "Michael Mann",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557133781",
+  "ano": 2021,
+  "paginas": 576,
+  "altura": 23
  }
 ]
