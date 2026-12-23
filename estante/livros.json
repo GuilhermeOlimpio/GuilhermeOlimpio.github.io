@@ -2,7 +2,7 @@
  {
   "titulo": "Peter Camenzind",
   "autor": "Hermann Hesse",
-  "assunto": "Literatura",
+  "assunto": "Literatura europeia",
   "editora": "Todavia",
   "idioma": "português",
   "isbn": "9786556923604",
@@ -46,7 +46,7 @@
  {
   "titulo": "Modernização urbana na belle époque paulista",
   "autor": "Fransergio Follis",
-  "assunto": "História",
+  "assunto": "História social",
   "editora": "Editora Unesp",
   "idioma": "português",
   "isbn": "8571395403",
@@ -61,7 +61,9 @@
   "editora": "Brasiliense",
   "idioma": "português",
   "isbn": "9788511010572",
-  "ano": 1997
+  "ano": 1997,
+  "paginas": 104,
+  "altura": 16
  },
  {
   "titulo": "Em defesa da sociologia: ensaios, interpretações e tréplicas",
@@ -96,7 +98,9 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "isbn": "9788532653901"
+  "isbn": "9788532653901",
+  "paginas": 656,
+  "altura": 23
  },
  {
   "titulo": "Teoria social contemporânea",
@@ -115,7 +119,9 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "isbn": "9788532657688"
+  "isbn": "9788532657688",
+  "paginas": 264,
+  "altura": 23
  },
  {
   "titulo": "Teoria social realista: um diálogo franco-britânico",
@@ -123,7 +129,8 @@
   "assunto": "Sociologia",
   "editora": "Editora UFMG",
   "idioma": "português",
-  "isbn": "9788570418098"
+  "isbn": "9788570418098",
+  "paginas": 365
  },
  {
   "titulo": "Teoria social, verdade e transformação: ensaios de crítica ontológica",
@@ -144,7 +151,8 @@
   "idioma": "português",
   "isbn": "9786557135099",
   "ano": 2022,
-  "paginas": 573
+  "paginas": 573,
+  "altura": 23
  },
  {
   "titulo": "Existe teoria social no Brasil? conceitos e debates contemporâneos",
@@ -164,7 +172,9 @@
   "editora": "Zahar",
   "idioma": "português",
   "isbn": "9788571102781",
-  "ano": 1994
+  "ano": 1994,
+  "paginas": 204,
+  "altura": 23
  },
  {
   "titulo": "Os estabelecidos e os outsiders: sociologia das relações de poder a partir de uma pequena comunidade",
@@ -173,7 +183,9 @@
   "editora": "Zahar",
   "idioma": "português",
   "isbn": "9788571105478",
-  "ano": 2000
+  "ano": 2000,
+  "paginas": 228,
+  "altura": 23
  },
  {
   "titulo": "Trajetórias das desigualdades: como o Brasil mudou nos últimos cinquenta anos",
@@ -183,7 +195,8 @@
   "idioma": "português",
   "isbn": "9788539305667",
   "ano": 2015,
-  "paginas": 489
+  "paginas": 489,
+  "altura": 23
  },
  {
   "titulo": "Microcosmos: teoria dos campos",
@@ -202,7 +215,9 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "isbn": "9788532636515"
+  "isbn": "9788532636515",
+  "paginas": 280,
+  "altura": 19
  },
  {
   "titulo": "O poder simbólico",
@@ -212,7 +227,8 @@
   "idioma": "português",
   "isbn": "9789724416663",
   "ano": 2011,
-  "paginas": 460
+  "paginas": 460,
+  "altura": 23
  },
  {
   "titulo": "A miséria do mundo",
@@ -221,7 +237,9 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "isbn": "9788532618184",
-  "ano": 2001
+  "ano": 2001,
+  "paginas": 752,
+  "altura": 23
  },
  {
   "titulo": "A dominação masculina",
@@ -230,7 +248,9 @@
   "editora": "Bertrand Brasil",
   "idioma": "português",
   "isbn": "9788528607055",
-  "ano": 2012
+  "ano": 2012,
+  "paginas": 208,
+  "altura": 20.5
  },
  {
   "titulo": "A distinção: crítica social do julgamento",
@@ -238,7 +258,9 @@
   "assunto": "Sociologia",
   "editora": "Editora Zouk",
   "idioma": "português",
-  "isbn": "9788580490121"
+  "isbn": "9788580490121",
+  "paginas": 560,
+  "altura": 23
  },
  {
   "titulo": "O senso prático",
@@ -246,7 +268,9 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "isbn": "9788532639288"
+  "isbn": "9788532639288",
+  "paginas": 472,
+  "altura": 21
  },
  {
   "titulo": "Escritos de educação",
@@ -267,7 +291,8 @@
   "idioma": "português",
   "isbn": "9788527301404",
   "ano": 2005,
-  "paginas": 337
+  "paginas": 337,
+  "altura": 22.5
  },
  {
   "titulo": "Theory of Society, Volume 2",
@@ -276,7 +301,8 @@
   "editora": "Stanford University Press",
   "idioma": "inglês",
   "isbn": "9780804771603",
-  "ano": 2013
+  "ano": 2013,
+  "paginas": 472
  },
  {
   "titulo": "Mozart: sociologia de um gênio",
@@ -285,7 +311,9 @@
   "editora": "Zahar",
   "idioma": "português",
   "isbn": "9788571103023",
-  "ano": 1995
+  "ano": 1995,
+  "paginas": 152,
+  "altura": 23
  },
  {
   "titulo": "Flores, votos e balas: o movimento abolicionista brasileiro (1868-88)",
@@ -295,7 +323,8 @@
   "idioma": "português",
   "isbn": "9788535926613",
   "ano": 2015,
-  "paginas": 536
+  "paginas": 536,
+  "altura": 21
  },
  {
   "titulo": "Ô da rua! O transeunte e o advento da modernidade em São Paulo",
@@ -305,7 +334,8 @@
   "idioma": "português",
   "isbn": "9788531412806",
   "ano": 2011,
-  "paginas": 631
+  "paginas": 631,
+  "altura": 23.6
  },
  {
   "titulo": "O tempo das ruas na São Paulo de fins do Império",
@@ -315,7 +345,8 @@
   "idioma": "português",
   "isbn": "9788531408373",
   "ano": 2005,
-  "paginas": 271
+  "paginas": 271,
+  "altura": 23
  },
  {
   "titulo": "O mago, o santo e a esfinge",
@@ -357,7 +388,8 @@
   "idioma": "português",
   "isbn": "9788535901139",
   "ano": 2001,
-  "paginas": 435
+  "paginas": 435,
+  "altura": 23
  },
  {
   "titulo": "Homens livres na ordem escravocrata",
@@ -367,7 +399,8 @@
   "idioma": "português",
   "isbn": "9788571391581",
   "ano": 1997,
-  "paginas": 254
+  "paginas": 254,
+  "altura": 21
  },
  {
   "titulo": "Sociologia geral, vol. 1: Lutas de classificação. Curso no Collège de France (1981-1982)",
@@ -377,7 +410,8 @@
   "idioma": "português",
   "isbn": "9786557130513",
   "ano": 2021,
-  "paginas": 196
+  "paginas": 196,
+  "altura": 23
  },
  {
   "titulo": "Sociologia geral, vol. 2: Habitus e campo. Curso no Collège de France (1982-1983)",
@@ -437,12 +471,13 @@
  {
   "titulo": "Conflitos: fotografia e violência política no Brasil, 1889-1964",
   "autor": "Angela Alonso, Heloísa Espada e Tiê Higashi",
-  "assunto": "História",
+  "assunto": "História social",
   "editora": "Instituto Moreira Salles",
   "idioma": "português",
   "isbn": "9788583460442",
   "ano": 2017,
-  "paginas": 427
+  "paginas": 427,
+  "altura": 27.2
  },
  {
   "titulo": "Egocentric Network Analysis: Foundations, Methods, and Models",
@@ -453,5 +488,487 @@
   "isbn": "9781107131439",
   "ano": 2018,
   "paginas": 366
+ },
+ {
+  "titulo": "Sociologia sistemática",
+  "autor": "Karl Mannheim",
+  "assunto": "Sociologia",
+  "editora": "Livraria Pioneira Editora",
+  "idioma": "português",
+  "ano": 1971,
+  "paginas": 211,
+  "altura": 21
+ },
+ {
+  "titulo": "Planejamento de pesquisa social",
+  "autor": "Russell L. Ackoff",
+  "assunto": "Métodos",
+  "editora": "Herder/Edusp",
+  "idioma": "português",
+  "ano": 1972,
+  "paginas": 556
+ },
+ {
+  "titulo": "Métodos de pesquisa nas relações sociais",
+  "autor": "Claire Selltiz, Marie Jahoda, Morton Deutsch e Stuart W. Cook",
+  "assunto": "Métodos",
+  "editora": "Herder/Edusp",
+  "idioma": "português",
+  "ano": 1972,
+  "paginas": 687
+ },
+ {
+  "titulo": "Teoria e pesquisa em sociologia",
+  "autor": "Donald Pierson",
+  "assunto": "Métodos",
+  "editora": "Melhoramentos",
+  "idioma": "português",
+  "ano": 1973,
+  "paginas": 336
+ },
+ {
+  "titulo": "Princípios de sociologia: pequena introdução ao estudo de sociologia geral",
+  "autor": "Fernando de Azevedo",
+  "assunto": "Sociologia",
+  "editora": "Melhoramentos",
+  "idioma": "português",
+  "ano": 1964,
+  "paginas": 330
+ },
+ {
+  "titulo": "Levantamento de dados em sociologia",
+  "autor": "James A. Davis",
+  "assunto": "Métodos",
+  "editora": "Zahar",
+  "idioma": "português",
+  "ano": 1976,
+  "paginas": 240
+ },
+ {
+  "titulo": "Romanceiro da inconfidência",
+  "autor": "Cecília Meireles",
+  "assunto": "Literatura brasileira",
+  "editora": "Global Editora",
+  "idioma": "português",
+  "isbn": "9788526021907",
+  "ano": 2015,
+  "paginas": 360,
+  "altura": 23
+ },
+ {
+  "titulo": "É a Ales",
+  "autor": "Jon Fosse",
+  "assunto": "Literatura europeia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535935424",
+  "ano": 2023,
+  "paginas": 112,
+  "altura": 21
+ },
+ {
+  "titulo": "Essencial Franz Kafka",
+  "autor": "Franz Kafka",
+  "assunto": "Literatura europeia",
+  "editora": "Penguin-Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788563560230",
+  "ano": 2011,
+  "paginas": 304,
+  "altura": 20
+ },
+ {
+  "titulo": "Esperando Godot",
+  "autor": "Samuel Beckett",
+  "assunto": "Literatura europeia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535929607",
+  "ano": 2017,
+  "paginas": 192,
+  "altura": 21
+ },
+ {
+  "titulo": "Maus",
+  "autor": "Art Spiegelman",
+  "assunto": "Quadrinhos",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535906288",
+  "ano": 2005,
+  "paginas": 296,
+  "altura": 22.5
+ },
+ {
+  "titulo": "O homem do castelo alto",
+  "autor": "Philip K. Dick",
+  "assunto": "Literatura de ficção científica",
+  "editora": "Editora Aleph",
+  "idioma": "português",
+  "isbn": "9788576574415",
+  "ano": 2019,
+  "paginas": 312,
+  "altura": 21
+ },
+ {
+  "titulo": "Triste fim de Policarpo Quaresma",
+  "autor": "Lima Barreto",
+  "assunto": "Literatura brasileira",
+  "editora": "Nova Fronteira",
+  "idioma": "português",
+  "isbn": "9788520921586",
+  "ano": 2014
+ },
+ {
+  "titulo": "O cortiço",
+  "autor": "Aluísio Azevedo",
+  "assunto": "Literatura brasileira",
+  "editora": "Nova Fronteira",
+  "idioma": "português",
+  "isbn": "9788520921623",
+  "ano": 2014
+ },
+ {
+  "titulo": "O ato e o fato: o som e a fúria do que se viu no golpe de 1964",
+  "autor": "Carlos Heitor Cony",
+  "assunto": "Literatura brasileira",
+  "editora": "Nova Fronteira",
+  "idioma": "português",
+  "isbn": "9788520937631",
+  "ano": 2014,
+  "paginas": 224,
+  "altura": 23
+ },
+ {
+  "titulo": "Capitães da areia",
+  "autor": "Jorge Amado",
+  "assunto": "Literatura brasileira",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535914061",
+  "ano": 2008,
+  "paginas": 280,
+  "altura": 18
+ },
+ {
+  "titulo": "Edgar Allan Poe: medo clássico",
+  "autor": "Edgar Allan Poe",
+  "assunto": "Literatura inglesa",
+  "editora": "Darkside Books",
+  "idioma": "português",
+  "isbn": "9788594540249",
+  "ano": 2017,
+  "paginas": 384,
+  "altura": 23
+ },
+ {
+  "titulo": "Nazismo e guerra",
+  "autor": "Richard Bessel",
+  "assunto": "História social",
+  "editora": "Objetiva",
+  "idioma": "português",
+  "isbn": "9788539005727",
+  "ano": 2014,
+  "paginas": 256,
+  "altura": 23
+ },
+ {
+  "titulo": "Gramática integral da língua portuguesa: uma visão prática funcional",
+  "autor": "Antônio Suárez Abreu",
+  "assunto": "Linguística",
+  "editora": "Ateliê Editorial",
+  "idioma": "português",
+  "isbn": "9788574807874",
+  "ano": 2018,
+  "paginas": 608
+ },
+ {
+  "titulo": "Consciência",
+  "autor": "Christopher S. Hill",
+  "assunto": "Filosofia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788539301423",
+  "ano": 2011,
+  "paginas": 400,
+  "altura": 21
+ },
+ {
+  "titulo": "Para explicar o mundo: a descoberta da ciência moderna",
+  "autor": "Steven Weinberg",
+  "assunto": "História social",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535926255",
+  "ano": 2015,
+  "paginas": 496,
+  "altura": 21
+ },
+ {
+  "titulo": "Tenentes: a guerra civil brasileira",
+  "autor": "Pedro Doria",
+  "assunto": "História social",
+  "editora": "Editora Record",
+  "idioma": "português",
+  "isbn": "9788501073150",
+  "ano": 2016,
+  "paginas": 252,
+  "altura": 23
+ },
+ {
+  "titulo": "Sertão, sertões: repensando contradições, reconstruindo veredas",
+  "autor": "Joana Barros, Gustavo Prieto e Caio Marinho",
+  "assunto": "História social",
+  "editora": "Elefante",
+  "idioma": "português",
+  "isbn": "9788593115332",
+  "ano": 2019,
+  "paginas": 264,
+  "altura": 23
+ },
+ {
+  "titulo": "Donnie Darko",
+  "autor": "Richard Kelly",
+  "assunto": "Literatura de ficção científica",
+  "editora": "Darkside Books",
+  "idioma": "português",
+  "isbn": "9788566636994",
+  "ano": 2016,
+  "paginas": 240,
+  "altura": 21
+ },
+ {
+  "titulo": "Política",
+  "autor": "Stephen D. Tansey e Nigel A. Jackson",
+  "assunto": "Ciência política",
+  "editora": "Editora Saraiva",
+  "idioma": "português",
+  "isbn": "9788502638341",
+  "ano": 2015,
+  "paginas": 288
+ },
+ {
+  "titulo": "Reivindicação dos direitos da mulher",
+  "autor": "Mary Wollstonecraft",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575594704",
+  "ano": 2016,
+  "paginas": 256,
+  "altura": 23
+ },
+ {
+  "titulo": "1917: o ano que abalou o mundo: cem anos da Revolução Russa",
+  "autor": "Ivana Jinkings e Kim Doria",
+  "assunto": "História social",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575595855",
+  "ano": 2017,
+  "paginas": 208
+ },
+ {
+  "titulo": "A origem das espécies",
+  "autor": "Charles Darwin",
+  "assunto": "Ciências da natureza",
+  "editora": "Editora Martin Claret",
+  "idioma": "português",
+  "isbn": "9788572329859",
+  "ano": 2014,
+  "paginas": 574,
+  "altura": 23
+ },
+ {
+  "titulo": "O gene egoísta",
+  "autor": "Richard Dawkins",
+  "assunto": "Ciências da natureza",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535911299",
+  "ano": 2007,
+  "paginas": 544,
+  "altura": 21
+ },
+ {
+  "titulo": "Muito além do nosso eu",
+  "autor": "Miguel Nicolelis",
+  "assunto": "Ciências da natureza",
+  "editora": "Editora Planeta do Brasil",
+  "idioma": "português",
+  "isbn": "9788542207958",
+  "ano": 2017,
+  "paginas": 512,
+  "altura": 23
+ },
+ {
+  "titulo": "A máquina de fazer espanhóis",
+  "autor": "Valter Hugo Mãe",
+  "assunto": "Literatura portuguesa",
+  "editora": "Biblioteca Azul",
+  "idioma": "português",
+  "isbn": "9788525062529",
+  "ano": 2016,
+  "paginas": 264,
+  "altura": 22
+ },
+ {
+  "titulo": "Poemas",
+  "autor": "Vladimir Maiakóvski",
+  "assunto": "Literatura russa",
+  "editora": "Editora Perspectiva",
+  "idioma": "português",
+  "ano": 1992,
+  "paginas": 172
+ },
+ {
+  "titulo": "A casa na Rua Mango",
+  "autor": "Sandra Cisneros",
+  "assunto": "Literatura latino-americana",
+  "editora": "Editora Dublinense",
+  "idioma": "português",
+  "isbn": "9786555530001",
+  "ano": 2020,
+  "paginas": 144
+ },
+ {
+  "titulo": "História da riqueza do homem",
+  "autor": "Leo Huberman",
+  "assunto": "História econômica",
+  "editora": "Zahar",
+  "idioma": "português",
+  "ano": 1983,
+  "paginas": 318
+ },
+ {
+  "titulo": "A transição do feudalismo para o capitalismo",
+  "autor": "Rodney Hilton, Maurice Dobb, Paul Sweezy, Kohachiro Takahashi, Georges Lefebvre, Christopher Hill, Eric Hobsbawm e John Merrington",
+  "assunto": "História econômica",
+  "editora": "Editora Paz e Terra",
+  "idioma": "português",
+  "ano": 1977,
+  "paginas": 196
+ },
+ {
+  "titulo": "1914",
+  "autor": "Luciano Canfora",
+  "assunto": "História social",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531414992",
+  "ano": 2014,
+  "paginas": 184,
+  "altura": 18.5
+ },
+ {
+  "titulo": "A formação da classe operária inglesa: a maldição de Adão",
+  "autor": "E. P. Thompson",
+  "assunto": "História social",
+  "editora": "Editora Paz e Terra",
+  "idioma": "português",
+  "isbn": "9788577532070",
+  "ano": 2012,
+  "paginas": 456,
+  "altura": 21
+ },
+ {
+  "titulo": "A formação da classe operária inglesa: a força dos trabalhadores",
+  "autor": "E. P. Thompson",
+  "assunto": "História social",
+  "editora": "Editora Paz e Terra",
+  "idioma": "português",
+  "isbn": "9788577532087",
+  "ano": 2012,
+  "paginas": 624,
+  "altura": 21
+ },
+ {
+  "titulo": "História da burguesia brasileira",
+  "autor": "Nelson Werneck Sodré",
+  "assunto": "História social",
+  "editora": "Civilização Brasileira",
+  "idioma": "português",
+  "ano": 1967,
+  "paginas": 406
+ },
+ {
+  "titulo": "Formação econômica do Brasil",
+  "autor": "Celso Furtado",
+  "assunto": "História econômica",
+  "editora": "Editora Nacional",
+  "idioma": "português",
+  "ano": 1977,
+  "paginas": 248
+ },
+ {
+  "titulo": "A fantasia organizada",
+  "autor": "Celso Furtado",
+  "assunto": "História econômica",
+  "editora": "Editora Paz e Terra",
+  "idioma": "português",
+  "ano": 1985,
+  "paginas": 232
+ },
+ {
+  "titulo": "Brasil 1968",
+  "autor": "Alan Luis Vieira Valério",
+  "assunto": "Literatura brasileira",
+  "editora": "Quártica Editora",
+  "idioma": "português",
+  "isbn": "9788578014001",
+  "ano": 2016,
+  "paginas": 152
+ },
+ {
+  "titulo": "1984",
+  "autor": "George Orwell",
+  "assunto": "Literatura inglesa",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535914849",
+  "ano": 2009,
+  "paginas": 416,
+  "altura": 21
+ },
+ {
+  "titulo": "Política e trabalho no Brasil",
+  "autor": "Paulo Sérgio Pinheiro",
+  "assunto": "Ciência política",
+  "editora": "Editora Paz e Terra",
+  "idioma": "português",
+  "ano": 1975,
+  "paginas": 191
+ },
+ {
+  "titulo": "Getúlio: dos anos de formação à conquista do poder (1882-1930)",
+  "autor": "Lira Neto",
+  "assunto": "História social",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "isbn": "9788535920932",
+  "ano": 2012,
+  "paginas": 664,
+  "altura": 23
+ },
+ {
+  "titulo": "História da América Latina, vol. 1: América Latina colonial",
+  "autor": "Leslie Bethell",
+  "assunto": "História social",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531404122",
+  "ano": 2021,
+  "paginas": 680
+ },
+ {
+  "titulo": "A era das revoluções: 1789-1848",
+  "autor": "Eric Hobsbawm",
+  "assunto": "História social",
+  "editora": "Editora Paz e Terra",
+  "idioma": "português",
+  "isbn": "9788577530991",
+  "ano": 2012,
+  "paginas": 532,
+  "altura": 22.5
  }
 ]

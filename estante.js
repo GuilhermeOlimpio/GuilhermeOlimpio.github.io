@@ -59,7 +59,7 @@ function desenha(foco){
   if(!vis.length){raiz.append($('p','vazio','Nenhum livro encontrado.'));return}
   for(const n of nomes){const g=vis.filter(l=>l.assunto===n);if(!g.length)continue;
     const larga=g.reduce((s,l)=>s+l.larg+2,0)>300;const s=$('section','secao'+(larga?'':' curta')),h=$('h3','',n);h.append($('sup','',g.length));s.append(h);
-    if(modo==='lombadas'){const p=$('div','prateleira');p.dataset.a=n;p.style.minHeight=Math.max(...g.map(l=>l.alt))+14+'px';g.forEach(l=>p.append(livro(l)));s.append(p);
+    if(modo==='lombadas'){const p=$('div','prateleira');p.dataset.a=n;p.style.minHeight=(larga?Math.max(...g.map(l=>l.alt)):250)+14+'px';g.forEach(l=>p.append(livro(l)));s.append(p);
       const a=g.find(l=>l.id===aberto);if(a)s.append(ficha(a));raiz.append(s);p.scrollLeft=pos[n]||0}
     else{const u=$('ul','lista');g.forEach(l=>{const li=$('li');li.append($('span','li-t',l.titulo),$('span','li-a',l.autor));u.append(li)});s.append(u);raiz.append(s)}}
   if(foco!=null){const b=raiz.querySelector(`[data-id="${foco}"]`);if(b){b.focus({preventScroll:true});const p=b.parentNode,m=b.offsetLeft-p.offsetLeft;
