@@ -2777,6 +2777,7 @@
   "assunto": "Antropologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "subarea": "Antropologia",
   "isbn": "9788539301904"
  },
  {
@@ -2826,5 +2827,20 @@
   "ano": 2021,
   "paginas": 576,
   "altura": 23
+ },
+ {
+  "titulo": "Ulysses",
+  "autor": "James Joyce",
+  "assunto": "Literatura europeia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "subarea": "Literatura irlandesa",
+  "isbn": "9786559212637",
+  "ano": 2022,
+  "paginas": 848,
+  "altura": 23,
+  "lombada": "estante/lombadas/ulysses.webp",
+  "prop": 0.175,
+  "tom": "#21272f"
  }
 ]
