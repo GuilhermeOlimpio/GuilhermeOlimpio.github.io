@@ -38,20 +38,22 @@ function buscaCapa(l){return l.busca||=(async()=>{
     if(i.naturalWidth>20&&i.naturalWidth<i.naturalHeight)return l.img=i}
   return null})()}
 // Adianta as capas das lombadas visíveis (e das próximas), para abrirem sem espera.
-const olho='IntersectionObserver'in window&&!navigator.connection?.saveData?new IntersectionObserver(es=>es.forEach(e=>{
-  if(e.isIntersecting){olho.unobserve(e.target);buscaCapa(livros[e.target.dataset.id])}}),{rootMargin:'300px'}):null;
+// No modo Capas, cada capa é baixada quando chega perto da tela, mesmo com economia de dados: é o que se pediu para ver.
+const poupa=navigator.connection?.saveData,olho='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){olho.unobserve(e.target);const l=livros[e.target.dataset.id];modo==='capas'?poeCapa(l,e.target.firstChild):buscaCapa(l)}}),{rootMargin:'300px'}):null;
 function capa(l){const c=$('span','capa');c.style.cssText=`background:${l.cor[0]};color:${l.cor[1]}`;
   c.append($('span','capa-t',l.titulo),$('span','capa-a',curtoA(l.autor)));c.style.setProperty('--faixa',l.cor[2]);
   if(l.img){l.img.classList.remove('surge');c.append(l.img)}
-  else buscaCapa(l).then(i=>{if(i&&c.isConnected){i.classList.add('surge');c.append(i)}});
+  else if(modo!=='capas'||!olho)poeCapa(l,c);
   return c}
+function poeCapa(l,c){buscaCapa(l).then(i=>{if(i&&c.isConnected){i.classList.add('surge');c.append(i)}})}
 function sobren(a){if(/Mello e Silva$/.test(a))return 'Mello e Silva';
   const n=(partes(a)[0]||'').replace(/\s+et al\.?$/,'').replace(/,?\s+Jr\.?$/,'');
   return(n.match(/((Du|De|Le|Van|Von) )?\S+( (Júnior|Filho|Neto))?$/)||[''])[0]}
 function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.titulo} · ${curtoA(l.autor)}`;b.setAttribute('aria-label',b.title);
   const ab=aberto===l.id;b.setAttribute('aria-expanded',ab);
-  b.style.cssText=`height:${l.alt}px;--w:${l.larg}px;--c:${Math.round(l.alt*(l.prop_capa||.67))}px`;
-  if(ab)b.append(capa(l));
+  b.style.cssText=`height:${l.alt}px;--w:${l.larg}px;--c:${Math.round(l.alt*(l.prop_capa||.67))}px;--p:${l.prop_capa||.67}`;
+  if(ab||modo==='capas')b.append(capa(l));
   else if(l.lombada){const s=$('span','lombada foto'),i=l.foto||=new Image();s.style.background=l.tom;if(!i.src){i.alt='';i.loading='lazy';i.draggable=false;i.src=l.lombada}
     i.onerror=()=>{delete l.lombada;b.replaceWith(livro(l))};s.append(i);b.append(s)}
   else{const s=$('span','lombada tipo'+(l.h>>>9)%4);s.style.cssText=`background:${l.cor[0]};color:${l.cor[1]};--faixa:${l.cor[2]}`;
@@ -60,14 +62,14 @@ function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.tit
     const t=$('span','lt',curto);t.style.fontSize=fs+'px';t.style.maxHeight=esp+'px';if(duas)t.style.whiteSpace='normal';s.append(t);
     if(l.larg>=26)s.append($('span','la',sobren(l.autor)));
     b.append(s)}
-  if(!l.busca)olho?.observe(b);b.onpointerenter=()=>buscaCapa(l);
+  if(modo==='capas'?!l.img:!l.busca&&!poupa)olho?.observe(b);b.onpointerenter=()=>buscaCapa(l);
   b.onclick=()=>{aberto=ab?null:l.id;desenha(l.id)};return b}
 function ficha(l){const d=$('div','ficha');const x=$('button','fechar','×');x.setAttribute('aria-label','Fechar');x.onclick=()=>{aberto=null;desenha(l.id)};
   const linha=[l.editora,l.ano,l.paginas&&l.paginas+' p.',l.idioma].filter(Boolean).join(' · ');
   d.append(x,$('h4','',l.titulo),$('p','ficha-a',l.autor));if(linha)d.append($('p','ficha-d',linha));if(l.nota)d.append($('p','ficha-n',l.nota));return d}
 // Redesenha sem mover a página: a altura fica presa durante a troca e a prateleira tocada volta ao mesmo lugar na tela.
 function desenha(foco){
-  const topo=()=>raiz.querySelector(`[data-id="${foco}"]`)?.closest('.prateleira').getBoundingClientRect().top;
+  const topo=()=>raiz.querySelector(`[data-id="${foco}"]`)?.closest(modo==='capas'?'.livro':'.prateleira').getBoundingClientRect().top;
   const antes=foco==null?null:topo();raiz.style.minHeight=raiz.offsetHeight+'px';
   monta(foco);
   raiz.style.minHeight='';
@@ -88,9 +90,14 @@ function monta(foco){
       else g.forEach(l=>p.append(livro(l)));
       p.classList.toggle('dividida',div);s.append(p);
       const a=g.find(l=>l.id===aberto);if(a)s.append(ficha(a));raiz.append(s);p.scrollLeft=pos[n]||0}
+    else if(modo==='capas'){const v=$('div','vitrine'+(div?' dividida':''));
+      // Cada livro tem a sua parte da tábua; a etiqueta da sub-área fica sob o primeiro livro dela.
+      (div?gs:[['',g]]).forEach(([k,x])=>x.forEach((l,i)=>{const n=$('div','nicho'),t=$('div','tabua');t.append(livro(l));n.append(t);
+        if(div)n.append($('span','etiqueta',i?'':k));v.append(n);if(l.id===aberto)v.append(ficha(l))}));
+      s.append(v);raiz.append(s)}
     else{const u=$('ul','lista');(div?gs:[['',g]]).forEach(([k,x])=>{if(k)u.append($('li','li-sub',k));x.forEach(l=>{const li=$('li');li.append($('span','li-t',l.titulo),$('span','li-a',l.autor));u.append(li)})});s.append(u);raiz.append(s)}}
-  if(foco!=null){const b=raiz.querySelector(`[data-id="${foco}"]`);if(b){b.focus({preventScroll:true});const p=b.closest('.prateleira'),m=b.offsetLeft-p.offsetLeft;
-    if(aberto===foco){b.style.animation='none';const w=b.offsetWidth;if(m<p.scrollLeft||m+w>p.scrollLeft+p.clientWidth)p.scrollLeft=m-(p.clientWidth-w)/2}}}}
+  if(foco!=null){const b=raiz.querySelector(`[data-id="${foco}"]`);if(b){b.focus({preventScroll:true});const p=b.closest('.prateleira'),m=p&&b.offsetLeft-p.offsetLeft;
+    if(p&&aberto===foco){b.style.animation='none';const w=b.offsetWidth;if(m<p.scrollLeft||m+w>p.scrollLeft+p.clientWidth)p.scrollLeft=m-(p.clientWidth-w)/2}}}}
 busca.oninput=()=>{aberto=null;desenha()};
 document.querySelectorAll('[data-modo]').forEach(b=>b.onclick=()=>{modo=b.dataset.modo;aberto=null;document.querySelectorAll('[data-modo]').forEach(o=>o.setAttribute('aria-pressed',o===b));desenha()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&aberto!=null){const i=aberto;aberto=null;desenha(i)}});

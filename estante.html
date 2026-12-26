@@ -44,6 +44,17 @@ main{max-width:800px;margin:0 auto;padding:0 1rem 4rem}
 .capa .surge{animation:surge .2s}
 @keyframes surge{from{opacity:0}}
 .capa:has(img)::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #0002,inset 7px 0 8px -6px #0005}
+/* Modo Capas: capas de frente, em quantas prateleiras couberem. A ficha ocupa a linha abaixo do livro aberto. */
+.vitrine{display:grid;grid-template-columns:repeat(auto-fill,minmax(122px,1fr));grid-auto-flow:dense;row-gap:1.3rem;overflow-x:clip}.vitrine.dividida{row-gap:.7rem}
+.nicho{display:flex;flex-direction:column;min-width:0}
+.tabua{flex:1;display:flex;align-items:flex-end;position:relative;padding-top:8px;border-bottom:2px solid #000}
+.tabua::after{content:"";position:absolute;left:0;bottom:-2px;width:100vw;height:2px;background:#000}
+.vitrine .etiqueta{position:static;align-self:auto;white-space:normal;height:2.4em;padding:.35rem .5rem .3rem 0}
+.capas .livro,.capas .livro[aria-expanded=true]{width:min(100% - 12px,calc(var(--c)*.64));height:auto!important;aspect-ratio:var(--p);margin:0;animation:none;z-index:1}
+.capas .livro[aria-expanded=true]{outline:3px solid #000;outline-offset:-3px}
+.capas .capa{padding:9px 8px 22px}.capas .capa::before{height:14px}.capas .capa-t{font-size:11.5px;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6}.capas .capa-a{font-size:9px}
+.vitrine .ficha{grid-column:1/-1;padding:.4rem 2.8rem .9rem 0}
+@media(max-width:600px){.vitrine{grid-template-columns:repeat(3,1fr)}}
 .ficha{position:relative;padding:1rem 2.8rem 0 0}.ficha h4{font-family:var(--fonte-titulo);font-size:1.35rem;line-height:1.2;margin:0}
 .ficha p{margin:.25rem 0 0}.ficha-d,.ficha-n{color:var(--texto-3);font-size:.92rem}
 .fechar{position:absolute;right:0;top:.6rem;width:40px;height:40px;border:0;background:none;font-size:1.6rem;cursor:pointer}
@@ -83,6 +94,7 @@ footer{max-width:800px;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var
     <h2>Estante</h2>
     <div class="modos" role="group" aria-label="Forma de ver">
       <button data-modo="lombadas" aria-pressed="true">Lombadas</button>
+      <button data-modo="capas" aria-pressed="false">Capas</button>
       <button data-modo="em-lista" aria-pressed="false">Lista</button>
     </div>
   </div>
@@ -93,6 +105,6 @@ footer{max-width:800px;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var
 
 <footer><p>© 2026 Guilherme Olímpio Fagundes · <a href="blog.html">Blog</a></p></footer>
 
-<script src="estante.js?v=f61e41ce"></script>
+<script src="estante.js?v=2c344b8d"></script>
 </body>
 </html>
