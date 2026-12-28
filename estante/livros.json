@@ -2467,7 +2467,9 @@
   "lombada": "estante/lombadas/como-se-faz-uma-tese.webp",
   "prop": 0.052,
   "tom": "#a3afa1",
-  "altura_foto": 19
+  "altura_foto": 19,
+  "capa": "estante/capas/como-se-faz-uma-tese.webp",
+  "prop_capa": 0.604
  },
  {
   "titulo": "Probabilidade: um curso introdutório",
@@ -2931,14 +2933,15 @@
   "titulo": "Sociologia e história",
   "autor": "Peter Burke",
   "assunto": "História social",
-  "editora": "Afrontamento",
+  "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9789723602302",
   "lombada": "estante/lombadas/sociologia-e-historia.webp",
   "prop": 0.037,
   "tom": "#caced9",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/sociologia-e-historia.webp",
+  "prop_capa": 0.66
  },
  {
   "titulo": "Lógicas da história",
@@ -3603,7 +3606,12 @@
   "lombada": "estante/lombadas/1984.webp",
   "prop": 0.152,
   "tom": "#786260",
-  "altura_foto": 25.5
+  "altura_foto": 25.5,
+  "capa": "estante/capas/1984-antofagica.webp",
+  "prop_capa": 0.677,
+  "isbn": "9786586490169",
+  "ano": 2021,
+  "paginas": 440
  },
  {
   "titulo": "Jamais fomos modernos",
@@ -3969,7 +3977,9 @@
   "lombada": "estante/lombadas/fausto.webp",
   "prop": 0.123,
   "tom": "#b3a271",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/fausto-primeira.webp",
+  "prop_capa": 0.636
  },
  {
   "titulo": "Fausto: segunda parte",
@@ -3981,7 +3991,9 @@
   "lombada": "estante/lombadas/fausto-2.webp",
   "prop": 0.222,
   "tom": "#cfd2d6",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/fausto-segunda.webp",
+  "prop_capa": 0.635
  },
  {
   "titulo": "O hobbit",
@@ -4227,7 +4239,9 @@
   "lombada": "estante/lombadas/o-antigo-regime-e-a-revolucao.webp",
   "prop": 0.097,
   "tom": "#c9c9c1",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/o-antigo-regime-e-a-revolucao.webp",
+  "prop_capa": 0.675
  },
  {
   "titulo": "Reflexões sobre a Revolução na França",
@@ -4408,7 +4422,9 @@
   "lombada": "estante/lombadas/forcas-armadas-e-politica-no-brasil.webp",
   "prop": 0.093,
   "tom": "#ce4548",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/forcas-armadas-e-politica-no-brasil.webp",
+  "prop_capa": 0.653
  },
  {
   "titulo": "Outsiders",
@@ -4521,7 +4537,9 @@
   "lombada": "estante/lombadas/sermoes-de-quarta-feira-de-cinza.webp",
   "prop": 0.057,
   "tom": "#cdbd84",
-  "altura_foto": 16
+  "altura_foto": 16,
+  "capa": "estante/capas/sermoes-de-quarta-feira-de-cinza.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Assim falou Zaratustra",
@@ -5085,7 +5103,9 @@
   "lombada": "estante/lombadas/friedrich-engels.webp",
   "prop": 0.082,
   "tom": "#d9d5d2",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/friedrich-engels.webp",
+  "prop_capa": 0.69
  },
  {
   "titulo": "A teoria comunista do direito",
@@ -5252,7 +5272,9 @@
   "lombada": "estante/lombadas/critica-do-programa-de-gotha.webp",
   "prop": 0.04,
   "tom": "#d2c45e",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/critica-do-programa-de-gotha.webp",
+  "prop_capa": 0.661
  },
  {
   "titulo": "Sobre a questão judaica",
@@ -5651,13 +5673,15 @@
   "editora": "Cambridge University Press",
   "idioma": "inglês",
   "subarea": "Análise de redes",
-  "isbn": "9781108474146",
-  "ano": 2018,
-  "paginas": 487,
+  "isbn": "9780521174800",
+  "ano": 2011,
+  "paginas": 420,
   "lombada": "estante/lombadas/exploratory-social-network-analysis-with-pajek.webp",
   "prop": 0.14,
   "tom": "#575c5f",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/exploratory-social-network-analysis-with-pajek.webp",
+  "prop_capa": 0.681
  },
  {
   "titulo": "Métodos estruturalistas nas ciências sociais",
@@ -5753,7 +5777,9 @@
   "lombada": "estante/lombadas/metodologia-cientifica-em-ciencias-sociais.webp",
   "prop": 0.08,
   "tom": "#baa363",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/metodologia-cientifica-em-ciencias-sociais.webp",
+  "prop_capa": 0.704
  },
  {
   "titulo": "Metodologia da pesquisa em ciências sociais",
@@ -5876,7 +5902,9 @@
   "lombada": "estante/lombadas/etnografia.webp",
   "prop": 0.098,
   "tom": "#c3c6c8",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/etnografia.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Data Analysis in Qualitative Research",
@@ -5942,15 +5970,18 @@
  },
  {
   "titulo": "Introdução elementar às técnicas do cálculo diferencial e integral",
-  "autor": "",
+  "autor": "Carlos E. I. Carneiro, Carmen P. C. Prado e Silvio R. A. Salinas",
   "assunto": "Métodos",
-  "editora": "",
+  "editora": "Livraria da Física",
   "idioma": "português",
   "subarea": "Métodos estatísticos",
   "lombada": "estante/lombadas/introducao-elementar-as-tecnicas-do-calculo-dife.webp",
   "prop": 0.03,
   "tom": "#711817",
-  "altura_foto": 24
+  "altura_foto": 24,
+  "capa": "estante/capas/introducao-elementar-as-tecnicas-do-calculo-diferencial-e-integral.webp",
+  "prop_capa": 0.685,
+  "isbn": "9788588325869"
  },
  {
   "titulo": "A pesquisa qualitativa: enfoques epistemológicos e metodológicos",
@@ -6011,7 +6042,9 @@
   "lombada": "estante/lombadas/metodos-quantitativos-em-ciencia-politica.webp",
   "prop": 0.073,
   "tom": "#cfcccb",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/metodos-quantitativos-em-ciencia-politica.webp",
+  "prop_capa": 0.682
  },
  {
   "titulo": "Análise de dados através de métodos de estatística multivariada",
@@ -6042,18 +6075,20 @@
  },
  {
   "titulo": "Noções de probabilidade e estatística",
-  "autor": "Marcos N. Magalhães e Antonio C. Pedroso de Lima",
+  "autor": "Marcos Nascimento Magalhães e Antonio Carlos Pedroso de Lima",
   "assunto": "Métodos",
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Métodos estatísticos",
-  "isbn": "9788531406775",
-  "ano": 2002,
-  "paginas": 420,
+  "isbn": "9786557852309",
+  "ano": 2025,
+  "paginas": 440,
   "lombada": "estante/lombadas/nocoes-de-probabilidade-e-estatistica.webp",
   "prop": 0.117,
   "tom": "#e1ddd7",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/nocoes-de-probabilidade-e-estatistica.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Lógica matemática",
@@ -6079,7 +6114,9 @@
   "lombada": "estante/lombadas/amostragem-probabilistica.webp",
   "prop": 0.04,
   "tom": "#e1dfe0",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/amostragem-probabilistica.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "A arte da estatística",
@@ -6243,7 +6280,9 @@
   "lombada": "estante/lombadas/after-positivism.webp",
   "prop": 0.097,
   "tom": "#d8d784",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/after-positivism.webp",
+  "prop_capa": 0.66
  },
  {
   "titulo": "Advances in Comparative-Historical Analysis",
@@ -6285,7 +6324,9 @@
   "lombada": "estante/lombadas/a-pesquisa-sociologica.webp",
   "prop": 0.075,
   "tom": "#aec169",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/a-pesquisa-sociologica.webp",
+  "prop_capa": 0.677
  },
  {
   "titulo": "Data Analysis for Social Science",
@@ -7649,7 +7690,9 @@
   "lombada": "estante/lombadas/kafka.webp",
   "prop": 0.173,
   "tom": "#745b93",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/kafka.webp",
+  "prop_capa": 0.691
  },
  {
   "titulo": "Monadologia e sociologia",
