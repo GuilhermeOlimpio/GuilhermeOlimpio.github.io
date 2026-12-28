@@ -1337,7 +1337,9 @@
   "lombada": "estante/lombadas/politica-e-trabalho-no-brasil.webp",
   "prop": 0.049,
   "tom": "#dcc9b2",
-  "altura_foto": 21.0
+  "altura_foto": 21.0,
+  "capa": "estante/capas/politica-e-trabalho-no-brasil.webp",
+  "prop_capa": 0.67
  },
  {
   "titulo": "Getúlio: dos anos de formação à conquista do poder (1882-1930)",
@@ -4171,7 +4173,9 @@
   "lombada": "estante/lombadas/reflexoes-sobre-a-revolucao-na-franca.webp",
   "prop": 0.077,
   "tom": "#252624",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/reflexoes-sobre-a-revolucao-na-franca.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Do contrato social",
@@ -4251,7 +4255,9 @@
   "lombada": "estante/lombadas/o-reformismo-e-a-contrarrevolucao.webp",
   "prop": 0.103,
   "tom": "#eae2de",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/o-reformismo-e-a-contrarrevolucao.webp",
+  "prop_capa": 0.648
  },
  {
   "titulo": "Como a democracia chega ao fim",
@@ -4265,7 +4271,9 @@
   "lombada": "estante/lombadas/como-a-democracia-chega-ao-fim.webp",
   "prop": 0.08,
   "tom": "#c16d6a",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/como-a-democracia-chega-ao-fim.webp",
+  "prop_capa": 0.659
  },
  {
   "titulo": "Reindustrialização: para o desenvolvimento brasileiro",
@@ -4552,7 +4560,9 @@
   "lombada": "estante/lombadas/coronelismo-enxada-e-voto.webp",
   "prop": 0.105,
   "tom": "#e9de4b",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/coronelismo-enxada-e-voto.webp",
+  "prop_capa": 0.674
  },
  {
   "titulo": "Estado e democracia",
@@ -5184,7 +5194,9 @@
   "lombada": "estante/lombadas/manifesto-comunista-e-teses-de-abril.webp",
   "prop": 0.033,
   "tom": "#f8b684",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/manifesto-comunista-e-teses-de-abril.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "O 18 de brumário de Luís Bonaparte",
@@ -5195,7 +5207,9 @@
   "lombada": "estante/lombadas/o-18-de-brumario-de-luis-bonaparte.webp",
   "prop": 0.05,
   "tom": "#e584b0",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/o-18-de-brumario-de-luis-bonaparte.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Crítica da filosofia do direito de Hegel",
@@ -5237,7 +5251,9 @@
   "lombada": "estante/lombadas/as-lutas-de-classes-na-franca.webp",
   "prop": 0.057,
   "tom": "#261373",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/as-lutas-de-classes-na-franca.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "Lutas de classes na Alemanha",
@@ -5251,7 +5267,9 @@
   "lombada": "estante/lombadas/lutas-de-classes-na-alemanha.webp",
   "prop": 0.03,
   "tom": "#6493a8",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/lutas-de-classes-na-alemanha.webp",
+  "prop_capa": 0.538
  },
  {
   "titulo": "A origem da família, da propriedade privada e do Estado",
@@ -5463,7 +5481,9 @@
   "lombada": "estante/lombadas/democracia-e-luta-de-classes.webp",
   "prop": 0.063,
   "tom": "#d8d3c6",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/democracia-e-luta-de-classes.webp",
+  "prop_capa": 0.736
  },
  {
   "titulo": "Cadernos filosóficos",
@@ -5504,7 +5524,9 @@
   "lombada": "estante/lombadas/o-que-fazer.webp",
   "prop": 0.068,
   "tom": "#bc4f75",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/o-que-fazer.webp",
+  "prop_capa": 0.742
  },
  {
   "titulo": "Analyzing Social Networks (2ª ed.)",
@@ -5615,7 +5637,9 @@
   "lombada": "estante/lombadas/politica-comparada.webp",
   "prop": 0.182,
   "tom": "#95b1c2",
-  "altura_foto": 25.5
+  "altura_foto": 25.5,
+  "capa": "estante/capas/politica-comparada.webp",
+  "prop_capa": 0.691
  },
  {
   "titulo": "Metodologia científica em ciências sociais",
