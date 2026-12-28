@@ -5,11 +5,11 @@ const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCas
 // fundo, texto, faixa
 const CORES=[['#b3261e','#fff','#f2d7b6'],['#17345c','#fff','#e8b23a'],['#f3efe4','#111','#b3261e'],['#e0a21b','#111','#111'],['#1f5b3f','#fff','#f3efe4'],['#111','#fff','#b3261e'],['#d9d9d6','#111','#444'],['#d4581f','#fff','#17345c'],['#5a2a4d','#fff','#e0a21b'],['#3f7fa8','#fff','#fff'],['#fff','#111','#1f5b3f'],['#6d4a32','#fff','#e8d9bd'],['#a9c3b0','#111','#1f5b3f'],['#27464a','#fff','#d4581f']];
 const raiz=document.getElementById('estantes'),busca=document.getElementById('busca'),areas=document.getElementById('areas');
-let area='',sub='',modo='lombadas',aberto=null;
+let area='',sub='',modo='lombadas',ordem='assunto',aberto=null;
 let dados;
 try{const r=await fetch('estante/livros.json',{cache:'no-cache'});if(!r.ok)throw 0;dados=await r.json()}
 catch(e){raiz.textContent='Não foi possível carregar a estante agora.';return}
-const partes=a=>(a||'').split(/, | e /),curtoA=a=>partes(a).length>3?partes(a)[0]+' et al.':a||'';
+const partes=a=>(a||'').split(/, (?!Jr)| e (?!Silva$)/),curtoA=a=>partes(a).length>3?partes(a)[0]+' et al.':a||'';
 const livros=dados.map((l,i)=>{const h=hash(l.titulo+l.autor);const p=l.paginas||180+h%420;
   // 12 px por cm; com foto da lombada, a grossura é a do livro.
   const alt=Math.round(Math.max(172,Math.min(300,(l.altura_foto||l.altura||20+(h>>>5)%4)*12)));
@@ -21,6 +21,7 @@ let ant=-1;livros.forEach(l=>{let c=l.h%CORES.length;if(c===ant)c=(c+5)%CORES.le
 // Sub-áreas de um grupo de livros, da maior para a menor; quem não tem fica por último, sem etiqueta.
 const subs=g=>{const m=new Map();g.forEach(l=>{const k=l.subarea===l.assunto?'':l.subarea||'';m.set(k,[...(m.get(k)||[]),l])});return[...m].sort((a,b)=>!a[0]-!b[0]||b[1].length-a[1].length)};
 const subareas=$('div');subareas.id='subareas';areas.after(subareas);
+const letras=$('div');letras.id='letras';letras.setAttribute('aria-label','Ir para a letra');subareas.after(letras);
 const conta=n=>livros.filter(l=>l.assunto===n).length;
 const nomes=[...new Set(livros.map(l=>l.assunto))].sort((a,b)=>conta(b)-conta(a));
 
@@ -47,9 +48,25 @@ function capa(l){const c=$('span','capa');c.style.cssText=`background:${l.cor[0]
   else if(modo!=='capas'||!olho)poeCapa(l,c);
   return c}
 function poeCapa(l,c){buscaCapa(l).then(i=>{if(i&&c.isConnected){i.classList.add('surge');c.append(i)}})}
-function sobren(a){if(/Mello e Silva$/.test(a))return 'Mello e Silva';
-  const n=(partes(a)[0]||'').replace(/\s+et al\.?$/,'').replace(/,?\s+Jr\.?$/,'');
-  return(n.match(/((Du|De|Le|Van|Von) )?\S+( (Júnior|Filho|Neto))?$/)||[''])[0]}
+function sobren(a){const n=(partes(a)[0]||'').replace(/\s+et al\.?$/,'').replace(/,?\s+Jr\.?$/,'');
+  // Nomes que a regra do último sobrenome erraria.
+  const x=n.match(/(Mello e Silva|García (Márquez|Canclini)|Dávila Bolliger|^Sun Tzu|^Vogliamo tutto)$/);if(x)return x[0];
+  return(n.match(/((Du|De|Di|Le|Van|Von) )?\S+( (Júnior|Junior|Filho|Neto))?$/)||[''])[0]}
+// Ordem por autor: sobrenome do primeiro autor, depois o prenome; dentro do autor, o título sem o artigo.
+const semArtigo=t=>norm(t).replace(/^(os?|as?|um|uma|the|an|les?|la|l'|el|los|las)\s*(?<=\s|')/,'').replace(/^[^a-z0-9]+/,'');
+livros.forEach(l=>{l.sob=sobren(l.autor);l.ka=l.sob?norm(l.sob)+'|'+norm(l.autor).split(/[\s.]/)[0]:'';l.kt=semArtigo(l.titulo)});
+const cmp=new Intl.Collator('pt',{numeric:true}).compare;
+const porAutor=(a,b)=>!a.ka-!b.ka||cmp(a.ka,b.ka)||cmp(a.kt,b.kt);
+// Livros já ordenados -> [[autor, livros]].
+const autores=g=>{const r=[];let k=null;g.forEach(l=>{if(l.ka!==k){k=l.ka;r.push([l.ka?partes(l.autor)[0]:'',[]])}r[r.length-1][1].push(l)});return r};
+// Nas lombadas, só leva etiqueta o autor cujos livros ocupam a largura do nome; os outros ficam juntos, sem etiqueta.
+const autoresLargos=g=>{const r=[];autores(g).forEach(([n,x])=>{const cabe=n&&x.reduce((s,l)=>s+l.larg+2,0)>n.length*6.6+4;
+  if(cabe)r.push([n,x]);else if(r.length&&!r[r.length-1][0])r[r.length-1][1].push(...x);else r.push(['',[...x]])});return r};
+// Seções da tela: [nome, livros, grupos com etiqueta].
+function secoes(vis){
+  if(ordem==='assunto')return nomes.map(n=>{const g=vis.filter(l=>l.assunto===n);return[n,g,sub?[['',g]]:subs(g)]}).filter(x=>x[1].length);
+  const m=new Map();[...vis].sort(porAutor).forEach(l=>{const k=l.ka?l.ka[0].toUpperCase():'Sem autor indicado';m.set(k,[...(m.get(k)||[]),l])});
+  return[...m].map(([k,g])=>[k,g,modo==='lombadas'?autoresLargos(g):modo==='capas'?autores(g):[['',g]]])}
 function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.titulo} · ${curtoA(l.autor)}`;b.setAttribute('aria-label',b.title);
   const ab=aberto===l.id;b.setAttribute('aria-expanded',ab);
   b.style.cssText=`height:${l.alt}px;--w:${l.larg}px;--c:${Math.round(l.alt*(l.prop_capa||.67))}px;--p:${l.prop_capa||.67}`;
@@ -66,7 +83,12 @@ function livro(l){const b=$('button','livro');b.dataset.id=l.id;b.title=`${l.tit
   b.onclick=()=>{aberto=ab?null:l.id;desenha(l.id)};return b}
 function ficha(l){const d=$('div','ficha');const x=$('button','fechar','×');x.setAttribute('aria-label','Fechar');x.onclick=()=>{aberto=null;desenha(l.id)};
   const linha=[l.editora,l.ano,l.paginas&&l.paginas+' p.',l.idioma].filter(Boolean).join(' · ');
-  d.append(x,$('h4','',l.titulo),$('p','ficha-a',l.autor));if(linha)d.append($('p','ficha-d',linha));if(l.nota)d.append($('p','ficha-n',l.nota));return d}
+  const pa=$('p','ficha-a');
+  // Tocar num autor mostra todos os livros dele.
+  let resto=l.autor||'';partes(l.autor).filter(Boolean).forEach(n=>{const k=resto.indexOf(n);if(k)pa.append(resto.slice(0,k));resto=resto.slice(k+n.length);
+    const t=livros.filter(o=>partes(o.autor).includes(n)).length;
+    if(t>1){const b=$('button','autor',n);b.title=`Ver os ${t} livros`;b.onclick=()=>{busca.value=n;area=sub='';aberto=null;desenha();busca.scrollIntoView({block:'center'})};pa.append(b)}else pa.append(n)});
+  d.append(x,$('h4','',l.titulo),pa);if(linha)d.append($('p','ficha-d',linha));if(l.nota)d.append($('p','ficha-n',l.nota));return d}
 // Redesenha sem mover a página: a altura fica presa durante a troca e a prateleira tocada volta ao mesmo lugar na tela.
 function desenha(foco){
   const topo=()=>raiz.querySelector(`[data-id="${foco}"]`)?.closest(modo==='capas'?'.livro':'.prateleira').getBoundingClientRect().top;
@@ -80,10 +102,11 @@ function monta(foco){
   subareas.replaceChildren(...(area?subs(livros.filter(l=>l.assunto===area)).filter(([n])=>n).map(([n,g])=>chipSub(n,g.length)):[]));
   const q=norm(busca.value.trim());
   const vis=livros.filter(l=>(!area||l.assunto===area)&&(!sub||l.subarea===sub)&&(!q||norm(l.titulo+' '+l.autor+' '+(l.editora||'')+' '+(l.subarea||'')).includes(q)));
-  olho?.disconnect();raiz.replaceChildren();raiz.className=modo;
+  olho?.disconnect();letras.replaceChildren();raiz.replaceChildren();raiz.className=modo;
   if(!vis.length){raiz.append($('p','vazio','Nenhum livro encontrado.'));return}
-  for(const n of nomes){const g=vis.filter(l=>l.assunto===n);if(!g.length)continue;
-    const gs=subs(g),div=!sub&&gs.some(([k])=>k);
+  const secs=secoes(vis);
+  if(ordem==='autor'&&secs.length>1)letras.append(...secs.map(([n],i)=>{const b=$('button','area',n[1]?'Sem autor':n);b.onclick=()=>raiz.children[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return b}));
+  for(const[n,g,gs]of secs){const div=gs.some(([k])=>k);
     const larga=g.reduce((s,l)=>s+l.larg+2,0)>300;const s=$('section','secao'+(larga?'':' curta')),h=$('h3'),ht=$('span','',n);ht.append($('sup','',g.length));h.append(ht);s.append(h);
     if(modo==='lombadas'){const p=$('div','prateleira');p.dataset.a=n;p.style.minHeight=(larga?Math.max(...g.map(l=>l.alt)):288)+14+'px';
       if(div)for(const[k,x]of gs){const gr=$('div','grupo'),f=$('div','fila');x.forEach(l=>f.append(livro(l)));gr.append(f,$('span','etiqueta',k));p.append(gr)}
@@ -100,6 +123,7 @@ function monta(foco){
     if(p&&aberto===foco){b.style.animation='none';const w=b.offsetWidth;if(m<p.scrollLeft||m+w>p.scrollLeft+p.clientWidth)p.scrollLeft=m-(p.clientWidth-w)/2}}}}
 busca.oninput=()=>{aberto=null;desenha()};
 document.querySelectorAll('[data-modo]').forEach(b=>b.onclick=()=>{modo=b.dataset.modo;aberto=null;document.querySelectorAll('[data-modo]').forEach(o=>o.setAttribute('aria-pressed',o===b));desenha()});
+document.querySelectorAll('[data-ordem]').forEach(b=>b.onclick=()=>{ordem=b.dataset.ordem;aberto=null;document.querySelectorAll('[data-ordem]').forEach(o=>o.setAttribute('aria-pressed',o===b));desenha()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&aberto!=null){const i=aberto;aberto=null;desenha(i)}});
 desenha();
 })();
