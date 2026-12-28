@@ -2313,7 +2313,12 @@
   "lombada": "estante/lombadas/historia-da-vida-privada-2.webp",
   "prop": 0.188,
   "tom": "#bcbfc5",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/historia-da-vida-privada-2.webp",
+  "prop_capa": 0.674,
+  "isbn": "9788535914092",
+  "ano": 2009,
+  "paginas": 680
  },
  {
   "titulo": "História da vida privada 3: da Renascença ao Século das Luzes",
@@ -2338,7 +2343,9 @@
   "lombada": "estante/lombadas/historia-social-e-economica-da-idade-media.webp",
   "prop": 0.082,
   "tom": "#c7beb3",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/historia-social-e-economica-da-idade-media.webp",
+  "prop_capa": 0.683
  },
  {
   "titulo": "Passagens da Antiguidade ao feudalismo",
@@ -3833,7 +3840,7 @@
   "prop_capa": 0.669
  },
  {
-  "titulo": "Um retrato do artista quando jovem",
+  "titulo": "Retrato do artista quando jovem",
   "autor": "James Joyce",
   "assunto": "Literatura europeia",
   "editora": "Folha de S.Paulo",
@@ -3842,7 +3849,9 @@
   "lombada": "estante/lombadas/um-retrato-do-artista-quando-jovem.webp",
   "prop": 0.108,
   "tom": "#879ab6",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/retrato-do-artista-quando-jovem.webp",
+  "prop_capa": 0.682
  },
  {
   "titulo": "Os sofrimentos do jovem Werther",
@@ -3866,7 +3875,9 @@
   "lombada": "estante/lombadas/ferias-de-natal.webp",
   "prop": 0.105,
   "tom": "#bca8a7",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/ferias-de-natal.webp",
+  "prop_capa": 0.66
  },
  {
   "titulo": "Memórias póstumas de Brás Cubas",
@@ -4040,7 +4051,9 @@
   "lombada": "estante/lombadas/morte-e-vida-de-grandes-cidades.webp",
   "prop": 0.125,
   "tom": "#21acd8",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/morte-e-vida-de-grandes-cidades.webp",
+  "prop_capa": 0.729
  },
  {
   "titulo": "Cidade de quartzo: escavando o futuro em Los Angeles",
@@ -4770,7 +4783,12 @@
   "lombada": "estante/lombadas/pedagogia-socialista.webp",
   "prop": 0.095,
   "tom": "#dddcdb",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/pedagogia-socialista.webp",
+  "prop_capa": 0.678,
+  "isbn": "9788577433131",
+  "ano": 2017,
+  "paginas": 320
  },
  {
   "titulo": "Pedagogia da autonomia",
@@ -4855,7 +4873,9 @@
   "lombada": "estante/lombadas/entre-o-fogo-cruzado-e-o-campo-minado.webp",
   "prop": 0.145,
   "tom": "#4a1518",
-  "altura_foto": 26
+  "altura_foto": 26,
+  "capa": "estante/capas/entre-o-fogo-cruzado-e-o-campo-minado.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "O banquete",
@@ -5308,7 +5328,9 @@
   "lombada": "estante/lombadas/os-despossuidos.webp",
   "prop": 0.045,
   "tom": "#b76441",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/os-despossuidos.webp",
+  "prop_capa": 0.69
  },
  {
   "titulo": "Miséria da filosofia",
@@ -5903,7 +5925,7 @@
   "prop_capa": 0.667
  },
  {
-  "titulo": "Os métodos da sociologia",
+  "titulo": "Métodos da sociologia",
   "autor": "Raymond Boudon",
   "assunto": "Métodos",
   "editora": "Editora Vozes",
@@ -5912,7 +5934,10 @@
   "lombada": "estante/lombadas/os-metodos-da-sociologia.webp",
   "prop": 0.038,
   "tom": "#bdab8c",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/metodos-da-sociologia.webp",
+  "prop_capa": 0.649,
+  "paginas": 118
  },
  {
   "titulo": "Pesquisa social: projeto e planejamento",
@@ -7370,7 +7395,9 @@
   "lombada": "estante/lombadas/reforma-trabalhista-no-brasil.webp",
   "prop": 0.057,
   "tom": "#8b7f79",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/reforma-trabalhista-no-brasil.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "O mundo do avesso: verdade e política na era digital",
@@ -7565,7 +7592,9 @@
   "lombada": "estante/lombadas/pensamento-vivido.webp",
   "prop": 0.062,
   "tom": "#98988f",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/pensamento-vivido.webp",
+  "prop_capa": 0.651
  },
  {
   "titulo": "Conversando com Lukács",
@@ -7901,7 +7930,12 @@
   "lombada": "estante/lombadas/o-jardim-secreto.webp",
   "prop": 0.09,
   "tom": "#2e3137",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/o-jardim-secreto.webp",
+  "prop_capa": 0.65,
+  "isbn": "9788563560605",
+  "ano": 2013,
+  "paginas": 344
  },
  {
   "titulo": "Doze anos de escravidão",
