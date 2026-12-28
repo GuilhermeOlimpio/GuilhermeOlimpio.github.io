@@ -1811,7 +1811,9 @@
   "lombada": "estante/lombadas/dom-casmurro-et-les-yeux-de-ressac.webp",
   "prop": 0.118,
   "tom": "#bac7d2",
-  "altura_foto": 18.5
+  "altura_foto": 18.5,
+  "capa": "estante/capas/dom-casmurro-et-les-yeux-de-ressac.webp",
+  "prop_capa": 0.748
  },
  {
   "titulo": "50 contos de Machado de Assis",
@@ -2457,7 +2459,9 @@
   "lombada": "estante/lombadas/probabilidade.webp",
   "prop": 0.077,
   "tom": "#d2d6d2",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/probabilidade.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Geek Girls",
@@ -2522,7 +2526,9 @@
   "lombada": "estante/lombadas/metodos-de-pesquisas-de-survey.webp",
   "prop": 0.148,
   "tom": "#dbc046",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/metodos-de-pesquisas-de-survey.webp",
+  "prop_capa": 0.796
  },
  {
   "titulo": "Analyzing Social Networks Using R",
@@ -2735,7 +2741,9 @@
   "lombada": "estante/lombadas/a-justificacao.webp",
   "prop": 0.152,
   "tom": "#d7dce0",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/a-justificacao.webp",
+  "prop_capa": 0.702
  },
  {
   "titulo": "Os intelectuais: profissionalização, politização, internacionalização",
@@ -3435,7 +3443,9 @@
   "lombada": "estante/lombadas/classes-medias-no-brasil.webp",
   "prop": 0.082,
   "tom": "#e9e9e5",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/classes-medias-no-brasil.webp",
+  "prop_capa": 0.698
  },
  {
   "titulo": "Uma história de desigualdade",
@@ -3877,7 +3887,7 @@
   "altura_foto": 18.5
  },
  {
-  "titulo": "Fundação",
+  "titulo": "Trilogia da Fundação",
   "autor": "Isaac Asimov",
   "assunto": "Literatura de ficção científica",
   "editora": "Aleph",
@@ -3885,7 +3895,9 @@
   "lombada": "estante/lombadas/fundacao.webp",
   "prop": 0.225,
   "tom": "#252629",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/fundacao.webp",
+  "prop_capa": 0.663
  },
  {
   "titulo": "The Adventures of Sherlock Holmes and Other Stories",
@@ -4152,7 +4164,9 @@
   "lombada": "estante/lombadas/valsa-brasileira.webp",
   "prop": 0.062,
   "tom": "#d96149",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/valsa-brasileira.webp",
+  "prop_capa": 0.657
  },
  {
   "titulo": "O Antigo Regime e a Revolução",
@@ -4591,7 +4605,9 @@
   "lombada": "estante/lombadas/elementos-do-estilo-tipografico.webp",
   "prop": 0.127,
   "tom": "#9a1822",
-  "altura_foto": 25.5
+  "altura_foto": 25.5,
+  "capa": "estante/capas/elementos-do-estilo-tipografico.webp",
+  "prop_capa": 0.589
  },
  {
   "titulo": "O poder no pensamento social",
@@ -4944,7 +4960,7 @@
   "altura_foto": 23
  },
  {
-  "titulo": "Capital: essência e aparência",
+  "titulo": "Capital: essência e aparência, vol. 2",
   "autor": "Reinaldo Carcanholo",
   "assunto": "Economia política",
   "editora": "Expressão Popular",
@@ -4952,7 +4968,9 @@
   "lombada": "estante/lombadas/capital.webp",
   "prop": 0.047,
   "tom": "#787d77",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/capital.webp",
+  "prop_capa": 0.675
  },
  {
   "titulo": "Dicionário de economia política marxista",
@@ -5326,7 +5344,9 @@
   "lombada": "estante/lombadas/a-arte-da-pesquisa.webp",
   "prop": 0.132,
   "tom": "#a3c1c6",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/a-arte-da-pesquisa.webp",
+  "prop_capa": 0.668
  },
  {
   "titulo": "La cadre-analyse d'Erving Goffman",
@@ -6001,7 +6021,9 @@
   "lombada": "estante/lombadas/pensamento-alemao-no-seculo-xx.webp",
   "prop": 0.135,
   "tom": "#c0273c",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/pensamento-alemao-no-seculo-xx.webp",
+  "prop_capa": 0.694
  },
  {
   "titulo": "Idealismo alemão",
@@ -7029,7 +7051,9 @@
   "lombada": "estante/lombadas/a-pulsao-plebeia.webp",
   "prop": 0.058,
   "tom": "#a2854d",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/a-pulsao-plebeia.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "Sociologia do trabalho",
@@ -7052,7 +7076,9 @@
   "assunto": "Sociologia",
   "editora": "Brasiliense",
   "idioma": "português",
-  "subarea": "Sociologia do trabalho"
+  "subarea": "Sociologia do trabalho",
+  "capa": "estante/capas/o-que-e-sindicalismo.webp",
+  "prop_capa": 0.654
  },
  {
   "titulo": "Marxismo sociológico",
@@ -7152,7 +7178,9 @@
   "lombada": "estante/lombadas/inteligencia-artificial.webp",
   "prop": 0.083,
   "tom": "#ce9388",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/inteligencia-artificial.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "A cidade inteligente",
@@ -7545,7 +7573,9 @@
   "lombada": "estante/lombadas/eu-robo.webp",
   "prop": 0.088,
   "tom": "#d3d4d8",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/eu-robo.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "O grande Gatsby",
@@ -7585,7 +7615,9 @@
   "lombada": "estante/lombadas/short-stories-by-mario-de-andrade.webp",
   "prop": 0.058,
   "tom": "#5d5f63",
-  "altura_foto": 17
+  "altura_foto": 17,
+  "capa": "estante/capas/short-stories-by-mario-de-andrade.webp",
+  "prop_capa": 0.582
  },
  {
   "titulo": "Short Stories by Monteiro Lobato",
@@ -7600,7 +7632,9 @@
   "lombada": "estante/lombadas/short-stories-by-monteiro-lobato.webp",
   "prop": 0.04,
   "tom": "#4d4f50",
-  "altura_foto": 17
+  "altura_foto": 17,
+  "capa": "estante/capas/short-stories-by-monteiro-lobato.webp",
+  "prop_capa": 0.564
  },
  {
   "titulo": "O jardim secreto",
@@ -7951,7 +7985,11 @@
   "lombada": "estante/lombadas/la-mediterranee.webp",
   "prop": 0.108,
   "tom": "#cdbb15",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/la-mediterranee.webp",
+  "prop_capa": 0.607,
+  "isbn": "9782081416505",
+  "ano": 2017
  },
  {
   "titulo": "Gestão da educação",
