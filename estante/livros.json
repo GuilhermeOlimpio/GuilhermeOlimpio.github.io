@@ -2842,5 +2842,3292 @@
   "lombada": "estante/lombadas/ulysses.webp",
   "prop": 0.175,
   "tom": "#21272f"
+ },
+ {
+  "titulo": "1984",
+  "autor": "George Orwell",
+  "assunto": "Literatura europeia",
+  "editora": "Antofágica",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "Jamais fomos modernos",
+  "autor": "Bruno Latour",
+  "assunto": "Antropologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "isbn": "9788585490386",
+  "ano": 1994,
+  "paginas": 164
+ },
+ {
+  "titulo": "Cotidiano: conhecimento e crítica",
+  "autor": "José Paulo Netto e Maria do Carmo Brant de Carvalho",
+  "assunto": "Filosofia",
+  "editora": "Cortez",
+  "idioma": "português",
+  "isbn": "9788524900921",
+  "ano": 1987,
+  "paginas": 93
+ },
+ {
+  "titulo": "Pele negra, máscaras brancas",
+  "autor": "Frantz Fanon",
+  "assunto": "Filosofia",
+  "editora": "Ubu Editora",
+  "idioma": "português",
+  "isbn": "9786586497182",
+  "ano": 2020,
+  "paginas": 315
+ },
+ {
+  "titulo": "Essencial Eduardo Galeano (caixa com 5 volumes)",
+  "autor": "Eduardo Galeano",
+  "assunto": "Literatura latino-americana",
+  "editora": "L&PM",
+  "idioma": "português",
+  "subarea": "Literatura uruguaia"
+ },
+ {
+  "titulo": "O teatro do bem e do mal",
+  "autor": "Eduardo Galeano",
+  "assunto": "Literatura latino-americana",
+  "editora": "L&PM",
+  "idioma": "português",
+  "subarea": "Literatura uruguaia",
+  "isbn": "9788525428356",
+  "ano": 2003,
+  "paginas": 114
+ },
+ {
+  "titulo": "Bocas do tempo",
+  "autor": "Eduardo Galeano",
+  "assunto": "Literatura latino-americana",
+  "editora": "L&PM",
+  "idioma": "português",
+  "subarea": "Literatura uruguaia",
+  "isbn": "9788525421784",
+  "ano": 2010,
+  "paginas": 375
+ },
+ {
+  "titulo": "A memória e as ciências humanas: um conceito transdisciplinar em pesquisas atuais na Alemanha e no Brasil",
+  "autor": "Helmut Galle e Rainer Schmidt",
+  "assunto": "Sociologia",
+  "editora": "Humanitas",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
+ },
+ {
+  "titulo": "Evolução e vida social",
+  "autor": "Tim Ingold",
+  "assunto": "Antropologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532664228",
+  "ano": 2019,
+  "paginas": 553
+ },
+ {
+  "titulo": "Manual de filosofia política",
+  "autor": "Flamarion Caldeira Ramos, Rúrion Melo e Yara Frateschi",
+  "assunto": "Filosofia",
+  "editora": "Saraiva",
+  "idioma": "português",
+  "isbn": "9788502622005",
+  "paginas": 337
+ },
+ {
+  "titulo": "Batman: a piada mortal",
+  "autor": "Alan Moore e Brian Bolland",
+  "assunto": "História em quadrinhos",
+  "editora": "Panini",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Os sertões",
+  "autor": "Euclides da Cunha",
+  "assunto": "Literatura brasileira",
+  "editora": "Ubu e Edições Sesc",
+  "idioma": "português",
+  "isbn": "9788571260009",
+  "ano": 2018,
+  "paginas": 602
+ },
+ {
+  "titulo": "No caminho de Swann",
+  "autor": "Marcel Proust",
+  "assunto": "Literatura europeia",
+  "editora": "Folha de S.Paulo",
+  "idioma": "português",
+  "subarea": "Literatura francesa"
+ },
+ {
+  "titulo": "O curioso caso de Benjamin Button",
+  "autor": "F. Scott Fitzgerald",
+  "assunto": "Literatura norte-americana",
+  "editora": "Folha de S.Paulo",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Admirável mundo novo",
+  "autor": "Aldous Huxley",
+  "assunto": "Literatura europeia",
+  "editora": "Folha de S.Paulo",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "A morte de Ivan Ilitch",
+  "autor": "Lev Tolstói",
+  "assunto": "Literatura europeia",
+  "editora": "Folha de S.Paulo",
+  "idioma": "português",
+  "subarea": "Literatura russa"
+ },
+ {
+  "titulo": "Um retrato do artista quando jovem",
+  "autor": "James Joyce",
+  "assunto": "Literatura europeia",
+  "editora": "Folha de S.Paulo",
+  "idioma": "português",
+  "subarea": "Literatura irlandesa"
+ },
+ {
+  "titulo": "Os sofrimentos do jovem Werther",
+  "autor": "Johann Wolfgang von Goethe",
+  "assunto": "Literatura europeia",
+  "editora": "Folha de S.Paulo",
+  "idioma": "português",
+  "subarea": "Literatura alemã"
+ },
+ {
+  "titulo": "Férias de Natal",
+  "autor": "W. Somerset Maugham",
+  "assunto": "Literatura europeia",
+  "editora": "Folha de S.Paulo",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "Memórias póstumas de Brás Cubas",
+  "autor": "Machado de Assis",
+  "assunto": "Literatura brasileira",
+  "editora": "Folha de S.Paulo",
+  "idioma": "português",
+  "subarea": "Romance"
+ },
+ {
+  "titulo": "Coração das trevas",
+  "autor": "Joseph Conrad",
+  "assunto": "Literatura europeia",
+  "editora": "Folha de S.Paulo",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "O caçador de histórias",
+  "autor": "Eduardo Galeano",
+  "assunto": "Literatura latino-americana",
+  "editora": "L&PM",
+  "idioma": "português",
+  "subarea": "Literatura uruguaia",
+  "isbn": "9788525434227",
+  "ano": 2016,
+  "paginas": 265
+ },
+ {
+  "titulo": "Poemas e cartas a um jovem poeta",
+  "autor": "Rainer Maria Rilke",
+  "assunto": "Literatura europeia",
+  "editora": "Ediouro",
+  "idioma": "português",
+  "subarea": "Literatura alemã",
+  "isbn": "9788500004179",
+  "ano": 1997
+ },
+ {
+  "titulo": "O príncipe",
+  "autor": "Nicolau Maquiavel",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532645722",
+  "ano": 2013,
+  "paginas": 89
+ },
+ {
+  "titulo": "Ensaios de sociologia da ciência",
+  "autor": "Robert K. Merton",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788573265149",
+  "ano": 2013,
+  "paginas": 303
+ },
+ {
+  "titulo": "Paulo Freire: vida e obra",
+  "autor": "Ana Inês Souza",
+  "assunto": "Sociologia",
+  "editora": "Expressão Popular",
+  "idioma": "português",
+  "subarea": "Sociologia da educação"
+ },
+ {
+  "titulo": "Fundação",
+  "autor": "Isaac Asimov",
+  "assunto": "Literatura de ficção científica",
+  "editora": "Aleph",
+  "idioma": "português"
+ },
+ {
+  "titulo": "The Adventures of Sherlock Holmes and Other Stories",
+  "autor": "Arthur Conan Doyle",
+  "assunto": "Literatura europeia",
+  "editora": "Canterbury Classics",
+  "idioma": "inglês",
+  "subarea": "Literatura inglesa",
+  "isbn": "9781607108702",
+  "ano": 2012
+ },
+ {
+  "titulo": "Fausto: primeira parte",
+  "autor": "Johann Wolfgang von Goethe",
+  "assunto": "Literatura europeia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Literatura alemã"
+ },
+ {
+  "titulo": "Fausto: segunda parte",
+  "autor": "Johann Wolfgang von Goethe",
+  "assunto": "Literatura europeia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Literatura alemã"
+ },
+ {
+  "titulo": "O hobbit",
+  "autor": "J. R. R. Tolkien",
+  "assunto": "Literatura europeia",
+  "editora": "HarperCollins",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "Morte e vida de grandes cidades",
+  "autor": "Jane Jacobs",
+  "assunto": "Sociologia",
+  "editora": "WMF Martins Fontes",
+  "idioma": "português",
+  "subarea": "Sociologia urbana",
+  "isbn": "9788546906413",
+  "ano": 2024,
+  "paginas": 550
+ },
+ {
+  "titulo": "Cidade de quartzo: escavando o futuro em Los Angeles",
+  "autor": "Mike Davis",
+  "assunto": "Sociologia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "subarea": "Sociologia urbana",
+  "isbn": "9788575591321",
+  "ano": 2009,
+  "paginas": 425
+ },
+ {
+  "titulo": "O romance de formação",
+  "autor": "Franco Moretti",
+  "assunto": "Sociologia",
+  "editora": "Todavia",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura",
+  "isbn": "9786580309849",
+  "ano": 2020,
+  "paginas": 445
+ },
+ {
+  "titulo": "Os miseráveis",
+  "autor": "Victor Hugo",
+  "assunto": "Literatura europeia",
+  "editora": "Nova Fronteira",
+  "idioma": "português",
+  "subarea": "Literatura francesa",
+  "isbn": "9788520945384",
+  "ano": 2020,
+  "paginas": 2279
+ },
+ {
+  "titulo": "O povo brasileiro",
+  "autor": "Darcy Ribeiro",
+  "assunto": "Antropologia",
+  "editora": "Global Editora",
+  "idioma": "português",
+  "isbn": "9786556122939",
+  "ano": 2022,
+  "paginas": 530
+ },
+ {
+  "titulo": "Textos básicos de antropologia",
+  "autor": "Celso Castro",
+  "assunto": "Antropologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "isbn": "9788537815908",
+  "ano": 2016,
+  "paginas": 435
+ },
+ {
+  "titulo": "O olhar do turista 3.0",
+  "autor": "John Urry e Jonas Larsen",
+  "assunto": "Sociologia",
+  "editora": "Edições Sesc",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura",
+  "isbn": "9786586111729",
+  "ano": 2022,
+  "paginas": 526
+ },
+ {
+  "titulo": "Introdução à teoria da ciência",
+  "autor": "Chikara Sasaki",
+  "assunto": "Filosofia",
+  "editora": "Edusp",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Ideology and Utopia",
+  "autor": "Karl Mannheim",
+  "assunto": "Sociologia",
+  "editora": "Martino",
+  "idioma": "inglês",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Um antropólogo na cidade",
+  "autor": "Gilberto Velho",
+  "assunto": "Antropologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "isbn": "9788537810286",
+  "ano": 2013,
+  "paginas": 198
+ },
+ {
+  "titulo": "Nietzsche",
+  "autor": "Ullrich Haase",
+  "assunto": "Filosofia",
+  "editora": "Artmed",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Os sentidos do trabalho",
+  "autor": "Ricardo Antunes",
+  "assunto": "Sociologia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "subarea": "Sociologia do trabalho",
+  "isbn": "9786557174449",
+  "ano": 2025,
+  "paginas": 314
+ },
+ {
+  "titulo": "Capitalismo, socialismo e democracia",
+  "autor": "Joseph A. Schumpeter",
+  "assunto": "Economia política",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788595461031",
+  "ano": 2017,
+  "paginas": 613
+ },
+ {
+  "titulo": "Sobre história",
+  "autor": "Eric Hobsbawm",
+  "assunto": "História social",
+  "editora": "Companhia de Bolso",
+  "idioma": "português",
+  "subarea": "História geral",
+  "isbn": "9788580865929",
+  "ano": 2013,
+  "paginas": 307
+ },
+ {
+  "titulo": "Valsa brasileira",
+  "autor": "Laura Carvalho",
+  "assunto": "Economia política",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9788593828638",
+  "ano": 2018,
+  "paginas": 195
+ },
+ {
+  "titulo": "O Antigo Regime e a Revolução",
+  "autor": "Alexis de Tocqueville",
+  "assunto": "História social",
+  "editora": "WMF Martins Fontes",
+  "idioma": "português",
+  "subarea": "Modernidade"
+ },
+ {
+  "titulo": "Reflexões sobre a Revolução na França",
+  "autor": "Edmund Burke",
+  "assunto": "Ciência política",
+  "editora": "Edipro",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Do contrato social",
+  "autor": "Jean-Jacques Rousseau",
+  "assunto": "Filosofia",
+  "editora": "Penguin-Companhia",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Farsa de Inês Pereira, Auto da barca do inferno, Auto da alma e Pranto de Maria Parda",
+  "autor": "Gil Vicente",
+  "assunto": "Teatro",
+  "editora": "Martin Claret",
+  "idioma": "português",
+  "isbn": "9788572325011",
+  "ano": 2007,
+  "paginas": 133
+ },
+ {
+  "titulo": "O que ler na ciência social brasileira (1970-1995), vol. 2: sociologia",
+  "autor": "Sergio Miceli",
+  "assunto": "Sociologia",
+  "editora": "Sumaré e Anpocs",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788585408299",
+  "ano": 1999,
+  "paginas": 340
+ },
+ {
+  "titulo": "História de empresas e desenvolvimento econômico",
+  "autor": "Tamás Szmrecsányi e Ricardo Maranhão",
+  "assunto": "História econômica",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Brasil",
+  "isbn": "9788531406874",
+  "ano": 2002,
+  "paginas": 408
+ },
+ {
+  "titulo": "Memória imaginativa nas lembranças de Erico Verissimo",
+  "autor": "Raimundo Paulino Silva",
+  "assunto": "Sociologia",
+  "editora": "CRV",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura",
+  "isbn": "9786525103266",
+  "ano": 2021
+ },
+ {
+  "titulo": "O reformismo e a contrarrevolução: estudos sobre o Chile",
+  "autor": "Ruy Mauro Marini",
+  "assunto": "Ciência política",
+  "editora": "Expressão Popular",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Como a democracia chega ao fim",
+  "autor": "David Runciman",
+  "assunto": "Ciência política",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9788588808140",
+  "ano": 2018,
+  "paginas": 288
+ },
+ {
+  "titulo": "Reindustrialização: para o desenvolvimento brasileiro",
+  "autor": "Antonio Corrêa de Lacerda",
+  "assunto": "Economia política",
+  "editora": "Contracorrente",
+  "idioma": "português",
+  "isbn": "9786553960565",
+  "ano": 2022,
+  "paginas": 178
+ },
+ {
+  "titulo": "Bitcoin: a utopia tecnocrática do dinheiro apolítico",
+  "autor": "Edemilson Paraná",
+  "assunto": "Sociologia",
+  "editora": "Autonomia Literária",
+  "idioma": "português",
+  "subarea": "Sociologia econômica",
+  "isbn": "9786587233086",
+  "ano": 2020,
+  "paginas": 292
+ },
+ {
+  "titulo": "Curso de linguística geral",
+  "autor": "Ferdinand de Saussure",
+  "assunto": "Linguística",
+  "editora": "Cultrix",
+  "idioma": "português",
+  "isbn": "9788531601026",
+  "ano": 2008,
+  "paginas": 308
+ },
+ {
+  "titulo": "Formação das ciências sociais no Brasil",
+  "autor": "Vamireh Chacon",
+  "assunto": "Sociologia",
+  "editora": "LGE e Editora Unesp",
+  "idioma": "português",
+  "subarea": "Pensamento social"
+ },
+ {
+  "titulo": "Forças armadas e política no Brasil",
+  "autor": "José Murilo de Carvalho",
+  "assunto": "Ciência política",
+  "editora": "Todavia",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Outsiders",
+  "autor": "Howard S. Becker",
+  "assunto": "Sociologia",
+  "editora": "Métailié",
+  "idioma": "francês",
+  "subarea": "Sociologia da cultura",
+  "isbn": "9791022610476",
+  "paginas": 386
+ },
+ {
+  "titulo": "Ciladas da diferença",
+  "autor": "Antônio Flávio Pierucci",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Sociologia política",
+  "isbn": "9788573261349",
+  "ano": 1999,
+  "paginas": 232
+ },
+ {
+  "titulo": "Marx e Engels como historiadores da literatura",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575595411",
+  "ano": 2017,
+  "paginas": 345
+ },
+ {
+  "titulo": "A teoria da alienação em Marx",
+  "autor": "István Mészáros",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575595442",
+  "ano": 2017,
+  "paginas": 464
+ },
+ {
+  "titulo": "A teoria da alienação em Marx",
+  "autor": "István Mészáros",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Cidadãos substituídos por algoritmos",
+  "autor": "Néstor García Canclini",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
+ },
+ {
+  "titulo": "A revolução coreana",
+  "autor": "Paulo G. F. Visentini, Analúcia D. Pereira e Helena H. Melchionna",
+  "assunto": "História social",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "subarea": "Modernidade",
+  "isbn": "9788595462533",
+  "ano": 2018,
+  "paginas": 122
+ },
+ {
+  "titulo": "Sermões de Quarta-feira de Cinza",
+  "autor": "Antônio Vieira",
+  "assunto": "Literatura europeia",
+  "editora": "Editora da Unicamp",
+  "idioma": "português",
+  "subarea": "Literatura portuguesa"
+ },
+ {
+  "titulo": "Assim falou Zaratustra",
+  "autor": "Friedrich Nietzsche",
+  "assunto": "Filosofia",
+  "editora": "Martin Claret",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Ciência e política: duas vocações",
+  "autor": "Max Weber",
+  "assunto": "Sociologia",
+  "editora": "Martin Claret",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788572325066",
+  "ano": 2002,
+  "paginas": 128
+ },
+ {
+  "titulo": "História do estruturalismo (vols. 1 e 2)",
+  "autor": "François Dosse",
+  "assunto": "Filosofia",
+  "editora": "Editora Unesp",
+  "idioma": "português"
+ },
+ {
+  "titulo": "O estruturalismo e a miséria da razão",
+  "autor": "Carlos Nelson Coutinho",
+  "assunto": "Filosofia",
+  "editora": "Expressão Popular",
+  "idioma": "português",
+  "isbn": "9788577431526",
+  "paginas": 224
+ },
+ {
+  "titulo": "A sociologia urbana de Robert E. Park",
+  "autor": "Licia do Prado Valladares",
+  "assunto": "Sociologia",
+  "editora": "Editora UFRJ",
+  "idioma": "português",
+  "subarea": "Sociologia urbana",
+  "isbn": "9788571084216",
+  "ano": 2018
+ },
+ {
+  "titulo": "Estrutura urbana e ecologia humana",
+  "autor": "Mário A. Eufrasio",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Sociologia urbana",
+  "isbn": "9788573261325",
+  "ano": 1999,
+  "paginas": 303
+ },
+ {
+  "titulo": "L'école de Chicago",
+  "autor": "Yves Grafmeyer e Isaac Joseph",
+  "assunto": "Sociologia",
+  "editora": "Flammarion",
+  "idioma": "francês",
+  "subarea": "Sociologia urbana",
+  "isbn": "9782080801043",
+  "ano": 2004,
+  "paginas": 377
+ },
+ {
+  "titulo": "Leviatã",
+  "autor": "Thomas Hobbes",
+  "assunto": "Filosofia",
+  "editora": "Edipro",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Coronelismo, enxada e voto",
+  "autor": "Victor Nunes Leal",
+  "assunto": "Ciência política",
+  "editora": "Companhia das Letras",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Estado e democracia",
+  "autor": "André Singer, Cicero Araujo e Leonardo Belinelli",
+  "assunto": "Ciência política",
+  "editora": "Zahar",
+  "idioma": "português",
+  "isbn": "9788537819012",
+  "ano": 2021,
+  "paginas": 304
+ },
+ {
+  "titulo": "Elementos do estilo tipográfico",
+  "autor": "Robert Bringhurst",
+  "assunto": "Artes",
+  "editora": "Ubu Editora",
+  "idioma": "português"
+ },
+ {
+  "titulo": "O poder no pensamento social",
+  "autor": "Renarde Freire Nobre",
+  "assunto": "Sociologia",
+  "editora": "Editora UFMG",
+  "idioma": "português",
+  "subarea": "Sociologia política",
+  "isbn": "9788570416940",
+  "ano": 2008,
+  "paginas": 184
+ },
+ {
+  "titulo": "Sociologia das religiões",
+  "autor": "Jean-Paul Willaime",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
+ },
+ {
+  "titulo": "Racismo estrutural",
+  "autor": "Silvio Almeida",
+  "assunto": "Sociologia",
+  "editora": "Pólen",
+  "idioma": "português",
+  "subarea": "Estratificação social",
+  "isbn": "9788598349749",
+  "ano": 2019,
+  "paginas": 255
+ },
+ {
+  "titulo": "Pedagogia socialista: legado da revolução de 1917 e desafios atuais",
+  "autor": "Roseli Salete Caldart e Rafael Litvin Villas Bôas",
+  "assunto": "Sociologia",
+  "editora": "Expressão Popular",
+  "idioma": "português",
+  "subarea": "Sociologia da educação"
+ },
+ {
+  "titulo": "Pedagogia da autonomia",
+  "autor": "Paulo Freire",
+  "assunto": "Sociologia",
+  "editora": "Editora Paz e Terra",
+  "idioma": "português",
+  "subarea": "Sociologia da educação",
+  "isbn": "9786555480337",
+  "ano": 2021,
+  "paginas": 191
+ },
+ {
+  "titulo": "Marxismo e filosofia da linguagem",
+  "autor": "Valentin Volóchinov",
+  "assunto": "Linguística",
+  "editora": "Editora 34",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Teorias da etnicidade",
+  "autor": "Philippe Poutignat e Jocelyne Streiff-Fenart",
+  "assunto": "Antropologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788571391956",
+  "ano": 1997,
+  "paginas": 264
+ },
+ {
+  "titulo": "Símbolos que representam a si mesmos",
+  "autor": "Roy Wagner",
+  "assunto": "Antropologia",
+  "editora": "Editora Unesp",
+  "idioma": "português"
+ },
+ {
+  "titulo": "As realidades invisíveis",
+  "autor": "Gonzalo Dávila Bolliger",
+  "assunto": "Literatura brasileira",
+  "editora": "edição do autor",
+  "idioma": "português",
+  "subarea": "Romance",
+  "isbn": "9781095409459",
+  "ano": 2019,
+  "paginas": 432
+ },
+ {
+  "titulo": "Entre o fogo cruzado e o campo minado",
+  "autor": "Palloma Valle Menezes",
+  "assunto": "Sociologia",
+  "editora": "Editora UFRJ",
+  "idioma": "português",
+  "subarea": "Sociologia urbana",
+  "isbn": "9788571084773",
+  "ano": 2023
+ },
+ {
+  "titulo": "O banquete",
+  "autor": "Platão",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Apologia de Sócrates",
+  "autor": "Platão",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9786557131084",
+  "ano": 2021,
+  "paginas": 42
+ },
+ {
+  "titulo": "Dom Casmurro",
+  "autor": "Machado de Assis",
+  "assunto": "Literatura brasileira",
+  "editora": "Martin Claret",
+  "idioma": "português",
+  "subarea": "Romance"
+ },
+ {
+  "titulo": "O existencialismo é um humanismo",
+  "autor": "Jean-Paul Sartre",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532666826",
+  "ano": 2023,
+  "paginas": 53
+ },
+ {
+  "titulo": "A arte da guerra",
+  "autor": "Sun Tzu",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532645739",
+  "ano": 2011,
+  "paginas": 53
+ },
+ {
+  "titulo": "O conceito de angústia",
+  "autor": "Søren Kierkegaard",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532655370",
+  "ano": 2017,
+  "paginas": 218
+ },
+ {
+  "titulo": "O anticristo",
+  "autor": "Friedrich Nietzsche",
+  "assunto": "Filosofia",
+  "editora": "L&PM",
+  "idioma": "português",
+  "isbn": "9788525422859",
+  "ano": 2008,
+  "paginas": 128
+ },
+ {
+  "titulo": "Humano, demasiado humano",
+  "autor": "Friedrich Nietzsche",
+  "assunto": "Filosofia",
+  "editora": "Companhia de Bolso",
+  "idioma": "português"
+ },
+ {
+  "titulo": "O nascimento da tragédia",
+  "autor": "Friedrich Nietzsche",
+  "assunto": "Filosofia",
+  "editora": "Companhia de Bolso",
+  "idioma": "português",
+  "isbn": "9788554516697",
+  "ano": 2020,
+  "paginas": 229
+ },
+ {
+  "titulo": "Ecce homo",
+  "autor": "Friedrich Nietzsche",
+  "assunto": "Filosofia",
+  "editora": "Companhia de Bolso",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Genealogia da moral",
+  "autor": "Friedrich Nietzsche",
+  "assunto": "Filosofia",
+  "editora": "Companhia de Bolso",
+  "idioma": "português"
+ },
+ {
+  "titulo": "A gaia ciência",
+  "autor": "Friedrich Nietzsche",
+  "assunto": "Filosofia",
+  "editora": "Companhia de Bolso",
+  "idioma": "português",
+  "isbn": "9788535920666",
+  "ano": 2012,
+  "paginas": 344
+ },
+ {
+  "titulo": "Crepúsculo dos ídolos",
+  "autor": "Friedrich Nietzsche",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532648334",
+  "ano": 2014
+ },
+ {
+  "titulo": "Além do bem e do mal",
+  "autor": "Friedrich Nietzsche",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532642875",
+  "ano": 2017
+ },
+ {
+  "titulo": "História, natureza, trabalho e educação",
+  "autor": "Karl Marx e Friedrich Engels",
+  "assunto": "Filosofia",
+  "editora": "Expressão Popular",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Cartas sobre O capital",
+  "autor": "Karl Marx e Friedrich Engels",
+  "assunto": "Economia política",
+  "editora": "Expressão Popular",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Dance of the Dialectic: Steps in Marx's Method",
+  "autor": "Bertell Ollman",
+  "assunto": "Filosofia",
+  "editora": "University of Illinois Press",
+  "idioma": "inglês",
+  "isbn": "9780252071188",
+  "ano": 2003,
+  "paginas": 252
+ },
+ {
+  "titulo": "Capital: essência e aparência",
+  "autor": "Reinaldo Carcanholo",
+  "assunto": "Economia política",
+  "editora": "Expressão Popular",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Dicionário de economia política marxista",
+  "autor": "Ben Fine e Alfredo Saad Filho",
+  "assunto": "Economia política",
+  "editora": "Expressão Popular",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Ensaio sobre a teoria do dinheiro de Marx",
+  "autor": "Isaak I. Rubin",
+  "assunto": "Economia política",
+  "editora": "",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Economia política: uma introdução crítica",
+  "autor": "José Paulo Netto e Marcelo Braz",
+  "assunto": "Economia política",
+  "editora": "Cortez",
+  "idioma": "português",
+  "isbn": "9786555550771",
+  "ano": 2021,
+  "paginas": 312
+ },
+ {
+  "titulo": "Friedrich Engels: uma biografia",
+  "autor": "Gustav Mayer",
+  "assunto": "História social",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "subarea": "Modernidade",
+  "isbn": "9786557170267",
+  "ano": 2020,
+  "paginas": 504
+ },
+ {
+  "titulo": "A teoria comunista do direito",
+  "autor": "Hans Kelsen",
+  "assunto": "Filosofia",
+  "editora": "Contracorrente",
+  "idioma": "português",
+  "isbn": "9786588470374",
+  "ano": 2021,
+  "paginas": 313
+ },
+ {
+  "titulo": "Marxismo como ciência social",
+  "autor": "Adriano Codato e Renato Perissinotto",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Mulheres, cultura e política",
+  "autor": "Angela Davis",
+  "assunto": "Sociologia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "subarea": "Sociologia política",
+  "isbn": "9788575595701",
+  "ano": 2017,
+  "paginas": 253
+ },
+ {
+  "titulo": "Os marxistas e a arte",
+  "autor": "Leandro Konder",
+  "assunto": "Filosofia",
+  "editora": "Expressão Popular",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Cadernos do cárcere, vol. 1",
+  "autor": "Antonio Gramsci",
+  "assunto": "Filosofia",
+  "editora": "Civilização Brasileira",
+  "idioma": "português",
+  "isbn": "9786558021100",
+  "ano": 2023,
+  "paginas": 564
+ },
+ {
+  "titulo": "Sentido da dialética",
+  "autor": "Ruy Fausto",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532650238",
+  "ano": 2015,
+  "paginas": 370
+ },
+ {
+  "titulo": "Grundrisse",
+  "autor": "Karl Marx",
+  "assunto": "Economia política",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575593547",
+  "ano": 2015,
+  "paginas": 706
+ },
+ {
+  "titulo": "O capital, livro I",
+  "autor": "Karl Marx",
+  "assunto": "Economia política",
+  "editora": "Boitempo",
+  "idioma": "português"
+ },
+ {
+  "titulo": "A ideologia alemã",
+  "autor": "Karl Marx e Friedrich Engels",
+  "assunto": "Filosofia",
+  "editora": "Expressão Popular",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Os despossuídos",
+  "autor": "Karl Marx",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575595428",
+  "ano": 2017,
+  "paginas": 174
+ },
+ {
+  "titulo": "Miséria da filosofia",
+  "autor": "Karl Marx",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Crítica do programa de Gotha",
+  "autor": "Karl Marx",
+  "assunto": "Ciência política",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575592175",
+  "ano": 2015,
+  "paginas": 149
+ },
+ {
+  "titulo": "Sobre a questão judaica",
+  "autor": "Karl Marx",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575591444",
+  "ano": 2010,
+  "paginas": 145
+ },
+ {
+  "titulo": "Diferença entre a filosofia da natureza de Demócrito e a de Epicuro",
+  "autor": "Karl Marx",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Manifesto comunista e Teses de abril",
+  "autor": "Karl Marx, Friedrich Engels e Vladímir Ilitch Lênin",
+  "assunto": "Ciência política",
+  "editora": "Boitempo",
+  "idioma": "português"
+ },
+ {
+  "titulo": "O 18 de brumário de Luís Bonaparte",
+  "autor": "Karl Marx",
+  "assunto": "Ciência política",
+  "editora": "Boitempo",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Crítica da filosofia do direito de Hegel",
+  "autor": "Karl Marx",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575590645",
+  "ano": 2005,
+  "paginas": 176
+ },
+ {
+  "titulo": "Manuscritos econômico-filosóficos",
+  "autor": "Karl Marx",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575592014",
+  "ano": 2015,
+  "paginas": 192
+ },
+ {
+  "titulo": "As lutas de classes na França",
+  "autor": "Karl Marx",
+  "assunto": "Ciência política",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575592946",
+  "ano": 2015,
+  "paginas": 295
+ },
+ {
+  "titulo": "Lutas de classes na Alemanha",
+  "autor": "Karl Marx e Friedrich Engels",
+  "assunto": "Ciência política",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575591994",
+  "ano": 2015,
+  "paginas": 96
+ },
+ {
+  "titulo": "A origem da família, da propriedade privada e do Estado",
+  "autor": "Friedrich Engels",
+  "assunto": "Antropologia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575596821",
+  "ano": 2022
+ },
+ {
+  "titulo": "Anti-Dühring",
+  "autor": "Friedrich Engels",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Dialética da natureza",
+  "autor": "Friedrich Engels",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9786557170243",
+  "ano": 2020,
+  "paginas": 392
+ },
+ {
+  "titulo": "A arte da pesquisa",
+  "autor": "Wayne C. Booth, Gregory G. Colomb e Joseph M. Williams",
+  "assunto": "Métodos",
+  "editora": "Martins Fontes",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9788533612228",
+  "ano": 2000,
+  "paginas": 351
+ },
+ {
+  "titulo": "La cadre-analyse d'Erving Goffman",
+  "autor": "Nathalie Heinich",
+  "assunto": "Sociologia",
+  "editora": "CNRS Éditions",
+  "idioma": "francês",
+  "subarea": "Teoria social",
+  "isbn": "9782271122339",
+  "ano": 2020,
+  "paginas": 168
+ },
+ {
+  "titulo": "A embalagem do sistema",
+  "autor": "Maria Arminda do Nascimento Arruda",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura",
+  "isbn": "9788531415111",
+  "ano": 2015,
+  "paginas": 206
+ },
+ {
+  "titulo": "Bibliografia e a sociologia dos textos",
+  "autor": "D. F. McKenzie",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
+ },
+ {
+  "titulo": "Coerção, capital e Estados europeus",
+  "autor": "Charles Tilly",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Sociologia política",
+  "isbn": "9788531403521",
+  "ano": 1996,
+  "paginas": 368
+ },
+ {
+  "titulo": "La desigualdad persistente",
+  "autor": "Charles Tilly",
+  "assunto": "Sociologia",
+  "editora": "Manantial",
+  "idioma": "espanhol",
+  "subarea": "Estratificação social",
+  "isbn": "9789875000490",
+  "ano": 2000,
+  "paginas": 302
+ },
+ {
+  "titulo": "A teoria das seleções cultural e social",
+  "autor": "W. G. Runciman",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532659439",
+  "ano": 2018,
+  "paginas": 552
+ },
+ {
+  "titulo": "O processo civilizador, vol. 2",
+  "autor": "Norbert Elias",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788571102576",
+  "ano": 2010,
+  "paginas": 307
+ },
+ {
+  "titulo": "Crítica à razão dualista / O ornitorrinco",
+  "autor": "Francisco de Oliveira",
+  "assunto": "Economia política",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575591864",
+  "ano": 2015,
+  "paginas": 143
+ },
+ {
+  "titulo": "Cadernos de Paris & Manuscritos econômico-filosóficos de 1844",
+  "autor": "Karl Marx",
+  "assunto": "Filosofia",
+  "editora": "Expressão Popular",
+  "idioma": "português"
+ },
+ {
+  "titulo": "A ecologia de Marx",
+  "autor": "John Bellamy Foster",
+  "assunto": "Filosofia",
+  "editora": "Civilização Brasileira",
+  "idioma": "português",
+  "isbn": "9788520005477",
+  "ano": 2005,
+  "paginas": 432
+ },
+ {
+  "titulo": "Democracia e luta de classes",
+  "autor": "Vladímir Ilitch Lênin",
+  "assunto": "Ciência política",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575597378",
+  "ano": 2019,
+  "paginas": 286
+ },
+ {
+  "titulo": "Cadernos filosóficos",
+  "autor": "Vladímir Ilitch Lênin",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575596418",
+  "ano": 2023,
+  "paginas": 424
+ },
+ {
+  "titulo": "O Estado e a revolução",
+  "autor": "Vladímir Ilitch Lênin",
+  "assunto": "Ciência política",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575595749",
+  "ano": 2021
+ },
+ {
+  "titulo": "O que fazer?",
+  "autor": "Vladímir Ilitch Lênin",
+  "assunto": "Ciência política",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575597668",
+  "ano": 2020,
+  "paginas": 308
+ },
+ {
+  "titulo": "Analyzing Social Networks (2ª ed.)",
+  "autor": "Stephen P. Borgatti, Martin G. Everett e Jeffrey C. Johnson",
+  "assunto": "Métodos",
+  "editora": "SAGE",
+  "idioma": "inglês",
+  "subarea": "Análise de redes",
+  "isbn": "9781526418463",
+  "ano": 2018
+ },
+ {
+  "titulo": "Exploratory Social Network Analysis with Pajek",
+  "autor": "Wouter de Nooy, Andrej Mrvar e Vladimir Batagelj",
+  "assunto": "Métodos",
+  "editora": "Cambridge University Press",
+  "idioma": "inglês",
+  "subarea": "Análise de redes",
+  "isbn": "9781108474146",
+  "ano": 2018,
+  "paginas": 487
+ },
+ {
+  "titulo": "Métodos estruturalistas nas ciências sociais",
+  "autor": "Jean Viet",
+  "assunto": "Métodos",
+  "editora": "Tempo Brasileiro",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Redes e sociologia econômica",
+  "autor": "Ana Cristina Braga Martes",
+  "assunto": "Sociologia",
+  "editora": "EdUFSCar",
+  "idioma": "português",
+  "subarea": "Sociologia econômica",
+  "isbn": "9788576001485",
+  "ano": 2009,
+  "paginas": 336
+ },
+ {
+  "titulo": "Redes sociais, segregação e pobreza",
+  "autor": "Eduardo Marques",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "subarea": "Estratificação social",
+  "isbn": "9788539300129",
+  "ano": 2010,
+  "paginas": 215
+ },
+ {
+  "titulo": "Introdução à pesquisa qualitativa",
+  "autor": "Uwe Flick",
+  "assunto": "Métodos",
+  "editora": "Artmed",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9788536318523",
+  "ano": 2008,
+  "paginas": 405
+ },
+ {
+  "titulo": "Leitura e escrita de textos argumentativos",
+  "autor": "Marcus Sacrini",
+  "assunto": "Métodos",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9788531417375",
+  "paginas": 356
+ },
+ {
+  "titulo": "Política comparada: teoria e método",
+  "autor": "Renato Perissinotto, João Carlos Amoroso Botelho, Bruno Bolognesi, Mariana Batista e Manoel Leonardo Santos",
+  "assunto": "Ciência política",
+  "editora": "EdUERJ",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Metodologia científica em ciências sociais",
+  "autor": "Pedro Demo",
+  "assunto": "Métodos",
+  "editora": "Atlas",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Metodologia da pesquisa em ciências sociais",
+  "autor": "Fred N. Kerlinger",
+  "assunto": "Métodos",
+  "editora": "EPU",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9788512603407",
+  "ano": 1979,
+  "paginas": 378
+ },
+ {
+  "titulo": "O método em sociologia",
+  "autor": "Jean-Claude Combessie",
+  "assunto": "Métodos",
+  "editora": "Loyola",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9788515025954",
+  "ano": 2004,
+  "paginas": 193
+ },
+ {
+  "titulo": "Métodos de investigação sociológica",
+  "autor": "Peter H. Mann",
+  "assunto": "Métodos",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Os métodos da sociologia",
+  "autor": "Raymond Boudon",
+  "assunto": "Métodos",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Pesquisa social",
+  "autor": "",
+  "assunto": "Métodos",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Pesquisa social: introdução às suas técnicas",
+  "autor": "Oracy Nogueira",
+  "assunto": "Métodos",
+  "editora": "Companhia Editora Nacional",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Ferramentas para o pesquisador iniciante",
+  "autor": "Jocelyn Létourneau",
+  "assunto": "Métodos",
+  "editora": "WMF Martins Fontes",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Definições",
+  "autor": "Leonidas Hegenberg",
+  "assunto": "Filosofia",
+  "editora": "Cultrix e Edusp",
+  "idioma": "português",
+  "isbn": "9788531601064",
+  "ano": 1974,
+  "paginas": 136
+ },
+ {
+  "titulo": "Etnografia: princípios em prática",
+  "autor": "Martyn Hammersley e Paul Atkinson",
+  "assunto": "Métodos",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Etnografia",
+  "isbn": "9786557135358",
+  "ano": 2022,
+  "paginas": 581
+ },
+ {
+  "titulo": "Data Analysis in Qualitative Research",
+  "autor": "Stefan Timmermans e Iddo Tavory",
+  "assunto": "Métodos",
+  "editora": "University of Chicago Press",
+  "idioma": "inglês",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9780226817729",
+  "ano": 2022,
+  "paginas": 202
+ },
+ {
+  "titulo": "Histoire et histoires de vie",
+  "autor": "Franco Ferrarotti",
+  "assunto": "Métodos",
+  "editora": "Téraèdre",
+  "idioma": "francês",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9782336000251",
+  "ano": 2013,
+  "paginas": 149
+ },
+ {
+  "titulo": "Etnografias urbanas",
+  "autor": "José Guilherme Cantor Magnani, Enrico Spaggiari, Mariana Hangai Vaz Guimarães Nogueira, Rodrigo Valentim Chiquetto e Yuri Bassichetto Tambucci",
+  "assunto": "Métodos",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Etnografia",
+  "isbn": "9788532665980",
+  "ano": 2023,
+  "paginas": 241
+ },
+ {
+  "titulo": "Evidências",
+  "autor": "Howard S. Becker",
+  "assunto": "Métodos",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9786557824498",
+  "ano": 2022,
+  "paginas": 366
+ },
+ {
+  "titulo": "Introdução elementar às técnicas do cálculo diferencial e integral",
+  "autor": "",
+  "assunto": "Métodos",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Métodos estatísticos"
+ },
+ {
+  "titulo": "A pesquisa qualitativa: enfoques epistemológicos e metodológicos",
+  "autor": "Jean Poupart e outros",
+  "assunto": "Métodos",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9788532636812",
+  "ano": 2008,
+  "paginas": 464
+ },
+ {
+  "titulo": "Manual de pesquisa qualitativa",
+  "autor": "Mario Cardano",
+  "assunto": "Métodos",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9788532655028",
+  "ano": 2017
+ },
+ {
+  "titulo": "Inferência estatística",
+  "autor": "George Casella e Roger L. Berger",
+  "assunto": "Métodos",
+  "editora": "Cengage",
+  "idioma": "português",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9788522126521",
+  "ano": 2010,
+  "paginas": 588
+ },
+ {
+  "titulo": "Métodos quantitativos em ciência política",
+  "autor": "Dalson Britto Figueiredo Filho",
+  "assunto": "Métodos",
+  "editora": "InterSaberes",
+  "idioma": "português",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9788522701155",
+  "ano": 2019,
+  "paginas": 244
+ },
+ {
+  "titulo": "Análise de dados através de métodos de estatística multivariada",
+  "autor": "Sueli Aparecida Mingoti",
+  "assunto": "Métodos",
+  "editora": "Editora UFMG",
+  "idioma": "português",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9788570414519",
+  "ano": 2005,
+  "paginas": 308
+ },
+ {
+  "titulo": "O que é a grounded theory?",
+  "autor": "Massimiliano Tarozzi",
+  "assunto": "Métodos",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Noções de probabilidade e estatística",
+  "autor": "Marcos N. Magalhães e Antonio C. Pedroso de Lima",
+  "assunto": "Métodos",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9788531406775",
+  "ano": 2002,
+  "paginas": 420
+ },
+ {
+  "titulo": "Lógica matemática",
+  "autor": "Rogério Augusto dos Santos Fajardo",
+  "assunto": "Filosofia",
+  "editora": "Edusp",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Amostragem probabilística",
+  "autor": "Nilza Nunes da Silva",
+  "assunto": "Métodos",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9788531404238",
+  "ano": 1998,
+  "paginas": 136
+ },
+ {
+  "titulo": "A arte da estatística",
+  "autor": "David Spiegelhalter",
+  "assunto": "Métodos",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9786557826348",
+  "ano": 2022,
+  "paginas": 295
+ },
+ {
+  "titulo": "Pensamento alemão no século XX",
+  "autor": "Jorge de Almeida e Wolfgang Bader",
+  "assunto": "Filosofia",
+  "editora": "Editora Unesp",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Idealismo alemão",
+  "autor": "Will Dudley",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532645418",
+  "ano": 2013,
+  "paginas": 214
+ },
+ {
+  "titulo": "Fenomenologia do espírito",
+  "autor": "Georg Wilhelm Friedrich Hegel",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Epistemologia",
+  "autor": "Richard Fumerton",
+  "assunto": "Filosofia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "isbn": "9788532648631",
+  "ano": 2015,
+  "paginas": 199
+ },
+ {
+  "titulo": "Introdução à epistemologia",
+  "autor": "Luiz Henrique de Araújo Dutra",
+  "assunto": "Filosofia",
+  "editora": "Editora Unesp",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Introdução à lógica",
+  "autor": "Cezar A. Mortari",
+  "assunto": "Filosofia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788571393370",
+  "ano": 2001,
+  "paginas": 416
+ },
+ {
+  "titulo": "Tópicos em ontologia analítica",
+  "autor": "Décio Krause",
+  "assunto": "Filosofia",
+  "editora": "Editora Unesp",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Object-Oriented Ontology",
+  "autor": "Graham Harman",
+  "assunto": "Filosofia",
+  "editora": "Pelican",
+  "idioma": "inglês",
+  "isbn": "9780241269152",
+  "ano": 2018
+ },
+ {
+  "titulo": "Para uma crítica do presente",
+  "autor": "Irene Cardoso",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788573261844",
+  "ano": 2001,
+  "paginas": 296
+ },
+ {
+  "titulo": "Regression Inside Out",
+  "autor": "Eric W. Schoon, David Melamed e Ronald L. Breiger",
+  "assunto": "Métodos",
+  "editora": "Cambridge University Press",
+  "idioma": "inglês",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9781108841108",
+  "ano": 2024,
+  "paginas": 281
+ },
+ {
+  "titulo": "After Positivism: New Approaches to Comparison in Historical Sociology",
+  "autor": "Nicholas Hoover Wilson e Damon Mayrl",
+  "assunto": "Métodos",
+  "editora": "Columbia University Press",
+  "idioma": "inglês",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9780231557320",
+  "ano": 2024,
+  "paginas": 612
+ },
+ {
+  "titulo": "Advances in Comparative-Historical Analysis",
+  "autor": "James Mahoney e Kathleen Thelen",
+  "assunto": "Métodos",
+  "editora": "Cambridge University Press",
+  "idioma": "inglês",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9781107110021",
+  "ano": 2015,
+  "paginas": 325
+ },
+ {
+  "titulo": "Process-Tracing Methods",
+  "autor": "Derek Beach e Rasmus Brun Pedersen",
+  "assunto": "Métodos",
+  "editora": "University of Michigan Press",
+  "idioma": "inglês",
+  "subarea": "QCA & Process tracing",
+  "isbn": "9780472037353",
+  "ano": 2019,
+  "paginas": 329
+ },
+ {
+  "titulo": "A pesquisa sociológica",
+  "autor": "Serge Paugam",
+  "assunto": "Métodos",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Data Analysis for Social Science",
+  "autor": "Elena Llaudet e Kosuke Imai",
+  "assunto": "Métodos",
+  "editora": "Princeton University Press",
+  "idioma": "inglês",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9780691199429",
+  "ano": 2022
+ },
+ {
+  "titulo": "Métodos estatísticos para as ciências sociais",
+  "autor": "Alan Agresti e Barbara Finlay",
+  "assunto": "Métodos",
+  "editora": "Penso",
+  "idioma": "português",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9788563899651",
+  "ano": 2012,
+  "paginas": 666
+ },
+ {
+  "titulo": "O desencantamento do mundo: todos os passos do conceito em Max Weber",
+  "autor": "Antônio Flávio Pierucci",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788573262780",
+  "ano": 2013,
+  "paginas": 248
+ },
+ {
+  "titulo": "Crítica e resignação",
+  "autor": "Gabriel Cohn",
+  "assunto": "Sociologia",
+  "editora": "WMF Martins Fontes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788533619074",
+  "ano": 2003,
+  "paginas": 256
+ },
+ {
+  "titulo": "O desencantamento do mundo: seis estudos sobre Max Weber",
+  "autor": "Wolfgang Schluchter",
+  "assunto": "Sociologia",
+  "editora": "Editora UFRJ",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788571083912",
+  "paginas": 212
+ },
+ {
+  "titulo": "Lévi-Strauss e as Américas",
+  "autor": "Ivan Domingues",
+  "assunto": "Antropologia",
+  "editora": "Loyola",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Epistemologia das ciências humanas, tomo I",
+  "autor": "Ivan Domingues",
+  "assunto": "Filosofia",
+  "editora": "Loyola",
+  "idioma": "português",
+  "isbn": "9788515029600",
+  "ano": 2004,
+  "paginas": 673
+ },
+ {
+  "titulo": "As aventuras de Georg Simmel",
+  "autor": "Leopoldo Waizbort",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788573261806",
+  "ano": 2000,
+  "paginas": 600
+ },
+ {
+  "titulo": "Cultura filosófica",
+  "autor": "Georg Simmel",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
+ },
+ {
+  "titulo": "Teoria dos sistemas na prática, vol. I",
+  "autor": "Niklas Luhmann",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Teoria dos sistemas na prática, vol. II",
+  "autor": "Niklas Luhmann",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Teoria dos sistemas na prática, vol. III",
+  "autor": "Niklas Luhmann",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Sistemas sociais",
+  "autor": "Niklas Luhmann",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532652331",
+  "paginas": 576
+ },
+ {
+  "titulo": "Dossiê Niklas Luhmann",
+  "autor": "Roberto Dutra e João Paulo Bachur",
+  "assunto": "Sociologia",
+  "editora": "Editora UFMG",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Mente, self e sociedade",
+  "autor": "George Herbert Mead",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9786557133187",
+  "ano": 2022,
+  "paginas": 382
+ },
+ {
+  "titulo": "A construção significativa do mundo social",
+  "autor": "Alfred Schütz",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Erving Goffman 100 anos",
+  "autor": "Carlos Benedito Martins e Édison Gastaldo",
+  "assunto": "Sociologia",
+  "editora": "Ateliê de Humanidades",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "A representação do eu na vida cotidiana",
+  "autor": "Erving Goffman",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532608758",
+  "ano": 2004,
+  "paginas": 233
+ },
+ {
+  "titulo": "Estudos de etnometodologia",
+  "autor": "Harold Garfinkel",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532659248",
+  "ano": 2018,
+  "paginas": 559
+ },
+ {
+  "titulo": "Etnometodologia",
+  "autor": "Alain Coulon",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Espelhos e máscaras",
+  "autor": "Anselm L. Strauss",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788531405167",
+  "ano": 1999,
+  "paginas": 186
+ },
+ {
+  "titulo": "A ideia de uma ciência social e sua relação com a filosofia",
+  "autor": "Peter Winch",
+  "assunto": "Filosofia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9786557140154",
+  "ano": 2020,
+  "paginas": 144
+ },
+ {
+  "titulo": "Fundamentos empíricos da explicação sociológica",
+  "autor": "Florestan Fernandes",
+  "assunto": "Métodos",
+  "editora": "LTC",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "The Social System",
+  "autor": "Talcott Parsons",
+  "assunto": "Sociologia",
+  "editora": "Free Press",
+  "idioma": "inglês",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Teoria social reconstrutiva",
+  "autor": "Frédéric Vandenberghe",
+  "assunto": "Sociologia",
+  "editora": "Ateliê de Humanidades",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Sociologia cultural",
+  "autor": "Jeffrey C. Alexander",
+  "assunto": "Sociologia",
+  "editora": "Ateliê de Humanidades",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
+ },
+ {
+  "titulo": "Teoria sistêmica da desigualdade",
+  "autor": "Roberto Dutra",
+  "assunto": "Sociologia",
+  "editora": "Ateliê de Humanidades",
+  "idioma": "português",
+  "subarea": "Estratificação social"
+ },
+ {
+  "titulo": "Sociologia relacional",
+  "autor": "François Dépelteau e Frédéric Vandenberghe",
+  "assunto": "Sociologia",
+  "editora": "Ateliê de Humanidades",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Horizontes das ciências sociais no Brasil: sociologia",
+  "autor": "Carlos Benedito Martins",
+  "assunto": "Sociologia",
+  "editora": "Anpocs",
+  "idioma": "português",
+  "subarea": "Pensamento social"
+ },
+ {
+  "titulo": "Teorias sociológicas no século XX",
+  "autor": "José Maurício Domingues",
+  "assunto": "Sociologia",
+  "editora": "Civilização Brasileira",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Homem e sociedade",
+  "autor": "Fernando Henrique Cardoso e Octavio Ianni",
+  "assunto": "Sociologia",
+  "editora": "Companhia Editora Nacional",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Sociologia e sociedade: leituras de introdução à sociologia",
+  "autor": "Marialice Mencarini Foracchi e José de Souza Martins",
+  "assunto": "Sociologia",
+  "editora": "LTC",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788521605997",
+  "ano": 1999,
+  "paginas": 308
+ },
+ {
+  "titulo": "Introdução crítica à sociologia",
+  "autor": "Margaret A. Coulson e David S. Riddell",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "A sociologia como crítica social",
+  "autor": "T. B. Bottomore",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Sociologia: teoria e estrutura",
+  "autor": "Robert K. Merton",
+  "assunto": "Sociologia",
+  "editora": "Mestre Jou",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Ciladas no caminho do conhecimento sociológico",
+  "autor": "Renan Springer de Freitas",
+  "assunto": "Sociologia",
+  "editora": "Editora UFRJ",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788571084599",
+  "ano": 2020
+ },
+ {
+  "titulo": "Por uma nova sociologia clássica",
+  "autor": "Alain Caillé e Frédéric Vandenberghe",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9786557132791",
+  "ano": 2021,
+  "paginas": 309
+ },
+ {
+  "titulo": "Textos básicos de sociologia",
+  "autor": "Celso Castro",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788537812730",
+  "ano": 2014,
+  "paginas": 279
+ },
+ {
+  "titulo": "Essencial sociologia",
+  "autor": "André Botelho",
+  "assunto": "Sociologia",
+  "editora": "Penguin-Companhia",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788563560780",
+  "ano": 2013,
+  "paginas": 610
+ },
+ {
+  "titulo": "A redução sociológica",
+  "autor": "Guerreiro Ramos",
+  "assunto": "Sociologia",
+  "editora": "Ubu Editora",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788571261686",
+  "ano": 2024,
+  "paginas": 302
+ },
+ {
+  "titulo": "Guerreiro Ramos e a redenção sociológica",
+  "autor": "Edison Bariani Junior",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788539301508",
+  "ano": 2011,
+  "paginas": 339
+ },
+ {
+  "titulo": "A sociologia de Max Weber",
+  "autor": "Catherine Colliot-Thélène",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532653093",
+  "ano": 2016
+ },
+ {
+  "titulo": "A sociologia de Anthony Giddens",
+  "autor": "Jean Nizet",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532653055",
+  "ano": 2016
+ },
+ {
+  "titulo": "A sociologia de Erving Goffman",
+  "autor": "Jean Nizet e Natalie Rigaux",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532653062",
+  "ano": 2016
+ },
+ {
+  "titulo": "A teoria de Pierre Bourdieu e seus usos sociológicos",
+  "autor": "Anne Jourdain e Sidonie Naulin",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532654168",
+  "ano": 2017
+ },
+ {
+  "titulo": "As sociologias de Georg Simmel",
+  "autor": "Frédéric Vandenberghe",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532658364",
+  "ano": 2018
+ },
+ {
+  "titulo": "A sociologia de Durkheim",
+  "autor": "Philippe Steiner",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532652355",
+  "ano": 2016
+ },
+ {
+  "titulo": "10 lições sobre Luhmann",
+  "autor": "Artur Stamford da Silva",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532658272",
+  "paginas": 72
+ },
+ {
+  "titulo": "Labirintos simétricos",
+  "autor": "Tania Quintaneiro e Márcia Gardênia M. Oliveira",
+  "assunto": "Sociologia",
+  "editora": "Editora UFMG",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788570413000",
+  "ano": 2002,
+  "paginas": 220
+ },
+ {
+  "titulo": "Esboço de uma sociologia do campo acadêmico",
+  "autor": "Ana Paula Hey",
+  "assunto": "Sociologia",
+  "editora": "EdUFSCar",
+  "idioma": "português",
+  "subarea": "Sociologia da educação",
+  "isbn": "9788576001157",
+  "ano": 2008,
+  "paginas": 176
+ },
+ {
+  "titulo": "Teoria social contemporânea",
+  "autor": "Patrick Baert e Filipe Carreira da Silva",
+  "assunto": "Sociologia",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "A teoria sociológica para além do cânone",
+  "autor": "Syed Farid Alatas e Vineeta Sinha",
+  "assunto": "Sociologia",
+  "editora": "Funilaria",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "História das ideias sociológicas",
+  "autor": "Michel Lallement",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532660992",
+  "ano": 2019,
+  "paginas": 858
+ },
+ {
+  "titulo": "O nascimento da sociologia",
+  "autor": "Johan Heilbron",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Os fundamentos da teoria sociológica",
+  "autor": "Theodore Abel",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Elementos de sociologia",
+  "autor": "Samuel Koenig",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Sociologia para quê?",
+  "autor": "Carolina Monteiro de Castro Nascimento e Rodolfo Godoi",
+  "assunto": "Sociologia",
+  "editora": "Zouk",
+  "idioma": "português",
+  "subarea": "Ensino"
+ },
+ {
+  "titulo": "Teoria social hoje",
+  "autor": "Anthony Giddens e Jonathan H. Turner",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788571392618",
+  "ano": 2005,
+  "paginas": 624
+ },
+ {
+  "titulo": "I Fórum de Políticas Universitárias: a USP e seus desafios, módulo 1",
+  "autor": "",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Sociologia da educação"
+ },
+ {
+  "titulo": "I Fórum de Políticas Universitárias: a USP e seus desafios, módulos 2 e 3",
+  "autor": "",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Sociologia da educação"
+ },
+ {
+  "titulo": "A pulsão plebeia",
+  "autor": "Ruy Braga",
+  "assunto": "Sociologia",
+  "editora": "Alameda",
+  "idioma": "português",
+  "subarea": "Sociologia do trabalho"
+ },
+ {
+  "titulo": "Sociologia do trabalho",
+  "autor": "Marco Aurélio Santana e José Ricardo Ramalho",
+  "assunto": "Sociologia",
+  "editora": "Zahar",
+  "idioma": "português",
+  "subarea": "Sociologia do trabalho",
+  "isbn": "9788571107847",
+  "ano": 2004,
+  "paginas": 64
+ },
+ {
+  "titulo": "O que é sindicalismo",
+  "autor": "Ricardo Antunes",
+  "assunto": "Sociologia",
+  "editora": "Brasiliense",
+  "idioma": "português",
+  "subarea": "Sociologia do trabalho"
+ },
+ {
+  "titulo": "Marxismo sociológico",
+  "autor": "Michael Burawoy",
+  "assunto": "Sociologia",
+  "editora": "Alameda",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Empresário industrial e desenvolvimento econômico no Brasil",
+  "autor": "Fernando Henrique Cardoso",
+  "assunto": "Sociologia",
+  "editora": "Civilização Brasileira",
+  "idioma": "português",
+  "subarea": "Sociologia econômica",
+  "isbn": "9788520011164",
+  "ano": 2020,
+  "paginas": 238
+ },
+ {
+  "titulo": "Formação do Brasil colonial: pré-capitalismo e capitalismo",
+  "autor": "Sedi Hirano",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788531410406",
+  "ano": 2008,
+  "paginas": 291
+ },
+ {
+  "titulo": "Reforma trabalhista no Brasil: promessas e realidade",
+  "autor": "José Dari Krein, Roberto Véras de Oliveira e Vitor Araújo Filgueiras",
+  "assunto": "Sociologia",
+  "editora": "Curt Nimuendajú",
+  "idioma": "português",
+  "subarea": "Sociologia do trabalho",
+  "isbn": "9788599944493",
+  "ano": 2019,
+  "paginas": 223
+ },
+ {
+  "titulo": "O mundo do avesso: verdade e política na era digital",
+  "autor": "Letícia Cesarino",
+  "assunto": "Antropologia",
+  "editora": "Ubu Editora",
+  "idioma": "português",
+  "isbn": "9788571260894",
+  "ano": 2022,
+  "paginas": 311
+ },
+ {
+  "titulo": "Big tech: a ascensão dos dados e a morte da política",
+  "autor": "Evgeny Morozov",
+  "assunto": "Sociologia",
+  "editora": "Ubu Editora",
+  "idioma": "português",
+  "subarea": "Sociologia da IA",
+  "isbn": "9788571260054",
+  "ano": 2018,
+  "paginas": 170
+ },
+ {
+  "titulo": "Inteligência artificial",
+  "autor": "Margaret A. Boden",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "subarea": "Sociologia da IA"
+ },
+ {
+  "titulo": "A cidade inteligente",
+  "autor": "Evgeny Morozov e Francesca Bria",
+  "assunto": "Sociologia",
+  "editora": "Ubu Editora",
+  "idioma": "português",
+  "subarea": "Sociologia urbana",
+  "isbn": "9788571260580",
+  "ano": 2020,
+  "paginas": 140
+ },
+ {
+  "titulo": "Formação da literatura brasileira",
+  "autor": "Antonio Candido",
+  "assunto": "Sociologia",
+  "editora": "Ouro sobre Azul",
+  "idioma": "português",
+  "subarea": "Pensamento social"
+ },
+ {
+  "titulo": "Algoritmos e lógica de programação",
+  "autor": "Marco A. Furlan de Souza, Marcelo Marques Gomes, Marcio Vieira Soares e Ricardo Concilio",
+  "assunto": "Métodos",
+  "editora": "Cengage",
+  "idioma": "português",
+  "subarea": "Ciência de dados",
+  "isbn": "9788522128150",
+  "ano": 2020,
+  "paginas": 304
+ },
+ {
+  "titulo": "Python para data science",
+  "autor": "Amílcar Netto e Francisco Maciel",
+  "assunto": "Métodos",
+  "editora": "Alta Books",
+  "idioma": "português",
+  "subarea": "Ciência de dados"
+ },
+ {
+  "titulo": "Luta por reconhecimento",
+  "autor": "Axel Honneth",
+  "assunto": "Filosofia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "isbn": "9788573262810",
+  "ano": 2003,
+  "paginas": 291
+ },
+ {
+  "titulo": "Les classes sociales dans le capitalisme aujourd'hui",
+  "autor": "Nicos Poulantzas",
+  "assunto": "Sociologia",
+  "editora": "Seuil",
+  "idioma": "francês",
+  "subarea": "Estratificação social"
+ },
+ {
+  "titulo": "Para uma ontologia do ser social I",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575593011",
+  "ano": 2012,
+  "paginas": 434
+ },
+ {
+  "titulo": "Essenciais são os livros não escritos",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9786557170069",
+  "ano": 2020,
+  "paginas": 405
+ },
+ {
+  "titulo": "Reboquismo e dialética",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575594803",
+  "ano": 2017,
+  "paginas": 218
+ },
+ {
+  "titulo": "Pensamento vivido: autobiografia em diálogo",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Instituto Lukács",
+  "idioma": "português",
+  "isbn": "9788565999342",
+  "ano": 2017,
+  "paginas": 239
+ },
+ {
+  "titulo": "Conversando com Lukács",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Instituto Lukács",
+  "idioma": "português",
+  "isbn": "9788565999250",
+  "ano": 2014,
+  "paginas": 192
+ },
+ {
+  "titulo": "Notas para uma ética",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Instituto Lukács",
+  "idioma": "português",
+  "isbn": "9788565999335",
+  "ano": 2015,
+  "paginas": 366
+ },
+ {
+  "titulo": "Introdução a uma estética marxista",
+  "autor": "György Lukács",
+  "assunto": "Filosofia",
+  "editora": "Instituto Lukács",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Trabalho, indivíduo, história",
+  "autor": "Antonino Infranca",
+  "assunto": "Filosofia",
+  "editora": "Boitempo",
+  "idioma": "português",
+  "isbn": "9788575593899",
+  "paginas": 274
+ },
+ {
+  "titulo": "Dicionário de políticas públicas (3ª ed.)",
+  "autor": "Geraldo Di Giovanni e Marco Aurélio Nogueira",
+  "assunto": "Ciência política",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "isbn": "9788539305773",
+  "ano": 2015,
+  "paginas": 1065
+ },
+ {
+  "titulo": "Ação afirmativa: conceito, história e debates",
+  "autor": "João Feres Júnior, Luiz Augusto Campos, Verônica Toste Daflon e Anna Carolina Venturini",
+  "assunto": "Sociologia",
+  "editora": "EdUERJ",
+  "idioma": "português",
+  "subarea": "Estratificação social",
+  "isbn": "9786599036477",
+  "ano": 2018,
+  "paginas": 187
+ },
+ {
+  "titulo": "A máquina das desigualdades",
+  "autor": "Elide Rugai Bastos",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Estratificação social",
+  "isbn": "9788532673763",
+  "ano": 2025,
+  "paginas": 255
+ },
+ {
+  "titulo": "Sociologie des inégalités",
+  "autor": "Olivier Galland e Yannick Lemel",
+  "assunto": "Sociologia",
+  "editora": "Armand Colin",
+  "idioma": "francês",
+  "subarea": "Estratificação social",
+  "isbn": "9782200640668",
+  "ano": 2024,
+  "paginas": 368
+ },
+ {
+  "titulo": "Desigualdade duradoura",
+  "autor": "Charles Tilly",
+  "assunto": "Sociologia",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Estratificação social"
+ },
+ {
+  "titulo": "A construção social da realidade",
+  "autor": "Peter L. Berger e Thomas Luckmann",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532605986",
+  "ano": 1991,
+  "paginas": 247
+ },
+ {
+  "titulo": "La société de cour",
+  "autor": "Norbert Elias",
+  "assunto": "Sociologia",
+  "editora": "Flammarion",
+  "idioma": "francês",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Sociologia no espelho",
+  "autor": "Luiz Carlos Jackson e Alejandro Blanco",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788573265750",
+  "ano": 2014,
+  "paginas": 264
+ },
+ {
+  "titulo": "Metodologia de pesquisa em sociologia: elaborando um projeto e realizando uma pesquisa",
+  "autor": "",
+  "assunto": "Métodos",
+  "editora": "EdUFSCar",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa",
+  "isbn": "9788576006336",
+  "ano": 2024,
+  "paginas": 183
+ },
+ {
+  "titulo": "A sociologia de Niklas Luhmann",
+  "autor": "Léo Peixoto Rodrigues e Fabrício Monteiro Neves",
+  "assunto": "Sociologia",
+  "editora": "Editora Vozes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788532654120",
+  "ano": 2017
+ },
+ {
+  "titulo": "Análise de dados qualitativos",
+  "autor": "",
+  "assunto": "Métodos",
+  "editora": "Editora UFMG",
+  "idioma": "português",
+  "subarea": "Desenho de pesquisa"
+ },
+ {
+  "titulo": "Kafka: os anos de discernimento",
+  "autor": "Reiner Stach",
+  "assunto": "Literatura europeia",
+  "editora": "Todavia",
+  "idioma": "português",
+  "subarea": "Literatura alemã",
+  "isbn": "9786556926803",
+  "ano": 2024,
+  "paginas": 961
+ },
+ {
+  "titulo": "Monadologia e sociologia",
+  "autor": "Gabriel Tarde",
+  "assunto": "Sociologia",
+  "editora": "Cosac Naify",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Eu, robô",
+  "autor": "Isaac Asimov",
+  "assunto": "Literatura de ficção científica",
+  "editora": "Aleph",
+  "idioma": "português",
+  "isbn": "9788576572039",
+  "ano": 2015,
+  "paginas": 323
+ },
+ {
+  "titulo": "O grande Gatsby",
+  "autor": "F. Scott Fitzgerald",
+  "assunto": "Literatura norte-americana",
+  "editora": "Penguin-Companhia",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Revolutionäre Stadtteilarbeit",
+  "autor": "Vogliamo tutto",
+  "assunto": "Sociologia",
+  "editora": "Unrast",
+  "idioma": "alemão",
+  "subarea": "Sociologia urbana",
+  "isbn": "9783954051328",
+  "ano": 2022
+ },
+ {
+  "titulo": "Short Stories by Mário de Andrade",
+  "autor": "Mário de Andrade",
+  "assunto": "Literatura brasileira",
+  "editora": "",
+  "idioma": "português e inglês",
+  "subarea": "Contos",
+  "isbn": "9786586253399",
+  "ano": 2020,
+  "paginas": 163
+ },
+ {
+  "titulo": "Short Stories by Monteiro Lobato",
+  "autor": "Monteiro Lobato",
+  "assunto": "Literatura brasileira",
+  "editora": "",
+  "idioma": "português e inglês",
+  "subarea": "Contos",
+  "isbn": "9786586253382",
+  "ano": 2020,
+  "paginas": 141
+ },
+ {
+  "titulo": "O jardim secreto",
+  "autor": "Frances Hodgson Burnett",
+  "assunto": "Literatura europeia",
+  "editora": "Penguin-Companhia",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "Doze anos de escravidão",
+  "autor": "Solomon Northup",
+  "assunto": "Literatura norte-americana",
+  "editora": "Penguin-Companhia",
+  "idioma": "português",
+  "isbn": "9788580869293",
+  "ano": 2014,
+  "paginas": 216
+ },
+ {
+  "titulo": "Frankenstein",
+  "autor": "Mary Shelley",
+  "assunto": "Literatura europeia",
+  "editora": "Penguin-Companhia",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "Utopia",
+  "autor": "Thomas More",
+  "assunto": "Filosofia",
+  "editora": "Penguin-Companhia",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Causal Inference",
+  "autor": "Paul R. Rosenbaum",
+  "assunto": "Métodos",
+  "editora": "MIT Press",
+  "idioma": "inglês",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9780262373531",
+  "ano": 2023,
+  "paginas": 220
+ },
+ {
+  "titulo": "Machine Learning: Revised and Updated Edition",
+  "autor": "Ethem Alpaydin",
+  "assunto": "Métodos",
+  "editora": "MIT Press",
+  "idioma": "inglês",
+  "subarea": "Ciência de dados",
+  "isbn": "9780262542524",
+  "ano": 2021,
+  "paginas": 282
+ },
+ {
+  "titulo": "Raízes do Brasil",
+  "autor": "Sérgio Buarque de Holanda",
+  "assunto": "Sociologia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788543806648",
+  "ano": 2016,
+  "paginas": 386
+ },
+ {
+  "titulo": "Heitor Villa-Lobos: vida e obra (1887-1959)",
+  "autor": "Eero Tarasti",
+  "assunto": "Música",
+  "editora": "Contracorrente",
+  "idioma": "português",
+  "isbn": "9788569220763",
+  "ano": 2021,
+  "paginas": 457
+ },
+ {
+  "titulo": "Uma sociologia da viola caipira",
+  "autor": "Luiz Antonio Guerra",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
+ },
+ {
+  "titulo": "Vanguardas em retrocesso",
+  "autor": "Sergio Miceli",
+  "assunto": "Sociologia",
+  "editora": "Companhia das Letras",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura",
+  "isbn": "9788535921335",
+  "ano": 2012,
+  "paginas": 217
+ },
+ {
+  "titulo": "Florestan Fernandes: vida e obra",
+  "autor": "Laurez Cerqueira",
+  "assunto": "Sociologia",
+  "editora": "Expressão Popular",
+  "idioma": "português",
+  "subarea": "Pensamento social"
+ },
+ {
+  "titulo": "Chicago oldies?",
+  "autor": "Heloísa Pinheiro Rosa de Castro",
+  "assunto": "Sociologia",
+  "editora": "Hucitec",
+  "idioma": "português",
+  "subarea": "Sociologia urbana",
+  "isbn": "9788584044573",
+  "ano": 2024
+ },
+ {
+  "titulo": "A universidade da comunhão paulista",
+  "autor": "Irene R. Cardoso",
+  "assunto": "Sociologia",
+  "editora": "Cortez",
+  "idioma": "português",
+  "subarea": "Sociologia da educação"
+ },
+ {
+  "titulo": "À procura de trabalho",
+  "autor": "Nadya Araujo Guimarães",
+  "assunto": "Sociologia",
+  "editora": "Argvmentvm",
+  "idioma": "português",
+  "subarea": "Sociologia do trabalho",
+  "isbn": "9788598885674",
+  "ano": 2009,
+  "paginas": 222
+ },
+ {
+  "titulo": "Desemprego, uma construção social",
+  "autor": "Nadya Araujo Guimarães",
+  "assunto": "Sociologia",
+  "editora": "Argvmentvm",
+  "idioma": "português",
+  "subarea": "Sociologia do trabalho",
+  "isbn": "9788598885575",
+  "ano": 2009,
+  "paginas": 202
+ },
+ {
+  "titulo": "Caminhos cruzados",
+  "autor": "Nadya Araujo Guimarães",
+  "assunto": "Sociologia",
+  "editora": "Editora 34",
+  "idioma": "português",
+  "subarea": "Sociologia do trabalho",
+  "isbn": "9788573262889",
+  "ano": 2004,
+  "paginas": 416
+ },
+ {
+  "titulo": "O voo da Embraer",
+  "autor": "Zil Miranda",
+  "assunto": "Sociologia",
+  "editora": "Papagaio",
+  "idioma": "português",
+  "subarea": "Sociologia econômica"
+ },
+ {
+  "titulo": "Inovar ou inovar",
+  "autor": "Glauco Arbix",
+  "assunto": "Sociologia",
+  "editora": "Papagaio",
+  "idioma": "português",
+  "subarea": "Sociologia econômica"
+ },
+ {
+  "titulo": "Sociologia da fotografia e da imagem",
+  "autor": "José de Souza Martins",
+  "assunto": "Sociologia",
+  "editora": "Contexto",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
+ },
+ {
+  "titulo": "A sociologia enraizada de José de Souza Martins",
+  "autor": "Fraya Frehse",
+  "assunto": "Sociologia",
+  "editora": "Com-Arte",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788571661882",
+  "ano": 2018,
+  "paginas": 313
+ },
+ {
+  "titulo": "André Rebouças: um engenheiro do Império",
+  "autor": "Alexandro Dantas Trindade",
+  "assunto": "Sociologia",
+  "editora": "Hucitec",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788579701092",
+  "ano": 2011,
+  "paginas": 287
+ },
+ {
+  "titulo": "A política em György Lukács",
+  "autor": "Ranieri Carli",
+  "assunto": "Filosofia",
+  "editora": "Cortez",
+  "idioma": "português",
+  "isbn": "9788524922244",
+  "ano": 2016,
+  "paginas": 104
+ },
+ {
+  "titulo": "Essai sur le don",
+  "autor": "Marcel Mauss",
+  "assunto": "Antropologia",
+  "editora": "PUF",
+  "idioma": "francês",
+  "isbn": "9782130855842",
+  "ano": 2023
+ },
+ {
+  "titulo": "Morfologia social",
+  "autor": "Maurice Halbwachs",
+  "assunto": "Sociologia",
+  "editora": "Edições 70",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9724416275",
+  "paginas": 218
+ },
+ {
+  "titulo": "La Méditerranée",
+  "autor": "Fernand Braudel",
+  "assunto": "História social",
+  "editora": "Flammarion",
+  "idioma": "francês",
+  "subarea": "História geral"
+ },
+ {
+  "titulo": "Gestão da educação",
+  "autor": "Iracema Santos do Nascimento",
+  "assunto": "Sociologia",
+  "editora": "Contexto",
+  "idioma": "português",
+  "subarea": "Sociologia da educação"
+ },
+ {
+  "titulo": "Tableaux de famille",
+  "autor": "Bernard Lahire",
+  "assunto": "Sociologia",
+  "editora": "Points",
+  "idioma": "francês",
+  "subarea": "Sociologia da educação"
+ },
+ {
+  "titulo": "O cotidiano e a história",
+  "autor": "Agnes Heller",
+  "assunto": "Filosofia",
+  "editora": "Editora Paz e Terra",
+  "idioma": "português",
+  "isbn": "9788577533503",
+  "ano": 2016,
+  "paginas": 154
+ },
+ {
+  "titulo": "Reconhecimento, redistribuição e desreconhecimento",
+  "autor": "Luiz Gustavo da Cunha de Souza",
+  "assunto": "Sociologia",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Os órgãos dos sentidos",
+  "autor": "Adam Ehrlich Sachs",
+  "assunto": "Literatura norte-americana",
+  "editora": "Todavia",
+  "idioma": "português",
+  "isbn": "9786556922256",
+  "ano": 2022,
+  "paginas": 220
+ },
+ {
+  "titulo": "A bela e a fera",
+  "autor": "Clarice Lispector",
+  "assunto": "Literatura brasileira",
+  "editora": "Rocco",
+  "idioma": "português",
+  "subarea": "Contos",
+  "isbn": "9788581227962",
+  "ano": 2020,
+  "paginas": 120
+ },
+ {
+  "titulo": "Caipiras: das derrubadas à saudade",
+  "autor": "",
+  "assunto": "Artes",
+  "editora": "Pinacoteca de São Paulo",
+  "idioma": "português"
+ },
+ {
+  "titulo": "Provence",
+  "autor": "Jean Giono",
+  "assunto": "Literatura europeia",
+  "editora": "Gallimard",
+  "idioma": "francês",
+  "subarea": "Literatura francesa",
+  "isbn": "9782070392964",
+  "ano": 1995,
+  "paginas": 348
+ },
+ {
+  "titulo": "Hobbes no concurso de agregação",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Montesquieu e Rousseau",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Madras",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Les règles de la méthode sociologique",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "PUF",
+  "idioma": "francês",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "O suicídio",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "WMF Martins Fontes",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788546902491",
+  "ano": 2019
+ },
+ {
+  "titulo": "A sociologia e as ciências sociais",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "WMF Martins Fontes",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Educação e sociologia",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Edipro",
+  "idioma": "português",
+  "subarea": "Sociologia da educação"
+ },
+ {
+  "titulo": "Sociologia e filosofia",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Edipro",
+  "idioma": "português",
+  "subarea": "Teoria social"
+ },
+ {
+  "titulo": "Sobre o totemismo",
+  "autor": "Émile Durkheim",
+  "assunto": "Antropologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9786557850404",
+  "ano": 2021
+ },
+ {
+  "titulo": "Estudo sumário da representação do tempo na religião e na magia",
+  "autor": "Henri Hubert",
+  "assunto": "Antropologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531415968",
+  "paginas": 160
+ },
+ {
+  "titulo": "O individualismo e os intelectuais",
+  "autor": "Émile Durkheim",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788531415951",
+  "paginas": 192
+ },
+ {
+  "titulo": "A causalidade em história",
+  "autor": "François Simiand",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9786557851401",
+  "ano": 2023
+ },
+ {
+  "titulo": "A moeda, realidade social",
+  "autor": "François Simiand",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Sociologia econômica",
+  "isbn": "9788531417177",
+  "paginas": 240
+ },
+ {
+  "titulo": "A origem dos poderes mágicos nas sociedades australianas",
+  "autor": "Marcel Mauss",
+  "assunto": "Antropologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531416309",
+  "ano": 2017,
+  "paginas": 182
+ },
+ {
+  "titulo": "Relações reais e práticas entre a psicologia e a sociologia",
+  "autor": "Marcel Mauss",
+  "assunto": "Sociologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9788531416873",
+  "ano": 2018
+ },
+ {
+  "titulo": "O sociólogo e o historiador",
+  "autor": "Pierre Bourdieu e Roger Chartier",
+  "assunto": "Sociologia",
+  "editora": "Autêntica",
+  "idioma": "português",
+  "subarea": "Teoria social",
+  "isbn": "9786559285532",
+  "ano": 2026,
+  "paginas": 128
+ },
+ {
+  "titulo": "O discurso e a cidade",
+  "autor": "Antonio Candido",
+  "assunto": "Sociologia",
+  "editora": "Todavia",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura"
+ },
+ {
+  "titulo": "As duas mortes de Francisca Júlia",
+  "autor": "José de Souza Martins",
+  "assunto": "Sociologia",
+  "editora": "Editora Unesp",
+  "idioma": "português",
+  "subarea": "Sociologia da cultura",
+  "isbn": "9786557143087",
+  "ano": 2023,
+  "paginas": 255
+ },
+ {
+  "titulo": "A sociabilidade do homem simples",
+  "autor": "José de Souza Martins",
+  "assunto": "Sociologia",
+  "editora": "Contexto",
+  "idioma": "português",
+  "subarea": "Pensamento social",
+  "isbn": "9788572443852",
+  "ano": 2008,
+  "paginas": 210
+ },
+ {
+  "titulo": "Questions de sociologie",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Minuit",
+  "idioma": "francês",
+  "subarea": "Teoria social",
+  "isbn": "9782707318251",
+  "ano": 2002,
+  "paginas": 277
+ },
+ {
+  "titulo": "Esquisse pour une auto-analyse",
+  "autor": "Pierre Bourdieu",
+  "assunto": "Sociologia",
+  "editora": "Raisons d'agir",
+  "idioma": "francês",
+  "subarea": "Teoria social",
+  "isbn": "9782912107190",
+  "ano": 2004,
+  "paginas": 141
+ },
+ {
+  "titulo": "Minima moralia",
+  "autor": "Theodor W. Adorno",
+  "assunto": "Filosofia",
+  "editora": "",
+  "idioma": "português"
  }
 ]
