@@ -895,12 +895,13 @@
   "idioma": "português",
   "subarea": "Romance",
   "isbn": "9788520921623",
-  "capa": "desenhada",
+  "capa": "estante/capas/o-cortico.webp",
   "ano": 2014,
   "lombada": "estante/lombadas/o-cortico.webp",
   "prop": 0.073,
   "tom": "#2f4047",
-  "altura_foto": 21.0
+  "altura_foto": 21.0,
+  "prop_capa": 0.66
  },
  {
   "titulo": "O ato e o fato: o som e a fúria do que se viu no golpe de 1964",
@@ -1581,7 +1582,9 @@
   "lombada": "estante/lombadas/principios-de-economia-politica-e-tribut.webp",
   "prop": 0.088,
   "tom": "#553636",
-  "altura_foto": 24
+  "altura_foto": 24,
+  "capa": "estante/capas/principios-de-economia-politica-e-tributacao.webp",
+  "prop_capa": 0.693
  },
  {
   "titulo": "1984",
@@ -2440,15 +2443,18 @@
  },
  {
   "titulo": "Cálculo – Volume 1",
-  "autor": "James Stewart",
+  "autor": "James Stewart, Daniel Clegg e Saleem Watson",
   "assunto": "Ciências da natureza",
   "editora": "Cengage",
   "idioma": "português",
-  "isbn": "9788522125838",
+  "isbn": "9786555584097",
   "lombada": "estante/lombadas/calculo-volume-1.webp",
   "prop": 0.127,
   "tom": "#15151d",
-  "altura_foto": 27
+  "altura_foto": 27,
+  "capa": "estante/capas/calculo-volume-1.webp",
+  "prop_capa": 0.723,
+  "ano": 2022
  },
  {
   "titulo": "Como se faz uma tese",
@@ -3646,7 +3652,7 @@
   "prop_capa": 0.667
  },
  {
-  "titulo": "Essencial Eduardo Galeano (caixa com 5 volumes)",
+  "titulo": "Essencial Eduardo Galeano (caixa com 4 volumes)",
   "autor": "Eduardo Galeano",
   "assunto": "Literatura latino-americana",
   "editora": "L&PM",
@@ -3655,7 +3661,9 @@
   "lombada": "estante/lombadas/essencial-eduardo-galeano.webp",
   "prop": 0.345,
   "tom": "#ea8b76",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/essencial-eduardo-galeano.webp",
+  "prop_capa": 0.6
  },
  {
   "titulo": "O teatro do bem e do mal",
@@ -3873,7 +3881,9 @@
   "lombada": "estante/lombadas/o-cacador-de-historias.webp",
   "prop": 0.092,
   "tom": "#4d4f61",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/o-cacador-de-historias.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Poemas e cartas a um jovem poeta",
@@ -4342,7 +4352,9 @@
   "lombada": "estante/lombadas/reindustrializacao.webp",
   "prop": 0.045,
   "tom": "#7b9792",
-  "altura_foto": 24.5
+  "altura_foto": 24.5,
+  "capa": "estante/capas/reindustrializacao.webp",
+  "prop_capa": 0.674
  },
  {
   "titulo": "Bitcoin: a utopia tecnocrática do dinheiro apolítico",
@@ -4771,16 +4783,15 @@
   "titulo": "As realidades invisíveis",
   "autor": "Gonzalo Dávila Bolliger",
   "assunto": "Literatura brasileira",
-  "editora": "edição do autor",
+  "editora": "Autografia",
   "idioma": "português",
   "subarea": "Romance",
-  "isbn": "9781095409459",
-  "ano": 2019,
-  "paginas": 432,
   "lombada": "estante/lombadas/as-realidades-invisiveis.webp",
   "prop": 0.122,
   "tom": "#5d5854",
-  "altura_foto": 25.5
+  "altura_foto": 25.5,
+  "capa": "estante/capas/as-realidades-invisiveis.webp",
+  "prop_capa": 0.739
  },
  {
   "titulo": "Entre o fogo cruzado e o campo minado",
@@ -4992,7 +5003,9 @@
   "lombada": "estante/lombadas/cartas-sobre-o-capital.webp",
   "prop": 0.122,
   "tom": "#bc8d90",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/cartas-sobre-o-capital.webp",
+  "prop_capa": 0.693
  },
  {
   "titulo": "Dance of the Dialectic: Steps in Marx's Method",
@@ -5036,12 +5049,14 @@
   "titulo": "Ensaio sobre a teoria do dinheiro de Marx",
   "autor": "Isaak I. Rubin",
   "assunto": "Economia política",
-  "editora": "",
+  "editora": "Instituto Caio Prado Jr.",
   "idioma": "português",
   "lombada": "estante/lombadas/ensaio-sobre-a-teoria-do-dinheiro-de-marx.webp",
   "prop": 0.052,
   "tom": "#a4b79b",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/ensaio-sobre-a-teoria-do-dinheiro-de-marx.webp",
+  "prop_capa": 0.7
  },
  {
   "titulo": "Economia política: uma introdução crítica",
@@ -5172,7 +5187,9 @@
   "lombada": "estante/lombadas/grundrisse.webp",
   "prop": 0.168,
   "tom": "#675e5e",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/grundrisse.webp",
+  "prop_capa": 0.671
  },
  {
   "titulo": "O capital, livro I",
@@ -5183,7 +5200,9 @@
   "lombada": "estante/lombadas/o-capital-livro-i.webp",
   "prop": 0.195,
   "tom": "#272928",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/o-capital-livro-i.webp",
+  "prop_capa": 0.676
  },
  {
   "titulo": "A ideologia alemã",
@@ -5357,7 +5376,9 @@
   "lombada": "estante/lombadas/a-origem-da-familia-da-propriedade-privada-e-do-.webp",
   "prop": 0.06,
   "tom": "#734189",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/a-origem-da-familia-da-propriedade-privada-e-do-estado.webp",
+  "prop_capa": 0.691
  },
  {
   "titulo": "Anti-Dühring",
@@ -5519,7 +5540,9 @@
   "lombada": "estante/lombadas/critica-a-razao-dualista-o-ornitorrinco.webp",
   "prop": 0.047,
   "tom": "#cb9ab6",
-  "altura_foto": 25
+  "altura_foto": 25,
+  "capa": "estante/capas/critica-a-razao-dualista-o-ornitorrinco.webp",
+  "prop_capa": 0.715
  },
  {
   "titulo": "Cadernos de Paris & Manuscritos econômico-filosóficos de 1844",
@@ -6340,7 +6363,7 @@
   "altura_foto": 21
  },
  {
-  "titulo": "Lévi-Strauss e as Américas",
+  "titulo": "Lévi-Strauss e as Américas: análise estrutural dos mitos",
   "autor": "Ivan Domingues",
   "assunto": "Antropologia",
   "editora": "Loyola",
@@ -6348,7 +6371,9 @@
   "lombada": "estante/lombadas/levi-strauss-e-as-americas.webp",
   "prop": 0.098,
   "tom": "#57afca",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/levi-strauss-e-as-americas.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Epistemologia das ciências humanas, tomo I",
@@ -7212,7 +7237,9 @@
   "lombada": "estante/lombadas/o-mundo-do-avesso.webp",
   "prop": 0.112,
   "tom": "#e9e9e9",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/o-mundo-do-avesso.webp",
+  "prop_capa": 0.669
  },
  {
   "titulo": "Big tech: a ascensão dos dados e a morte da política",
@@ -8300,7 +8327,9 @@
   "lombada": "estante/lombadas/sobre-o-totemismo.webp",
   "prop": 0.073,
   "tom": "#d5c5c5",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/sobre-o-totemismo.webp",
+  "prop_capa": 0.62
  },
  {
   "titulo": "Estudo sumário da representação do tempo na religião e na magia",
