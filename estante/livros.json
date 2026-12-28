@@ -4035,7 +4035,9 @@
   "lombada": "estante/lombadas/ideology-and-utopia.webp",
   "prop": 0.085,
   "tom": "#364362",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/ideology-and-utopia.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Um antropólogo na cidade",
@@ -4430,7 +4432,9 @@
   "subarea": "Teoria social",
   "isbn": "9788572325066",
   "ano": 2002,
-  "paginas": 128
+  "paginas": 128,
+  "capa": "estante/capas/ciencia-e-politica.webp",
+  "prop_capa": 0.65
  },
  {
   "titulo": "História do estruturalismo (vols. 1 e 2)",
@@ -4971,7 +4975,9 @@
   "lombada": "estante/lombadas/marxismo-como-ciencia-social.webp",
   "prop": 0.05,
   "tom": "#bc8660",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/marxismo-como-ciencia-social.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Mulheres, cultura e política",
@@ -5343,7 +5349,9 @@
   "lombada": "estante/lombadas/a-teoria-das-selecoes-cultural-e-social.webp",
   "prop": 0.065,
   "tom": "#9e6da4",
-  "altura_foto": 24.5
+  "altura_foto": 24.5,
+  "capa": "estante/capas/a-teoria-das-selecoes-cultural-e-social.webp",
+  "prop_capa": 0.699
  },
  {
   "titulo": "O processo civilizador, vol. 2",
@@ -6153,7 +6161,9 @@
   "lombada": "estante/lombadas/critica-e-resignacao.webp",
   "prop": 0.107,
   "tom": "#bba76f",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/critica-e-resignacao.webp",
+  "prop_capa": 0.677
  },
  {
   "titulo": "O desencantamento do mundo: seis estudos sobre Max Weber",
@@ -6281,7 +6291,9 @@
   "lombada": "estante/lombadas/dossie-niklas-luhmann.webp",
   "prop": 0.082,
   "tom": "#d0e36f",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/dossie-niklas-luhmann.webp",
+  "prop_capa": 0.718
  },
  {
   "titulo": "Mente, self e sociedade",
@@ -6308,7 +6320,9 @@
   "lombada": "estante/lombadas/a-construcao-significativa-do-mundo-social.webp",
   "prop": 0.093,
   "tom": "#687480",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/a-construcao-significativa-do-mundo-social.webp",
+  "prop_capa": 0.639
  },
  {
   "titulo": "Erving Goffman 100 anos",
@@ -6320,7 +6334,9 @@
   "lombada": "estante/lombadas/erving-goffman-100-anos.webp",
   "prop": 0.072,
   "tom": "#535e67",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/erving-goffman-100-anos.webp",
+  "prop_capa": 0.706
  },
  {
   "titulo": "A representação do eu na vida cotidiana",
@@ -6350,7 +6366,9 @@
   "lombada": "estante/lombadas/estudos-de-etnometodologia.webp",
   "prop": 0.087,
   "tom": "#262e3d",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/estudos-de-etnometodologia.webp",
+  "prop_capa": 0.674
  },
  {
   "titulo": "Etnometodologia",
@@ -6362,7 +6380,9 @@
   "lombada": "estante/lombadas/etnometodologia.webp",
   "prop": 0.04,
   "tom": "#1b1e1d",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/etnometodologia.webp",
+  "prop_capa": 0.674
  },
  {
   "titulo": "Espelhos e máscaras",
@@ -6415,7 +6435,9 @@
   "lombada": "estante/lombadas/the-social-system.webp",
   "prop": 0.137,
   "tom": "#2c408b",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/the-social-system.webp",
+  "prop_capa": 0.668
  },
  {
   "titulo": "Teoria social reconstrutiva",
@@ -6737,7 +6759,9 @@
   "lombada": "estante/lombadas/10-licoes-sobre-luhmann.webp",
   "prop": 0.037,
   "tom": "#b55a5c",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/10-licoes-sobre-luhmann.webp",
+  "prop_capa": 0.585
  },
  {
   "titulo": "Labirintos simétricos",
@@ -6773,13 +6797,15 @@
   "titulo": "Teoria social contemporânea",
   "autor": "Patrick Baert e Filipe Carreira da Silva",
   "assunto": "Sociologia",
-  "editora": "",
+  "editora": "Ateliê Editorial",
   "idioma": "português",
   "subarea": "Teoria social",
   "lombada": "estante/lombadas/teoria-social-contemporanea-2.webp",
   "prop": 0.102,
   "tom": "#fbb492",
-  "altura_foto": 24
+  "altura_foto": 24,
+  "capa": "estante/capas/teoria-social-contemporanea-baert.webp",
+  "prop_capa": 0.655
  },
  {
   "titulo": "A teoria sociológica para além do cânone",
@@ -6791,7 +6817,9 @@
   "lombada": "estante/lombadas/a-teoria-sociologica-para-alem-do-canone.webp",
   "prop": 0.088,
   "tom": "#484645",
-  "altura_foto": 24
+  "altura_foto": 24,
+  "capa": "estante/capas/a-teoria-sociologica-para-alem-do-canone.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "História das ideias sociológicas",
@@ -6806,7 +6834,9 @@
   "lombada": "estante/lombadas/historia-das-ideias-sociologicas.webp",
   "prop": 0.138,
   "tom": "#3f677e",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/historia-das-ideias-sociologicas.webp",
+  "prop_capa": 0.691
  },
  {
   "titulo": "O nascimento da sociologia",
@@ -6818,7 +6848,9 @@
   "lombada": "estante/lombadas/o-nascimento-da-sociologia.webp",
   "prop": 0.128,
   "tom": "#a0aeb8",
-  "altura_foto": 24
+  "altura_foto": 24,
+  "capa": "estante/capas/o-nascimento-da-sociologia.webp",
+  "prop_capa": 0.695
  },
  {
   "titulo": "Os fundamentos da teoria sociológica",
@@ -6830,7 +6862,9 @@
   "lombada": "estante/lombadas/os-fundamentos-da-teoria-sociologica.webp",
   "prop": 0.06,
   "tom": "#a27b77",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/os-fundamentos-da-teoria-sociologica.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "Elementos de sociologia",
@@ -6940,7 +6974,9 @@
   "lombada": "estante/lombadas/marxismo-sociologico.webp",
   "prop": 0.078,
   "tom": "#df6850",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/marxismo-sociologico.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "Empresário industrial e desenvolvimento econômico no Brasil",
@@ -7312,7 +7348,9 @@
   "lombada": "estante/lombadas/la-societe-de-cour.webp",
   "prop": 0.128,
   "tom": "#d2c696",
-  "altura_foto": 16.5
+  "altura_foto": 16.5,
+  "capa": "estante/capas/la-societe-de-cour.webp",
+  "prop_capa": 0.596
  },
  {
   "titulo": "Sociologia no espelho",
