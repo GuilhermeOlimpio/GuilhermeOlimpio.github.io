@@ -2652,7 +2652,9 @@
   "lombada": "estante/lombadas/a-educacao-moral.webp",
   "prop": 0.075,
   "tom": "#dfdfdf",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/a-educacao-moral.webp",
+  "prop_capa": 0.661
  },
  {
   "titulo": "O socialismo",
@@ -3237,7 +3239,9 @@
   "lombada": "estante/lombadas/a-funcao-social-da-guerra-na-sociedade-tupinamba.webp",
   "prop": 0.16,
   "tom": "#cb5c51",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/a-funcao-social-da-guerra-na-sociedade-tupinamba.webp",
+  "prop_capa": 0.686
  },
  {
   "titulo": "A integração do negro na sociedade de classes",
@@ -3659,7 +3663,9 @@
   "lombada": "estante/lombadas/evolucao-e-vida-social.webp",
   "prop": 0.107,
   "tom": "#c38890",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/evolucao-e-vida-social.webp",
+  "prop_capa": 0.695
  },
  {
   "titulo": "Manual de filosofia política",
@@ -3693,7 +3699,9 @@
   "lombada": "estante/lombadas/os-sertoes.webp",
   "prop": 0.157,
   "tom": "#a37251",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/os-sertoes.webp",
+  "prop_capa": 0.63
  },
  {
   "titulo": "No caminho de Swann",
@@ -3999,7 +4007,9 @@
   "lombada": "estante/lombadas/o-povo-brasileiro.webp",
   "prop": 0.095,
   "tom": "#827460",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/o-povo-brasileiro.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Textos básicos de antropologia",
@@ -4663,7 +4673,9 @@
   "lombada": "estante/lombadas/teorias-da-etnicidade.webp",
   "prop": 0.087,
   "tom": "#dbdad9",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/teorias-da-etnicidade.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Símbolos que representam a si mesmos",
@@ -4674,7 +4686,9 @@
   "lombada": "estante/lombadas/simbolos-que-representam-a-si-mesmos.webp",
   "prop": 0.062,
   "tom": "#d6c8af",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/simbolos-que-representam-a-si-mesmos.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "As realidades invisíveis",
@@ -4732,7 +4746,9 @@
   "lombada": "estante/lombadas/dom-casmurro.webp",
   "prop": 0.047,
   "tom": "#b4b29e",
-  "altura_foto": 16
+  "altura_foto": 16,
+  "capa": "estante/capas/dom-casmurro.webp",
+  "prop_capa": 0.622
  },
  {
   "titulo": "O existencialismo é um humanismo",
@@ -5016,7 +5032,9 @@
   "lombada": "estante/lombadas/mulheres-cultura-e-politica.webp",
   "prop": 0.043,
   "tom": "#2f1a16",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/mulheres-cultura-e-politica.webp",
+  "prop_capa": 0.69
  },
  {
   "titulo": "Os marxistas e a arte",
@@ -6477,7 +6495,9 @@
   "lombada": "estante/lombadas/teoria-social-reconstrutiva.webp",
   "prop": 0.093,
   "tom": "#bfb9b7",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/teoria-social-reconstrutiva.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Sociologia cultural",
@@ -6922,7 +6942,9 @@
   "lombada": "estante/lombadas/sociologia-para-que.webp",
   "prop": 0.088,
   "tom": "#6d5279",
-  "altura_foto": 24.5
+  "altura_foto": 24.5,
+  "capa": "estante/capas/sociologia-para-que.webp",
+  "prop_capa": 0.69
  },
  {
   "titulo": "Teoria social hoje",
@@ -7564,7 +7586,9 @@
   "lombada": "estante/lombadas/doze-anos-de-escravidao.webp",
   "prop": 0.065,
   "tom": "#6d6d71",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/doze-anos-de-escravidao.webp",
+  "prop_capa": 0.652
  },
  {
   "titulo": "Frankenstein",
@@ -7646,7 +7670,9 @@
   "lombada": "estante/lombadas/heitor-villa-lobos.webp",
   "prop": 0.18,
   "tom": "#75594e",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/heitor-villa-lobos.webp",
+  "prop_capa": 0.687
  },
  {
   "titulo": "Uma sociologia da viola caipira",
@@ -7772,7 +7798,9 @@
   "lombada": "estante/lombadas/o-voo-da-embraer.webp",
   "prop": 0.05,
   "tom": "#8e9296",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/o-voo-da-embraer.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Inovar ou inovar",
@@ -7784,7 +7812,9 @@
   "lombada": "estante/lombadas/inovar-ou-inovar.webp",
   "prop": 0.073,
   "tom": "#797b80",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/inovar-ou-inovar.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Sociologia da fotografia e da imagem",
