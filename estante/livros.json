@@ -2801,7 +2801,9 @@
   "lombada": "estante/lombadas/a-revolucao-urbana.webp",
   "prop": 0.055,
   "tom": "#3e3c66",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/a-revolucao-urbana.webp",
+  "prop_capa": 0.688
  },
  {
   "titulo": "O vale de Campan: estudo de sociologia rural",
@@ -3077,7 +3079,9 @@
   "lombada": "estante/lombadas/a-destruicao-da-razao.webp",
   "prop": 0.168,
   "tom": "#d9dadb",
-  "altura_foto": 25.5
+  "altura_foto": 25.5,
+  "capa": "estante/capas/a-destruicao-da-razao.webp",
+  "prop_capa": 0.714
  },
  {
   "titulo": "O privilégio da servidão",
@@ -4413,7 +4417,9 @@
   "lombada": "estante/lombadas/marx-e-engels-como-historiadores-da-literatura.webp",
   "prop": 0.063,
   "tom": "#595048",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/marx-e-engels-como-historiadores-da-literatura.webp",
+  "prop_capa": 0.701
  },
  {
   "titulo": "A teoria da alienação em Marx",
@@ -5542,7 +5548,9 @@
   "lombada": "estante/lombadas/cadernos-filosoficos.webp",
   "prop": 0.117,
   "tom": "#dad387",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/cadernos-filosoficos.webp",
+  "prop_capa": 0.737
  },
  {
   "titulo": "O Estado e a revolução",
@@ -5738,7 +5746,9 @@
   "lombada": "estante/lombadas/metodos-de-investigacao-sociologica.webp",
   "prop": 0.072,
   "tom": "#2b3018",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/metodos-de-investigacao-sociologica.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Os métodos da sociologia",
@@ -5786,7 +5796,9 @@
   "lombada": "estante/lombadas/ferramentas-para-o-pesquisador-iniciante.webp",
   "prop": 0.097,
   "tom": "#a19f9c",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/ferramentas-para-o-pesquisador-iniciante.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Definições",
@@ -5848,7 +5860,7 @@
   "altura_foto": 25
  },
  {
-  "titulo": "Etnografias urbanas",
+  "titulo": "Etnografias urbanas: quando o campo é a cidade",
   "autor": "José Guilherme Cantor Magnani, Enrico Spaggiari, Mariana Hangai Vaz Guimarães Nogueira, Rodrigo Valentim Chiquetto e Yuri Bassichetto Tambucci",
   "assunto": "Métodos",
   "editora": "Editora Vozes",
@@ -5860,7 +5872,9 @@
   "lombada": "estante/lombadas/etnografias-urbanas.webp",
   "prop": 0.083,
   "tom": "#2c2727",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/etnografias-urbanas.webp",
+  "prop_capa": 0.653
  },
  {
   "titulo": "Evidências",
@@ -7284,10 +7298,12 @@
   "lombada": "estante/lombadas/para-uma-ontologia-do-ser-social-i.webp",
   "prop": 0.122,
   "tom": "#656062",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/para-uma-ontologia-do-ser-social-i.webp",
+  "prop_capa": 0.694
  },
  {
-  "titulo": "Essenciais são os livros não escritos",
+  "titulo": "Essenciais são os livros não escritos: últimas entrevistas (1966-1971)",
   "autor": "György Lukács",
   "assunto": "Filosofia",
   "editora": "Boitempo",
@@ -7298,10 +7314,12 @@
   "lombada": "estante/lombadas/essenciais-sao-os-livros-nao-escritos.webp",
   "prop": 0.09,
   "tom": "#4e4344",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/essenciais-sao-os-livros-nao-escritos.webp",
+  "prop_capa": 0.694
  },
  {
-  "titulo": "Reboquismo e dialética",
+  "titulo": "Reboquismo e dialética: uma resposta aos críticos de História e consciência de classe",
   "autor": "György Lukács",
   "assunto": "Filosofia",
   "editora": "Boitempo",
@@ -7312,7 +7330,9 @@
   "lombada": "estante/lombadas/reboquismo-e-dialetica.webp",
   "prop": 0.038,
   "tom": "#787874",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/reboquismo-e-dialetica.webp",
+  "prop_capa": 0.675
  },
  {
   "titulo": "Pensamento vivido: autobiografia em diálogo",
@@ -7340,7 +7360,9 @@
   "lombada": "estante/lombadas/conversando-com-lukacs.webp",
   "prop": 0.053,
   "tom": "#cdcdcf",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/conversando-com-lukacs.webp",
+  "prop_capa": 0.652
  },
  {
   "titulo": "Notas para uma ética",
@@ -7365,7 +7387,9 @@
   "lombada": "estante/lombadas/introducao-a-uma-estetica-marxista.webp",
   "prop": 0.073,
   "tom": "#a9ae4a",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/introducao-a-uma-estetica-marxista.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "Trabalho, indivíduo, história",
@@ -7908,7 +7932,9 @@
   "lombada": "estante/lombadas/sociologia-da-fotografia-e-da-imagem.webp",
   "prop": 0.057,
   "tom": "#141316",
-  "altura_foto": 25
+  "altura_foto": 25,
+  "capa": "estante/capas/sociologia-da-fotografia-e-da-imagem.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "A sociologia enraizada de José de Souza Martins",
@@ -8012,7 +8038,7 @@
   "altura_foto": 23
  },
  {
-  "titulo": "Tableaux de famille",
+  "titulo": "Tableaux de famille: heurs et malheurs scolaires en milieux populaires",
   "autor": "Bernard Lahire",
   "assunto": "Sociologia",
   "editora": "Points",
@@ -8021,7 +8047,9 @@
   "lombada": "estante/lombadas/tableaux-de-famille.webp",
   "prop": 0.128,
   "tom": "#b2b4b5",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/tableaux-de-famille.webp",
+  "prop_capa": 0.607
  },
  {
   "titulo": "O cotidiano e a história",
