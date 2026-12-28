@@ -3023,7 +3023,9 @@
   "lombada": "estante/lombadas/o-conceito-de-dialetica-em-lukacs.webp",
   "prop": 0.04,
   "tom": "#60475b",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/o-conceito-de-dialetica-em-lukacs.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "O jovem Hegel e os problemas da sociedade capitalista",
@@ -3606,7 +3608,9 @@
   "lombada": "estante/lombadas/cotidiano.webp",
   "prop": 0.035,
   "tom": "#e4dbb7",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/cotidiano.webp",
+  "prop_capa": 0.671
  },
  {
   "titulo": "Pele negra, máscaras brancas",
@@ -6116,13 +6120,14 @@
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
   "idioma": "português",
-  "isbn": "9788571393370",
-  "ano": 2001,
-  "paginas": 416,
+  "isbn": "9788539306305",
+  "ano": 2017,
   "lombada": "estante/lombadas/introducao-a-logica.webp",
   "prop": 0.137,
   "tom": "#1b5b7f",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/introducao-a-logica.webp",
+  "prop_capa": 0.662
  },
  {
   "titulo": "Tópicos em ontologia analítica",
@@ -6717,7 +6722,9 @@
   "lombada": "estante/lombadas/sociologia.webp",
   "prop": 0.237,
   "tom": "#cc857c",
-  "altura_foto": 24
+  "altura_foto": 24,
+  "capa": "estante/capas/sociologia.webp",
+  "prop_capa": 0.723
  },
  {
   "titulo": "Ciladas no caminho do conhecimento sociológico",
@@ -7205,7 +7212,7 @@
   "prop_capa": 0.667
  },
  {
-  "titulo": "A cidade inteligente",
+  "titulo": "A cidade inteligente: tecnologias urbanas e democracia",
   "autor": "Evgeny Morozov e Francesca Bria",
   "assunto": "Sociologia",
   "editora": "Ubu Editora",
@@ -7217,7 +7224,9 @@
   "lombada": "estante/lombadas/a-cidade-inteligente.webp",
   "prop": 0.082,
   "tom": "#383992",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/a-cidade-inteligente.webp",
+  "prop_capa": 0.603
  },
  {
   "titulo": "Formação da literatura brasileira",
@@ -7249,7 +7258,7 @@
   "altura_foto": 21.5
  },
  {
-  "titulo": "Python para data science",
+  "titulo": "Python para data science e machine learning descomplicado",
   "autor": "Amílcar Netto e Francisco Maciel",
   "assunto": "Métodos",
   "editora": "Alta Books",
@@ -7258,7 +7267,9 @@
   "lombada": "estante/lombadas/python-para-data-science.webp",
   "prop": 0.088,
   "tom": "#5a4667",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/python-para-data-science-e-machine-learning-descomplicado.webp",
+  "prop_capa": 0.708
  },
  {
   "titulo": "Luta por reconhecimento",
@@ -7717,7 +7728,9 @@
   "lombada": "estante/lombadas/utopia.webp",
   "prop": 0.063,
   "tom": "#686063",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/utopia.webp",
+  "prop_capa": 0.649
  },
  {
   "titulo": "Causal Inference",
