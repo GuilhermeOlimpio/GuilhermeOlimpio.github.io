@@ -1955,7 +1955,9 @@
   "altura": 23,
   "lombada": "estante/lombadas/moderna-pelo-avesso.webp",
   "prop": 0.085,
-  "tom": "#b3b6bf"
+  "tom": "#b3b6bf",
+  "capa": "estante/capas/moderna-pelo-avesso.webp",
+  "prop_capa": 0.731
  },
  {
   "titulo": "Cultura homeopática: uma investigação sobre a comunicação do desconhecimento",
@@ -3370,7 +3372,7 @@
   "titulo": "A tradição esquecida: Os parceiros do Rio Bonito e a sociologia de Antonio Candido",
   "autor": "Luiz Carlos Jackson",
   "assunto": "Sociologia",
-  "editora": "Editora UFMG",
+  "editora": "Editora UFMG/Humanitas",
   "idioma": "português",
   "subarea": "Pensamento social",
   "isbn": "9788570412676",
@@ -3686,7 +3688,9 @@
   "lombada": "estante/lombadas/o-teatro-do-bem-e-do-mal.webp",
   "prop": 0.052,
   "tom": "#62595f",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/o-teatro-do-bem-e-do-mal.webp",
+  "prop_capa": 0.601
  },
  {
   "titulo": "Bocas do tempo",
@@ -3701,7 +3705,9 @@
   "lombada": "estante/lombadas/bocas-do-tempo.webp",
   "prop": 0.11,
   "tom": "#6f7fb5",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/bocas-do-tempo.webp",
+  "prop_capa": 0.601
  },
  {
   "titulo": "A memória e as ciências humanas: um conceito transdisciplinar em pesquisas atuais na Alemanha e no Brasil",
@@ -3742,14 +3748,18 @@
   "lombada": "estante/lombadas/manual-de-filosofia-politica.webp",
   "prop": 0.092,
   "tom": "#808f82",
-  "altura_foto": 24
+  "altura_foto": 24,
+  "capa": "estante/capas/manual-de-filosofia-politica.webp",
+  "prop_capa": 0.72
  },
  {
   "titulo": "Batman: a piada mortal",
   "autor": "Alan Moore e Brian Bolland",
   "assunto": "História em quadrinhos",
   "editora": "Panini",
-  "idioma": "português"
+  "idioma": "português",
+  "capa": "estante/capas/batman.webp",
+  "prop_capa": 0.663
  },
  {
   "titulo": "Os sertões",
@@ -3788,7 +3798,9 @@
   "lombada": "estante/lombadas/o-curioso-caso-de-benjamin-button.webp",
   "prop": 0.035,
   "tom": "#8e8a94",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/o-curioso-caso-de-benjamin-button.webp",
+  "prop_capa": 0.666
  },
  {
   "titulo": "Admirável mundo novo",
@@ -4127,7 +4139,9 @@
   "lombada": "estante/lombadas/introducao-a-teoria-da-ciencia.webp",
   "prop": 0.09,
   "tom": "#62598d",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/introducao-a-teoria-da-ciencia.webp",
+  "prop_capa": 0.625
  },
  {
   "titulo": "Ideology and Utopia",
@@ -4166,7 +4180,9 @@
   "lombada": "estante/lombadas/nietzsche.webp",
   "prop": 0.055,
   "tom": "#c9957d",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/nietzsche.webp",
+  "prop_capa": 0.7
  },
  {
   "titulo": "Os sentidos do trabalho: ensaio sobre a afirmação e a negação do trabalho",
@@ -4265,7 +4281,9 @@
   "lombada": "estante/lombadas/do-contrato-social.webp",
   "prop": 0.053,
   "tom": "#232327",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/do-contrato-social.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Farsa de Inês Pereira, Auto da barca do inferno, Auto da alma e Pranto de Maria Parda",
@@ -4550,7 +4568,9 @@
   "lombada": "estante/lombadas/assim-falou-zaratustra.webp",
   "prop": 0.132,
   "tom": "#89529b",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/assim-falou-zaratustra.webp",
+  "prop_capa": 0.674
  },
  {
   "titulo": "Ciência e política: duas vocações",
@@ -4574,7 +4594,9 @@
   "lombada": "estante/lombadas/historia-do-estruturalismo.webp",
   "prop": 0.352,
   "tom": "#63485f",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/historia-do-estruturalismo.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "O estruturalismo e a miséria da razão",
@@ -4758,7 +4780,7 @@
   "altura_foto": 20
  },
  {
-  "titulo": "Marxismo e filosofia da linguagem",
+  "titulo": "Marxismo e filosofia da linguagem: problemas fundamentais do método sociológico na ciência da linguagem",
   "autor": "Valentin Volóchinov",
   "assunto": "Linguística",
   "editora": "Editora 34",
@@ -4766,7 +4788,9 @@
   "lombada": "estante/lombadas/marxismo-e-filosofia-da-linguagem.webp",
   "prop": 0.103,
   "tom": "#a5aaac",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/marxismo-e-filosofia-da-linguagem.webp",
+  "prop_capa": 0.67
  },
  {
   "titulo": "Teorias da etnicidade",
@@ -4829,18 +4853,23 @@
   "titulo": "O banquete",
   "autor": "Platão",
   "assunto": "Filosofia",
-  "editora": "Editora Vozes",
-  "idioma": "português"
+  "editora": "Nova Fronteira/Saraiva de Bolso",
+  "idioma": "português",
+  "capa": "estante/capas/o-banquete.webp",
+  "prop_capa": 0.599,
+  "isbn": "9788520927410",
+  "ano": 2012
  },
  {
   "titulo": "Apologia de Sócrates",
   "autor": "Platão",
   "assunto": "Filosofia",
-  "editora": "Editora Vozes",
+  "editora": "Nova Fronteira/Saraiva de Bolso",
   "idioma": "português",
-  "isbn": "9786557131084",
-  "ano": 2021,
-  "paginas": 42
+  "isbn": "9788520925850",
+  "ano": 2011,
+  "capa": "estante/capas/apologia-de-socrates.webp",
+  "prop_capa": 0.673
  },
  {
   "titulo": "Dom Casmurro",
@@ -4860,15 +4889,17 @@
   "titulo": "O existencialismo é um humanismo",
   "autor": "Jean-Paul Sartre",
   "assunto": "Filosofia",
-  "editora": "Editora Vozes",
+  "editora": "Vozes de Bolso",
   "idioma": "português",
-  "isbn": "9788532666826",
-  "ano": 2023,
-  "paginas": 53,
+  "isbn": "9788532642868",
+  "ano": 2014,
+  "paginas": 64,
   "lombada": "estante/lombadas/o-existencialismo-e-um-humanismo.webp",
   "prop": 0.03,
   "tom": "#232730",
-  "altura_foto": 16.5
+  "altura_foto": 16.5,
+  "capa": "estante/capas/o-existencialismo-e-um-humanismo.webp",
+  "prop_capa": 0.605
  },
  {
   "titulo": "A arte da guerra",
@@ -4912,7 +4943,9 @@
   "lombada": "estante/lombadas/o-anticristo.webp",
   "prop": 0.045,
   "tom": "#8ba5bf",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/o-anticristo.webp",
+  "prop_capa": 0.641
  },
  {
   "titulo": "Humano, demasiado humano",
@@ -4939,7 +4972,9 @@
   "lombada": "estante/lombadas/o-nascimento-da-tragedia.webp",
   "prop": 0.052,
   "tom": "#dad9d9",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/o-nascimento-da-tragedia.webp",
+  "prop_capa": 0.693
  },
  {
   "titulo": "Ecce homo",
@@ -4950,7 +4985,9 @@
   "lombada": "estante/lombadas/ecce-homo.webp",
   "prop": 0.045,
   "tom": "#d6d5d4",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/ecce-homo.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Genealogia da moral",
@@ -4961,7 +4998,9 @@
   "lombada": "estante/lombadas/genealogia-da-moral.webp",
   "prop": 0.062,
   "tom": "#c4bbb9",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/genealogia-da-moral.webp",
+  "prop_capa": 0.7
  },
  {
   "titulo": "A gaia ciência",
@@ -4975,7 +5014,9 @@
   "lombada": "estante/lombadas/a-gaia-ciencia.webp",
   "prop": 0.092,
   "tom": "#c9c6c3",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/a-gaia-ciencia.webp",
+  "prop_capa": 0.691
  },
  {
   "titulo": "Crepúsculo dos ídolos",
@@ -5065,7 +5106,9 @@
   "lombada": "estante/lombadas/dicionario-de-economia-politica-marxista.webp",
   "prop": 0.125,
   "tom": "#d69682",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/dicionario-de-economia-politica-marxista.webp",
+  "prop_capa": 0.7
  },
  {
   "titulo": "Ensaio sobre a teoria do dinheiro de Marx",
@@ -6190,7 +6233,7 @@
   "titulo": "Fenomenologia do espírito",
   "autor": "Georg Wilhelm Friedrich Hegel",
   "assunto": "Filosofia",
-  "editora": "Editora Vozes",
+  "editora": "Vozes/Editora Universitária São Francisco",
   "idioma": "português",
   "lombada": "estante/lombadas/fenomenologia-do-espirito.webp",
   "prop": 0.13,
@@ -7767,7 +7810,9 @@
   "lombada": "estante/lombadas/o-grande-gatsby.webp",
   "prop": 0.072,
   "tom": "#15181c",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/o-grande-gatsby.webp",
+  "prop_capa": 0.65
  },
  {
   "titulo": "Revolutionäre Stadtteilarbeit",
@@ -8248,7 +8293,9 @@
   "lombada": "estante/lombadas/os-orgaos-dos-sentidos.webp",
   "prop": 0.075,
   "tom": "#7ea793",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/os-orgaos-dos-sentidos.webp",
+  "prop_capa": 0.653
  },
  {
   "titulo": "A bela e a fera",
