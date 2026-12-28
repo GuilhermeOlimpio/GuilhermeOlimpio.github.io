@@ -1615,7 +1615,9 @@
   "altura": 21,
   "lombada": "estante/lombadas/anjos-de-fuzil.webp",
   "prop": 0.192,
-  "tom": "#c18f75"
+  "tom": "#c18f75",
+  "capa": "estante/capas/anjos-de-fuzil.webp",
+  "prop_capa": 0.669
  },
  {
   "titulo": "Acertar as contas: aprimorando a teoria e a pesquisa social",
@@ -2964,7 +2966,9 @@
   "lombada": "estante/lombadas/mercado-de-opiniao-politica.webp",
   "prop": 0.075,
   "tom": "#b9bbc0",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/mercado-de-opiniao-politica.webp",
+  "prop_capa": 0.701
  },
  {
   "titulo": "Lukács e seus contemporâneos",
@@ -3185,7 +3189,9 @@
   "lombada": "estante/lombadas/manet.webp",
   "prop": 0.145,
   "tom": "#bcb1b6",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/manet.webp",
+  "prop_capa": 0.677
  },
  {
   "titulo": "Um convite à sociologia reflexiva",
@@ -3954,7 +3960,9 @@
   "lombada": "estante/lombadas/o-romance-de-formacao.webp",
   "prop": 0.13,
   "tom": "#dec3bb",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/o-romance-de-formacao.webp",
+  "prop_capa": 0.66
  },
  {
   "titulo": "Os miseráveis",
@@ -4317,7 +4325,9 @@
   "lombada": "estante/lombadas/outsiders.webp",
   "prop": 0.125,
   "tom": "#5a4396",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/outsiders.webp",
+  "prop_capa": 0.657
  },
  {
   "titulo": "Ciladas da diferença",
@@ -4383,7 +4393,9 @@
   "lombada": "estante/lombadas/cidadaos-substituidos-por-algoritmos.webp",
   "prop": 0.083,
   "tom": "#be9f56",
-  "altura_foto": 18.5
+  "altura_foto": 18.5,
+  "capa": "estante/capas/cidadaos-substituidos-por-algoritmos.webp",
+  "prop_capa": 0.618
  },
  {
   "titulo": "A revolução coreana",
@@ -4572,7 +4584,9 @@
   "lombada": "estante/lombadas/sociologia-das-religioes.webp",
   "prop": 0.043,
   "tom": "#0f0c0b",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/sociologia-das-religioes.webp",
+  "prop_capa": 0.573
  },
  {
   "titulo": "Racismo estrutural",
@@ -7425,7 +7439,9 @@
   "lombada": "estante/lombadas/monadologia-e-sociologia.webp",
   "prop": 0.085,
   "tom": "#b6b1ac",
-  "altura_foto": 18.5
+  "altura_foto": 18.5,
+  "capa": "estante/capas/monadologia-e-sociologia.webp",
+  "prop_capa": 0.709
  },
  {
   "titulo": "Eu, robô",
@@ -7881,7 +7897,9 @@
   "lombada": "estante/lombadas/reconhecimento-redistribuicao-e-desreconheciment.webp",
   "prop": 0.098,
   "tom": "#4a505b",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/reconhecimento-redistribuicao-e-desreconhecimento.webp",
+  "prop_capa": 0.679
  },
  {
   "titulo": "Os órgãos dos sentidos",
@@ -7948,7 +7966,9 @@
   "lombada": "estante/lombadas/hobbes-no-concurso-de-agregacao.webp",
   "prop": 0.03,
   "tom": "#c1c2c4",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/hobbes-no-concurso-de-agregacao.webp",
+  "prop_capa": 0.607
  },
  {
   "titulo": "Montesquieu e Rousseau",
@@ -7960,7 +7980,9 @@
   "lombada": "estante/lombadas/montesquieu-e-rousseau.webp",
   "prop": 0.035,
   "tom": "#100f10",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/montesquieu-e-rousseau.webp",
+  "prop_capa": 0.666
  },
  {
   "titulo": "Les règles de la méthode sociologique",
@@ -7972,7 +7994,9 @@
   "lombada": "estante/lombadas/les-regles-de-la-methode-sociologique.webp",
   "prop": 0.063,
   "tom": "#a35863",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/les-regles-de-la-methode-sociologique.webp",
+  "prop_capa": 0.657
  },
  {
   "titulo": "O suicídio",
