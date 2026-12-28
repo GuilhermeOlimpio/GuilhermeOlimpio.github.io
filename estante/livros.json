@@ -90,7 +90,9 @@
   "isbn": "9788511010572",
   "ano": 1997,
   "paginas": 104,
-  "altura": 16
+  "altura": 16,
+  "capa": "estante/capas/o-que-e-sociologia.webp",
+  "prop_capa": 0.717
  },
  {
   "titulo": "Em defesa da sociologia: ensaios, interpretações e tréplicas",
@@ -133,7 +135,9 @@
   "lombada": "estante/lombadas/conceitos-essenciais-da-sociologia.webp",
   "prop": 0.093,
   "tom": "#39342f",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/conceitos-essenciais-da-sociologia.webp",
+  "prop_capa": 0.662
  },
  {
   "titulo": "Teoria social: vinte lições introdutórias",
@@ -1624,7 +1628,7 @@
   "prop_capa": 0.669
  },
  {
-  "titulo": "Acertar as contas: aprimorando a teoria e a pesquisa social",
+  "titulo": "Acertar as contas: como melhorar a pesquisa e a teoria social",
   "autor": "Stanley Lieberson",
   "assunto": "Métodos",
   "editora": "Editora UFRJ",
@@ -1636,7 +1640,9 @@
   "lombada": "estante/lombadas/acertar-as-contas.webp",
   "prop": 0.068,
   "tom": "#e7e7e9",
-  "altura_foto": 24.5
+  "altura_foto": 24.5,
+  "capa": "estante/capas/acertar-as-contas.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "Social Inquiry and Bayesian Inference: Rethinking Qualitative Research",
@@ -2026,7 +2032,9 @@
   "lombada": "estante/lombadas/teoria-da-acao-comunicativa-volume-1.webp",
   "prop": 0.137,
   "tom": "#a9a8b2",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/teoria-da-acao-comunicativa-volume-1.webp",
+  "prop_capa": 0.669
  },
  {
   "titulo": "Teoria da ação comunicativa – Volume 2",
@@ -2039,7 +2047,9 @@
   "lombada": "estante/lombadas/teoria-da-acao-comunicativa-volume-2.webp",
   "prop": 0.16,
   "tom": "#a09da7",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/teoria-da-acao-comunicativa-volume-2.webp",
+  "prop_capa": 0.666
  },
  {
   "titulo": "The Structure of Social Action, vol. 2",
@@ -2589,16 +2599,18 @@
   "altura_foto": 25
  },
  {
-  "titulo": "The Rules of Sociological Method",
+  "titulo": "The Rules of Sociological Method and Selected Texts on Sociology and its Method",
   "autor": "Émile Durkheim",
   "assunto": "Sociologia",
-  "editora": "",
+  "editora": "Free Press",
   "idioma": "inglês",
   "subarea": "Teoria social",
   "lombada": "estante/lombadas/the-rules-of-sociological-method.webp",
   "prop": 0.088,
   "tom": "#b8ae23",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/the-rules-of-sociological-method.webp",
+  "prop_capa": 0.647
  },
  {
   "titulo": "Da divisão do trabalho social",
@@ -2651,11 +2663,12 @@
   "idioma": "português",
   "subarea": "Sociologia da cultura",
   "isbn": "9786556600543",
-  "capa": "desenhada",
+  "capa": "estante/capas/as-formas-elementares-da-vida-religiosa.webp",
   "lombada": "estante/lombadas/as-formas-elementares-da-vida-religiosa.webp",
   "prop": 0.123,
   "tom": "#dcdcde",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "prop_capa": 0.666
  },
  {
   "titulo": "A educação moral",
@@ -2725,7 +2738,7 @@
   "altura_foto": 22.5
  },
  {
-  "titulo": "A sociedade em laços",
+  "titulo": "A sociedade em laços: teoria do vínculo social",
   "autor": "Serge Paugam",
   "assunto": "Sociologia",
   "editora": "Ateliê de Humanidades",
@@ -2735,7 +2748,9 @@
   "lombada": "estante/lombadas/a-sociedade-em-lacos.webp",
   "prop": 0.207,
   "tom": "#bfc1c0",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/a-sociedade-em-lacos.webp",
+  "prop_capa": 0.675
  },
  {
   "titulo": "A justificação: sobre as economias da grandeza",
@@ -3343,7 +3358,7 @@
   "altura_foto": 24
  },
  {
-  "titulo": "A tradição esquecida",
+  "titulo": "A tradição esquecida: Os parceiros do Rio Bonito e a sociologia de Antonio Candido",
   "autor": "Luiz Carlos Jackson",
   "assunto": "Sociologia",
   "editora": "Editora UFMG",
@@ -3353,7 +3368,9 @@
   "lombada": "estante/lombadas/a-tradicao-esquecida.webp",
   "prop": 0.09,
   "tom": "#6a7a6b",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/a-tradicao-esquecida.webp",
+  "prop_capa": 0.749
  },
  {
   "titulo": "Conversas com sociólogos brasileiros",
@@ -4130,19 +4147,20 @@
   "altura_foto": 23
  },
  {
-  "titulo": "Os sentidos do trabalho",
+  "titulo": "Os sentidos do trabalho: ensaio sobre a afirmação e a negação do trabalho",
   "autor": "Ricardo Antunes",
   "assunto": "Sociologia",
   "editora": "Boitempo",
   "idioma": "português",
   "subarea": "Sociologia do trabalho",
-  "isbn": "9786557174449",
-  "ano": 2025,
-  "paginas": 314,
+  "ano": 2009,
+  "paginas": 287,
   "lombada": "estante/lombadas/os-sentidos-do-trabalho.webp",
   "prop": 0.065,
   "tom": "#a7aa83",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/os-sentidos-do-trabalho.webp",
+  "prop_capa": 0.679
  },
  {
   "titulo": "Capitalismo, socialismo e democracia",
@@ -4339,7 +4357,9 @@
   "lombada": "estante/lombadas/bitcoin.webp",
   "prop": 0.092,
   "tom": "#b7b1ac",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/bitcoin.webp",
+  "prop_capa": 0.66
  },
  {
   "titulo": "Curso de linguística geral",
@@ -4551,7 +4571,9 @@
   "lombada": "estante/lombadas/a-sociologia-urbana-de-robert-e-park.webp",
   "prop": 0.057,
   "tom": "#8d3429",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/a-sociologia-urbana-de-robert-e-park.webp",
+  "prop_capa": 0.662
  },
  {
   "titulo": "Estrutura urbana e ecologia humana",
@@ -6635,7 +6657,9 @@
   "lombada": "estante/lombadas/sociologia-relacional.webp",
   "prop": 0.117,
   "tom": "#d0ccc9",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/sociologia-relacional.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "Horizontes das ciências sociais no Brasil: sociologia",
@@ -6659,7 +6683,9 @@
   "lombada": "estante/lombadas/teorias-sociologicas-no-seculo-xx.webp",
   "prop": 0.035,
   "tom": "#b59f6f",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/teorias-sociologicas-no-seculo-xx.webp",
+  "prop_capa": 0.66
  },
  {
   "titulo": "Homem e sociedade",
@@ -6738,10 +6764,12 @@
   "lombada": "estante/lombadas/ciladas-no-caminho-do-conhecimento-sociologico.webp",
   "prop": 0.065,
   "tom": "#e8e6e4",
-  "altura_foto": 24
+  "altura_foto": 24,
+  "capa": "estante/capas/ciladas-no-caminho-do-conhecimento-sociologico.webp",
+  "prop_capa": 0.703
  },
  {
-  "titulo": "Por uma nova sociologia clássica",
+  "titulo": "Por uma nova sociologia clássica: re-unindo teoria social, filosofia moral e os studies",
   "autor": "Alain Caillé e Frédéric Vandenberghe",
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
@@ -6753,7 +6781,9 @@
   "lombada": "estante/lombadas/por-uma-nova-sociologia-classica.webp",
   "prop": 0.038,
   "tom": "#454457",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/por-uma-nova-sociologia-classica.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Textos básicos de sociologia",
@@ -7015,7 +7045,9 @@
   "lombada": "estante/lombadas/elementos-de-sociologia.webp",
   "prop": 0.12,
   "tom": "#aa9b64",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/elementos-de-sociologia.webp",
+  "prop_capa": 0.656
  },
  {
   "titulo": "Sociologia para quê?",
@@ -7295,7 +7327,9 @@
   "lombada": "estante/lombadas/les-classes-sociales-dans-le-capitalisme-aujourd.webp",
   "prop": 0.122,
   "tom": "#cdc5ae",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/les-classes-sociales-dans-le-capitalisme-aujourd-hui.webp",
+  "prop_capa": 0.676
  },
  {
   "titulo": "Para uma ontologia do ser social I",
@@ -7854,13 +7888,15 @@
   "titulo": "A universidade da comunhão paulista",
   "autor": "Irene R. Cardoso",
   "assunto": "Sociologia",
-  "editora": "Cortez",
+  "editora": "Cortez/Autores Associados",
   "idioma": "português",
   "subarea": "Sociologia da educação",
   "lombada": "estante/lombadas/a-universidade-da-comunhao-paulista.webp",
   "prop": 0.073,
   "tom": "#3c785b",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/a-universidade-da-comunhao-paulista.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "À procura de trabalho",
@@ -8039,7 +8075,7 @@
   "ano": 2017
  },
  {
-  "titulo": "Gestão da educação",
+  "titulo": "Gestão da educação: a coordenação do trabalho coletivo na escola",
   "autor": "Iracema Santos do Nascimento",
   "assunto": "Sociologia",
   "editora": "Contexto",
@@ -8048,7 +8084,9 @@
   "lombada": "estante/lombadas/gestao-da-educacao.webp",
   "prop": 0.038,
   "tom": "#84a659",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/gestao-da-educacao.webp",
+  "prop_capa": 0.694
  },
  {
   "titulo": "Tableaux de famille: heurs et malheurs scolaires en milieux populaires",
@@ -8076,7 +8114,9 @@
   "lombada": "estante/lombadas/o-cotidiano-e-a-historia.webp",
   "prop": 0.042,
   "tom": "#5d3639",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/o-cotidiano-e-a-historia.webp",
+  "prop_capa": 0.646
  },
  {
   "titulo": "Reconhecimento, redistribuição e desreconhecimento",
@@ -8217,7 +8257,9 @@
   "lombada": "estante/lombadas/a-sociologia-e-as-ciencias-sociais.webp",
   "prop": 0.065,
   "tom": "#8e5454",
-  "altura_foto": 18.5
+  "altura_foto": 18.5,
+  "capa": "estante/capas/a-sociologia-e-as-ciencias-sociais.webp",
+  "prop_capa": 0.677
  },
  {
   "titulo": "Educação e sociologia",
@@ -8439,14 +8481,19 @@
   "altura_foto": 17.5
  },
  {
-  "titulo": "Minima moralia",
+  "titulo": "Minima moralia: reflections from damaged life",
   "autor": "Theodor W. Adorno",
   "assunto": "Filosofia",
-  "editora": "",
-  "idioma": "português",
+  "editora": "Verso",
+  "idioma": "inglês",
   "lombada": "estante/lombadas/minima-moralia.webp",
   "prop": 0.08,
   "tom": "#2e282a",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/minima-moralia.webp",
+  "prop_capa": 0.652,
+  "isbn": "9781788738538",
+  "ano": 2020,
+  "paginas": 272
  }
 ]
