@@ -4923,7 +4923,9 @@
   "lombada": "estante/lombadas/humano-demasiado-humano.webp",
   "prop": 0.087,
   "tom": "#d8d6d3",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/humano-demasiado-humano.webp",
+  "prop_capa": 0.651
  },
  {
   "titulo": "O nascimento da tragédia",
@@ -5010,7 +5012,9 @@
   "lombada": "estante/lombadas/historia-natureza-trabalho-e-educacao.webp",
   "prop": 0.175,
   "tom": "#afb0ba",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/historia-natureza-trabalho-e-educacao.webp",
+  "prop_capa": 0.666
  },
  {
   "titulo": "Cartas sobre O capital",
@@ -5163,21 +5167,23 @@
   "lombada": "estante/lombadas/os-marxistas-e-a-arte.webp",
   "prop": 0.048,
   "tom": "#141413",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/os-marxistas-e-a-arte.webp",
+  "prop_capa": 0.687
  },
  {
-  "titulo": "Cadernos do cárcere, vol. 1",
+  "titulo": "Cadernos do cárcere, vol. 1: Introdução ao estudo da filosofia. A filosofia de Benedetto Croce",
   "autor": "Antonio Gramsci",
   "assunto": "Filosofia",
   "editora": "Civilização Brasileira",
   "idioma": "português",
-  "isbn": "9786558021100",
-  "ano": 2023,
-  "paginas": 564,
+  "isbn": "9788520005118",
   "lombada": "estante/lombadas/cadernos-do-carcere-vol-1.webp",
   "prop": 0.145,
   "tom": "#24231c",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/cadernos-do-carcere-vol-1.webp",
+  "prop_capa": 0.642
  },
  {
   "titulo": "Sentido da dialética: Marx: lógica e política",
@@ -5233,7 +5239,9 @@
   "lombada": "estante/lombadas/a-ideologia-alema.webp",
   "prop": 0.048,
   "tom": "#e3e3df",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/a-ideologia-alema.webp",
+  "prop_capa": 0.647
  },
  {
   "titulo": "Os despossuídos",
@@ -5258,7 +5266,9 @@
   "lombada": "estante/lombadas/miseria-da-filosofia.webp",
   "prop": 0.057,
   "tom": "#bd7b83",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/miseria-da-filosofia.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Crítica do programa de Gotha",
@@ -5299,7 +5309,9 @@
   "lombada": "estante/lombadas/diferenca-entre-a-filosofia-da-natureza-de-democ.webp",
   "prop": 0.042,
   "tom": "#f8bda3",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/diferenca-entre-a-filosofia-da-natureza-de-democrito-e-a-de-epicuro.webp",
+  "prop_capa": 0.69
  },
  {
   "titulo": "Manifesto comunista e Teses de abril",
@@ -5339,7 +5351,9 @@
   "lombada": "estante/lombadas/critica-da-filosofia-do-direito-de-hegel.webp",
   "prop": 0.047,
   "tom": "#3bb0ea",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/critica-da-filosofia-do-direito-de-hegel.webp",
+  "prop_capa": 0.673
  },
  {
   "titulo": "Manuscritos econômico-filosóficos",
@@ -5353,7 +5367,9 @@
   "lombada": "estante/lombadas/manuscritos-economico-filosoficos.webp",
   "prop": 0.052,
   "tom": "#3298b2",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/manuscritos-economico-filosoficos.webp",
+  "prop_capa": 0.687
  },
  {
   "titulo": "As lutas de classes na França",
@@ -5411,7 +5427,9 @@
   "lombada": "estante/lombadas/anti-duhring.webp",
   "prop": 0.105,
   "tom": "#797ebd",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/anti-duhring.webp",
+  "prop_capa": 0.705
  },
  {
   "titulo": "Dialética da natureza",
@@ -5425,7 +5443,9 @@
   "lombada": "estante/lombadas/dialetica-da-natureza.webp",
   "prop": 0.1,
   "tom": "#169a9e",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/dialetica-da-natureza.webp",
+  "prop_capa": 0.677
  },
  {
   "titulo": "A arte da pesquisa",
@@ -5575,7 +5595,9 @@
   "lombada": "estante/lombadas/cadernos-de-paris-manuscritos-economico-filosofi.webp",
   "prop": 0.113,
   "tom": "#c7cccf",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/cadernos-de-paris-manuscritos-economico-filosoficos-de-1844.webp",
+  "prop_capa": 0.621
  },
  {
   "titulo": "A ecologia de Marx",
@@ -5693,7 +5715,9 @@
   "lombada": "estante/lombadas/metodos-estruturalistas-nas-ciencias-sociais.webp",
   "prop": 0.083,
   "tom": "#bb8847",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/metodos-estruturalistas-nas-ciencias-sociais.webp",
+  "prop_capa": 0.646
  },
  {
   "titulo": "Redes e sociologia econômica",
@@ -6099,7 +6123,9 @@
   "lombada": "estante/lombadas/logica-matematica.webp",
   "prop": 0.06,
   "tom": "#e7e6e6",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/logica-matematica.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Amostragem probabilística",
@@ -6169,7 +6195,11 @@
   "lombada": "estante/lombadas/fenomenologia-do-espirito.webp",
   "prop": 0.13,
   "tom": "#3e2f42",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/fenomenologia-do-espirito.webp",
+  "prop_capa": 0.652,
+  "isbn": "9788532627698",
+  "paginas": 552
  },
  {
   "titulo": "Epistemologia",
@@ -6183,7 +6213,9 @@
   "lombada": "estante/lombadas/epistemologia.webp",
   "prop": 0.053,
   "tom": "#7b161b",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/epistemologia.webp",
+  "prop_capa": 0.652
  },
  {
   "titulo": "Introdução à epistemologia",
@@ -6194,7 +6226,9 @@
   "lombada": "estante/lombadas/introducao-a-epistemologia.webp",
   "prop": 0.053,
   "tom": "#3f7785",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/introducao-a-epistemologia.webp",
+  "prop_capa": 0.678
  },
  {
   "titulo": "Introdução à lógica",
