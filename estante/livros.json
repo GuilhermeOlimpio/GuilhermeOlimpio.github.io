@@ -5905,10 +5905,10 @@
   "altura_foto": 21.5
  },
  {
-  "titulo": "Pesquisa social",
-  "autor": "",
+  "titulo": "Pesquisa social: projeto e planejamento",
+  "autor": "Sedi Hirano",
   "assunto": "Métodos",
-  "editora": "",
+  "editora": "T. A. Queiroz",
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
   "lombada": "estante/lombadas/pesquisa-social.webp",
@@ -5926,7 +5926,10 @@
   "lombada": "estante/lombadas/pesquisa-social-2.webp",
   "prop": 0.065,
   "tom": "#cebda5",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/pesquisa-social-oracy-nogueira.webp",
+  "prop_capa": 0.633,
+  "ano": 1964
  },
  {
   "titulo": "Ferramentas para o pesquisador iniciante",
@@ -7223,7 +7226,7 @@
  },
  {
   "titulo": "I Fórum de Políticas Universitárias: a USP e seus desafios, módulo 1",
-  "autor": "",
+  "autor": "Marília Junqueira Caldas",
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
@@ -7231,11 +7234,16 @@
   "lombada": "estante/lombadas/i-forum-de-politicas-universitarias.webp",
   "prop": 0.09,
   "tom": "#484445",
-  "altura_foto": 24.5
+  "altura_foto": 24.5,
+  "capa": "estante/capas/a-usp-e-seus-desafios-1.webp",
+  "prop_capa": 0.677,
+  "ano": 2001,
+  "paginas": 264,
+  "isbn": "9788531406218"
  },
  {
   "titulo": "I Fórum de Políticas Universitárias: a USP e seus desafios, módulos 2 e 3",
-  "autor": "",
+  "autor": "Marília Junqueira Caldas",
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
@@ -7243,7 +7251,12 @@
   "lombada": "estante/lombadas/i-forum-de-politicas-universitarias-2.webp",
   "prop": 0.083,
   "tom": "#1b1c1b",
-  "altura_foto": 25
+  "altura_foto": 25,
+  "capa": "estante/capas/a-usp-e-seus-desafios-2-e-3.webp",
+  "prop_capa": 0.75,
+  "ano": 2001,
+  "paginas": 320,
+  "isbn": "9788531406591"
  },
  {
   "titulo": "A pulsão plebeia",
