@@ -2339,7 +2339,9 @@
   "lombada": "estante/lombadas/as-origens-sociais-da-ditadura-e-da-democracia.webp",
   "prop": 0.163,
   "tom": "#e1dfdc",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/as-origens-sociais-da-ditadura-e-da-democracia.webp",
+  "prop_capa": 0.654
  },
  {
   "titulo": "Georg Lukács: etapas de seu pensamento estético",
@@ -2607,7 +2609,9 @@
   "lombada": "estante/lombadas/licoes-de-sociologia.webp",
   "prop": 0.082,
   "tom": "#d9d6d4",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/licoes-de-sociologia.webp",
+  "prop_capa": 0.663
  },
  {
   "titulo": "As regras do método sociológico",
@@ -2620,7 +2624,9 @@
   "lombada": "estante/lombadas/as-regras-do-metodo-sociologico.webp",
   "prop": 0.043,
   "tom": "#d7cec8",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/as-regras-do-metodo-sociologico.webp",
+  "prop_capa": 0.595
  },
  {
   "titulo": "As formas elementares da vida religiosa",
@@ -2658,7 +2664,9 @@
   "lombada": "estante/lombadas/o-socialismo.webp",
   "prop": 0.06,
   "tom": "#dededf",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/o-socialismo.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "Sociologia e antropologia",
@@ -4020,7 +4028,9 @@
   "lombada": "estante/lombadas/o-olhar-do-turista-3-0.webp",
   "prop": 0.088,
   "tom": "#c26e71",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/o-olhar-do-turista-3-0.webp",
+  "prop_capa": 0.704
  },
  {
   "titulo": "Introdução à teoria da ciência",
@@ -5318,7 +5328,9 @@
   "lombada": "estante/lombadas/bibliografia-e-a-sociologia-dos-textos.webp",
   "prop": 0.052,
   "tom": "#76685e",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/bibliografia-e-a-sociologia-dos-textos.webp",
+  "prop_capa": 0.694
  },
  {
   "titulo": "Coerção, capital e Estados europeus",
@@ -6243,7 +6255,9 @@
   "lombada": "estante/lombadas/cultura-filosofica.webp",
   "prop": 0.085,
   "tom": "#e6e5e4",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/cultura-filosofica.webp",
+  "prop_capa": 0.701
  },
  {
   "titulo": "Teoria dos sistemas na prática, vol. I",
@@ -6475,7 +6489,9 @@
   "lombada": "estante/lombadas/sociologia-cultural.webp",
   "prop": 0.113,
   "tom": "#bfbbb9",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/sociologia-cultural.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Teoria sistêmica da desigualdade",
@@ -6487,7 +6503,9 @@
   "lombada": "estante/lombadas/teoria-sistemica-da-desigualdade.webp",
   "prop": 0.112,
   "tom": "#beb9b2",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/teoria-sistemica-da-desigualdade.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Sociologia relacional",
@@ -6660,7 +6678,9 @@
   "lombada": "estante/lombadas/a-reducao-sociologica.webp",
   "prop": 0.072,
   "tom": "#738a59",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/a-reducao-sociologica.webp",
+  "prop_capa": 0.662
  },
  {
   "titulo": "Guerreiro Ramos e a redenção sociológica",
@@ -7103,7 +7123,9 @@
   "lombada": "estante/lombadas/formacao-da-literatura-brasileira.webp",
   "prop": 0.167,
   "tom": "#5f7890",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/formacao-da-literatura-brasileira.webp",
+  "prop_capa": 0.729
  },
  {
   "titulo": "Algoritmos e lógica de programação",
@@ -7293,7 +7315,9 @@
   "lombada": "estante/lombadas/acao-afirmativa.webp",
   "prop": 0.075,
   "tom": "#d07c7a",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/acao-afirmativa.webp",
+  "prop_capa": 0.664
  },
  {
   "titulo": "A máquina das desigualdades",
@@ -7308,7 +7332,9 @@
   "lombada": "estante/lombadas/a-maquina-das-desigualdades.webp",
   "prop": 0.075,
   "tom": "#918983",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/a-maquina-das-desigualdades.webp",
+  "prop_capa": 0.653
  },
  {
   "titulo": "Sociologie des inégalités",
@@ -7329,13 +7355,15 @@
   "titulo": "Desigualdade duradoura",
   "autor": "Charles Tilly",
   "assunto": "Sociologia",
-  "editora": "",
+  "editora": "Hucitec",
   "idioma": "português",
   "subarea": "Estratificação social",
   "lombada": "estante/lombadas/desigualdade-duradoura.webp",
   "prop": 0.083,
   "tom": "#a75060",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/desigualdade-duradoura.webp",
+  "prop_capa": 0.687
  },
  {
   "titulo": "A construção social da realidade",
@@ -7630,7 +7658,9 @@
   "lombada": "estante/lombadas/uma-sociologia-da-viola-caipira.webp",
   "prop": 0.08,
   "tom": "#5b5053",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/uma-sociologia-da-viola-caipira.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "Vanguardas em retrocesso",
@@ -7657,7 +7687,9 @@
   "lombada": "estante/lombadas/florestan-fernandes.webp",
   "prop": 0.048,
   "tom": "#e7e3e4",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/florestan-fernandes.webp",
+  "prop_capa": 0.656
  },
  {
   "titulo": "Chicago oldies?",
@@ -7779,7 +7811,9 @@
   "lombada": "estante/lombadas/a-sociologia-enraizada-de-jose-de-souza-martins.webp",
   "prop": 0.07,
   "tom": "#c4e26e",
-  "altura_foto": 27
+  "altura_foto": 27,
+  "capa": "estante/capas/a-sociologia-enraizada-de-jose-de-souza-martins.webp",
+  "prop_capa": 0.688
  },
  {
   "titulo": "André Rebouças: um engenheiro do Império",
@@ -8034,7 +8068,9 @@
   "lombada": "estante/lombadas/educacao-e-sociologia.webp",
   "prop": 0.03,
   "tom": "#dcd9d9",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/educacao-e-sociologia.webp",
+  "prop_capa": 0.666
  },
  {
   "titulo": "Sociologia e filosofia",
@@ -8046,7 +8082,9 @@
   "lombada": "estante/lombadas/sociologia-e-filosofia.webp",
   "prop": 0.048,
   "tom": "#a1a09c",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/sociologia-e-filosofia.webp",
+  "prop_capa": 0.665
  },
  {
   "titulo": "Sobre o totemismo",
@@ -8169,7 +8207,9 @@
   "lombada": "estante/lombadas/o-discurso-e-a-cidade.webp",
   "prop": 0.092,
   "tom": "#9b71c1",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/o-discurso-e-a-cidade.webp",
+  "prop_capa": 0.656
  },
  {
   "titulo": "As duas mortes de Francisca Júlia",
