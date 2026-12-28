@@ -5890,7 +5890,9 @@
   "lombada": "estante/lombadas/inferencia-estatistica.webp",
   "prop": 0.118,
   "tom": "#1b1d2a",
-  "altura_foto": 26.5
+  "altura_foto": 26.5,
+  "capa": "estante/capas/inferencia-estatistica.webp",
+  "prop_capa": 0.695
  },
  {
   "titulo": "Métodos quantitativos em ciência política",
@@ -7467,7 +7469,7 @@
  },
  {
   "titulo": "Metodologia de pesquisa em sociologia: elaborando um projeto e realizando uma pesquisa",
-  "autor": "",
+  "autor": "Luana Motta e Breilla Zanon",
   "assunto": "Métodos",
   "editora": "EdUFSCar",
   "idioma": "português",
@@ -7478,7 +7480,9 @@
   "lombada": "estante/lombadas/metodologia-de-pesquisa-em-sociologia.webp",
   "prop": 0.063,
   "tom": "#6da492",
-  "altura_foto": 19.5
+  "altura_foto": 19.5,
+  "capa": "estante/capas/metodologia-de-pesquisa-em-sociologia.webp",
+  "prop_capa": 0.696
  },
  {
   "titulo": "A sociologia de Niklas Luhmann",
@@ -7491,12 +7495,14 @@
   "ano": 2017
  },
  {
-  "titulo": "Análise de dados qualitativos",
-  "autor": "",
+  "titulo": "Análise de dados qualitativos: manual de codificação e análise temática",
+  "autor": "Marden Campos",
   "assunto": "Métodos",
   "editora": "Editora UFMG",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "capa": "estante/capas/analise-de-dados-qualitativos.webp",
+  "prop_capa": 0.672
  },
  {
   "titulo": "Kafka: os anos de discernimento",
@@ -8037,7 +8043,9 @@
   "lombada": "estante/lombadas/caipiras.webp",
   "prop": 0.058,
   "tom": "#8d8163",
-  "altura_foto": 26.5
+  "altura_foto": 26.5,
+  "capa": "estante/capas/caipiras.webp",
+  "prop_capa": 0.75
  },
  {
   "titulo": "Provence",
