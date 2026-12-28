@@ -88,10 +88,10 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788511010572",
+  "capa": "estante/capas/o-que-e-sociologia.webp",
   "ano": 1997,
   "paginas": 104,
   "altura": 16,
-  "capa": "estante/capas/o-que-e-sociologia.webp",
   "prop_capa": 0.717
  },
  {
@@ -132,11 +132,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788539306206",
+  "capa": "estante/capas/conceitos-essenciais-da-sociologia.webp",
   "lombada": "estante/lombadas/conceitos-essenciais-da-sociologia.webp",
   "prop": 0.093,
   "tom": "#39342f",
   "altura_foto": 21,
-  "capa": "estante/capas/conceitos-essenciais-da-sociologia.webp",
   "prop_capa": 0.662
  },
  {
@@ -1339,11 +1339,11 @@
   "idioma": "português",
   "ano": 1975,
   "paginas": 191,
+  "capa": "estante/capas/politica-e-trabalho-no-brasil.webp",
   "lombada": "estante/lombadas/politica-e-trabalho-no-brasil.webp",
   "prop": 0.049,
   "tom": "#dcc9b2",
   "altura_foto": 21.0,
-  "capa": "estante/capas/politica-e-trabalho-no-brasil.webp",
   "prop_capa": 0.67
  },
  {
@@ -1383,13 +1383,13 @@
   "idioma": "português",
   "subarea": "Modernidade",
   "isbn": "9788577530991",
+  "capa": "estante/capas/a-era-das-revolucoes.webp",
   "ano": 2012,
   "paginas": 532,
   "altura": 22.5,
   "lombada": "estante/lombadas/a-era-das-revolucoes.webp",
   "prop": 0.152,
   "tom": "#818388",
-  "capa": "estante/capas/a-era-das-revolucoes.webp",
   "prop_capa": 0.674
  },
  {
@@ -1579,11 +1579,11 @@
   "idioma": "português",
   "ano": 1982,
   "paginas": 287,
+  "capa": "estante/capas/principios-de-economia-politica-e-tributacao.webp",
   "lombada": "estante/lombadas/principios-de-economia-politica-e-tribut.webp",
   "prop": 0.088,
   "tom": "#553636",
   "altura_foto": 24,
-  "capa": "estante/capas/principios-de-economia-politica-e-tributacao.webp",
   "prop_capa": 0.693
  },
  {
@@ -1621,13 +1621,13 @@
   "idioma": "português",
   "subarea": "Sociologia da cultura",
   "isbn": "9788575115275",
+  "capa": "estante/capas/anjos-de-fuzil.webp",
   "ano": 2022,
   "paginas": 616,
   "altura": 21,
   "lombada": "estante/lombadas/anjos-de-fuzil.webp",
   "prop": 0.192,
   "tom": "#c18f75",
-  "capa": "estante/capas/anjos-de-fuzil.webp",
   "prop_capa": 0.669
  },
  {
@@ -1638,13 +1638,13 @@
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
   "isbn": "9788571083950",
+  "capa": "estante/capas/acertar-as-contas.webp",
   "ano": 2015,
   "paginas": 272,
   "lombada": "estante/lombadas/acertar-as-contas.webp",
   "prop": 0.068,
   "tom": "#e7e7e9",
   "altura_foto": 24.5,
-  "capa": "estante/capas/acertar-as-contas.webp",
   "prop_capa": 0.665
  },
  {
@@ -1817,13 +1817,13 @@
   "idioma": "francês",
   "subarea": "Romance",
   "isbn": "9782864244127",
+  "capa": "estante/capas/dom-casmurro-et-les-yeux-de-ressac.webp",
   "ano": 2002,
   "paginas": 334,
   "lombada": "estante/lombadas/dom-casmurro-et-les-yeux-de-ressac.webp",
   "prop": 0.118,
   "tom": "#bac7d2",
   "altura_foto": 18.5,
-  "capa": "estante/capas/dom-casmurro-et-les-yeux-de-ressac.webp",
   "prop_capa": 0.748
  },
  {
@@ -1950,13 +1950,13 @@
   "editora": "Instituto Moreira Salles",
   "idioma": "português",
   "isbn": "9786588251119",
+  "capa": "estante/capas/moderna-pelo-avesso.webp",
   "ano": 2022,
   "paginas": 216,
   "altura": 23,
   "lombada": "estante/lombadas/moderna-pelo-avesso.webp",
   "prop": 0.085,
   "tom": "#b3b6bf",
-  "capa": "estante/capas/moderna-pelo-avesso.webp",
   "prop_capa": 0.731
  },
  {
@@ -2034,11 +2034,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9786557111161",
+  "capa": "estante/capas/teoria-da-acao-comunicativa-volume-1.webp",
   "lombada": "estante/lombadas/teoria-da-acao-comunicativa-volume-1.webp",
   "prop": 0.137,
   "tom": "#a9a8b2",
   "altura_foto": 23,
-  "capa": "estante/capas/teoria-da-acao-comunicativa-volume-1.webp",
   "prop_capa": 0.669
  },
  {
@@ -2049,11 +2049,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9786557111178",
+  "capa": "estante/capas/teoria-da-acao-comunicativa-volume-2.webp",
   "lombada": "estante/lombadas/teoria-da-acao-comunicativa-volume-2.webp",
   "prop": 0.16,
   "tom": "#a09da7",
   "altura_foto": 23,
-  "capa": "estante/capas/teoria-da-acao-comunicativa-volume-2.webp",
   "prop_capa": 0.666
  },
  {
@@ -2139,13 +2139,13 @@
   "editora": "Todavia",
   "idioma": "português",
   "subarea": "Literatura chilena",
+  "isbn": "9786556925417",
+  "capa": "estante/capas/maniac.webp",
   "lombada": "estante/lombadas/maniac.webp",
   "prop": 0.1,
   "tom": "#01bab5",
   "altura_foto": 20.5,
-  "capa": "estante/capas/maniac.webp",
-  "prop_capa": 0.661,
-  "isbn": "9786556925417"
+  "prop_capa": 0.661
  },
  {
   "titulo": "Enquanto os dentes",
@@ -2360,11 +2360,11 @@
   "editora": "Edições 70",
   "idioma": "português",
   "subarea": "Sociologia política",
+  "capa": "estante/capas/as-origens-sociais-da-ditadura-e-da-democracia.webp",
   "lombada": "estante/lombadas/as-origens-sociais-da-ditadura-e-da-democracia.webp",
   "prop": 0.163,
   "tom": "#e1dfdc",
   "altura_foto": 21.5,
-  "capa": "estante/capas/as-origens-sociais-da-ditadura-e-da-democracia.webp",
   "prop_capa": 0.654
  },
  {
@@ -2450,13 +2450,13 @@
   "editora": "Cengage",
   "idioma": "português",
   "isbn": "9786555584097",
+  "capa": "estante/capas/calculo-volume-1.webp",
+  "ano": 2022,
   "lombada": "estante/lombadas/calculo-volume-1.webp",
   "prop": 0.127,
   "tom": "#15151d",
   "altura_foto": 27,
-  "capa": "estante/capas/calculo-volume-1.webp",
-  "prop_capa": 0.723,
-  "ano": 2022
+  "prop_capa": 0.723
  },
  {
   "titulo": "Como se faz uma tese",
@@ -2466,11 +2466,11 @@
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
   "isbn": "9788527300797",
+  "capa": "estante/capas/como-se-faz-uma-tese.webp",
   "lombada": "estante/lombadas/como-se-faz-uma-tese.webp",
   "prop": 0.052,
   "tom": "#a3afa1",
   "altura_foto": 19,
-  "capa": "estante/capas/como-se-faz-uma-tese.webp",
   "prop_capa": 0.604
  },
  {
@@ -2481,11 +2481,11 @@
   "idioma": "português",
   "subarea": "Métodos estatísticos",
   "isbn": "9788531403996",
+  "capa": "estante/capas/probabilidade.webp",
   "lombada": "estante/lombadas/probabilidade.webp",
   "prop": 0.077,
   "tom": "#d2d6d2",
   "altura_foto": 19.5,
-  "capa": "estante/capas/probabilidade.webp",
   "prop_capa": 0.696
  },
  {
@@ -2548,11 +2548,11 @@
   "idioma": "português",
   "subarea": "Métodos estatísticos",
   "isbn": "9788570411754",
+  "capa": "estante/capas/metodos-de-pesquisas-de-survey.webp",
   "lombada": "estante/lombadas/metodos-de-pesquisas-de-survey.webp",
   "prop": 0.148,
   "tom": "#dbc046",
   "altura_foto": 21,
-  "capa": "estante/capas/metodos-de-pesquisas-de-survey.webp",
   "prop_capa": 0.796
  },
  {
@@ -2575,11 +2575,11 @@
   "editora": "LTC",
   "idioma": "português",
   "subarea": "Ciência de dados",
+  "capa": "estante/capas/manual-de-analise-de-dados.webp",
   "lombada": "estante/lombadas/manual-de-analise-de-dados.webp",
   "prop": 0.207,
   "tom": "#2d2b2e",
   "altura_foto": 27,
-  "capa": "estante/capas/manual-de-analise-de-dados.webp",
   "prop_capa": 0.754
  },
  {
@@ -2615,11 +2615,11 @@
   "editora": "Free Press",
   "idioma": "inglês",
   "subarea": "Teoria social",
+  "capa": "estante/capas/the-rules-of-sociological-method.webp",
   "lombada": "estante/lombadas/the-rules-of-sociological-method.webp",
   "prop": 0.088,
   "tom": "#b8ae23",
   "altura_foto": 21.5,
-  "capa": "estante/capas/the-rules-of-sociological-method.webp",
   "prop_capa": 0.647
  },
  {
@@ -2643,11 +2643,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788572839143",
+  "capa": "estante/capas/licoes-de-sociologia.webp",
   "lombada": "estante/lombadas/licoes-de-sociologia.webp",
   "prop": 0.082,
   "tom": "#d9d6d4",
   "altura_foto": 21,
-  "capa": "estante/capas/licoes-de-sociologia.webp",
   "prop_capa": 0.663
  },
  {
@@ -2658,11 +2658,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788572838061",
+  "capa": "estante/capas/as-regras-do-metodo-sociologico.webp",
   "lombada": "estante/lombadas/as-regras-do-metodo-sociologico.webp",
   "prop": 0.043,
   "tom": "#d7cec8",
   "altura_foto": 21,
-  "capa": "estante/capas/as-regras-do-metodo-sociologico.webp",
   "prop_capa": 0.595
  },
  {
@@ -2687,11 +2687,11 @@
   "editora": "Edipro",
   "idioma": "português",
   "subarea": "Sociologia moral",
+  "capa": "estante/capas/a-educacao-moral.webp",
   "lombada": "estante/lombadas/a-educacao-moral.webp",
   "prop": 0.075,
   "tom": "#dfdfdf",
   "altura_foto": 21,
-  "capa": "estante/capas/a-educacao-moral.webp",
   "prop_capa": 0.661
  },
  {
@@ -2701,11 +2701,11 @@
   "editora": "Edipro",
   "idioma": "português",
   "subarea": "Sociologia política",
+  "capa": "estante/capas/o-socialismo.webp",
   "lombada": "estante/lombadas/o-socialismo.webp",
   "prop": 0.06,
   "tom": "#dededf",
   "altura_foto": 21,
-  "capa": "estante/capas/o-socialismo.webp",
   "prop_capa": 0.665
  },
  {
@@ -2755,11 +2755,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9786586972412",
+  "capa": "estante/capas/a-sociedade-em-lacos.webp",
   "lombada": "estante/lombadas/a-sociedade-em-lacos.webp",
   "prop": 0.207,
   "tom": "#bfc1c0",
   "altura_foto": 20.5,
-  "capa": "estante/capas/a-sociedade-em-lacos.webp",
   "prop_capa": 0.675
  },
  {
@@ -2770,11 +2770,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788571084483",
+  "capa": "estante/capas/a-justificacao.webp",
   "lombada": "estante/lombadas/a-justificacao.webp",
   "prop": 0.152,
   "tom": "#d7dce0",
   "altura_foto": 23,
-  "capa": "estante/capas/a-justificacao.webp",
   "prop_capa": 0.702
  },
  {
@@ -2784,11 +2784,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/os-intelectuais.webp",
   "lombada": "estante/lombadas/os-intelectuais.webp",
   "prop": 0.088,
   "tom": "#d2bdb1",
   "altura_foto": 23,
-  "capa": "estante/capas/os-intelectuais.webp",
   "prop_capa": 0.7
  },
  {
@@ -2823,11 +2823,11 @@
   "idioma": "português",
   "subarea": "Sociologia urbana",
   "isbn": "9788570411952",
+  "capa": "estante/capas/a-revolucao-urbana.webp",
   "lombada": "estante/lombadas/a-revolucao-urbana.webp",
   "prop": 0.055,
   "tom": "#3e3c66",
   "altura_foto": 23,
-  "capa": "estante/capas/a-revolucao-urbana.webp",
   "prop_capa": 0.688
  },
  {
@@ -2938,11 +2938,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/sociologia-e-historia.webp",
   "lombada": "estante/lombadas/sociologia-e-historia.webp",
   "prop": 0.037,
   "tom": "#caced9",
   "altura_foto": 20,
-  "capa": "estante/capas/sociologia-e-historia.webp",
   "prop_capa": 0.66
  },
  {
@@ -3020,11 +3020,11 @@
   "idioma": "português",
   "subarea": "Sociologia da cultura",
   "isbn": "9786557852491",
+  "capa": "estante/capas/mercado-de-opiniao-politica.webp",
   "lombada": "estante/lombadas/mercado-de-opiniao-politica.webp",
   "prop": 0.075,
   "tom": "#b9bbc0",
   "altura_foto": 23,
-  "capa": "estante/capas/mercado-de-opiniao-politica.webp",
   "prop_capa": 0.701
  },
  {
@@ -3046,11 +3046,11 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575593554",
+  "capa": "estante/capas/o-conceito-de-dialetica-em-lukacs.webp",
   "lombada": "estante/lombadas/o-conceito-de-dialetica-em-lukacs.webp",
   "prop": 0.04,
   "tom": "#60475b",
   "altura_foto": 23,
-  "capa": "estante/capas/o-conceito-de-dialetica-em-lukacs.webp",
   "prop_capa": 0.667
  },
  {
@@ -3104,11 +3104,11 @@
   "editora": "Instituto Lukács",
   "idioma": "português",
   "isbn": "9786588554012",
+  "capa": "estante/capas/a-destruicao-da-razao.webp",
   "lombada": "estante/lombadas/a-destruicao-da-razao.webp",
   "prop": 0.168,
   "tom": "#d9dadb",
   "altura_foto": 25.5,
-  "capa": "estante/capas/a-destruicao-da-razao.webp",
   "prop_capa": 0.714
  },
  {
@@ -3247,11 +3247,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/manet.webp",
   "lombada": "estante/lombadas/manet.webp",
   "prop": 0.145,
   "tom": "#bcb1b6",
   "altura_foto": 22.5,
-  "capa": "estante/capas/manet.webp",
   "prop_capa": 0.677
  },
  {
@@ -3287,11 +3287,11 @@
   "editora": "Contracorrente",
   "idioma": "português",
   "subarea": "Sociologia política",
+  "capa": "estante/capas/a-funcao-social-da-guerra-na-sociedade-tupinamba.webp",
   "lombada": "estante/lombadas/a-funcao-social-da-guerra-na-sociedade-tupinamba.webp",
   "prop": 0.16,
   "tom": "#cb5c51",
   "altura_foto": 22.5,
-  "capa": "estante/capas/a-funcao-social-da-guerra-na-sociedade-tupinamba.webp",
   "prop_capa": 0.686
  },
  {
@@ -3376,11 +3376,11 @@
   "idioma": "português",
   "subarea": "Pensamento social",
   "isbn": "9788570412676",
+  "capa": "estante/capas/a-tradicao-esquecida.webp",
   "lombada": "estante/lombadas/a-tradicao-esquecida.webp",
   "prop": 0.09,
   "tom": "#6a7a6b",
   "altura_foto": 23,
-  "capa": "estante/capas/a-tradicao-esquecida.webp",
   "prop_capa": 0.749
  },
  {
@@ -3481,11 +3481,11 @@
   "idioma": "português",
   "subarea": "Estratificação social",
   "isbn": "9788571084759",
+  "capa": "estante/capas/classes-medias-no-brasil.webp",
   "lombada": "estante/lombadas/classes-medias-no-brasil.webp",
   "prop": 0.082,
   "tom": "#e9e9e5",
   "altura_foto": 22,
-  "capa": "estante/capas/classes-medias-no-brasil.webp",
   "prop_capa": 0.698
  },
  {
@@ -3605,15 +3605,15 @@
   "editora": "Antofágica",
   "idioma": "português",
   "subarea": "Literatura inglesa",
+  "isbn": "9786586490169",
+  "capa": "estante/capas/1984-antofagica.webp",
+  "ano": 2021,
+  "paginas": 440,
   "lombada": "estante/lombadas/1984.webp",
   "prop": 0.152,
   "tom": "#786260",
   "altura_foto": 25.5,
-  "capa": "estante/capas/1984-antofagica.webp",
-  "prop_capa": 0.677,
-  "isbn": "9786586490169",
-  "ano": 2021,
-  "paginas": 440
+  "prop_capa": 0.677
  },
  {
   "titulo": "Jamais fomos modernos",
@@ -3636,13 +3636,13 @@
   "editora": "Cortez",
   "idioma": "português",
   "isbn": "9788524900921",
+  "capa": "estante/capas/cotidiano.webp",
   "ano": 1987,
   "paginas": 93,
   "lombada": "estante/lombadas/cotidiano.webp",
   "prop": 0.035,
   "tom": "#e4dbb7",
   "altura_foto": 21.5,
-  "capa": "estante/capas/cotidiano.webp",
   "prop_capa": 0.671
  },
  {
@@ -3652,13 +3652,13 @@
   "editora": "Ubu Editora",
   "idioma": "português",
   "isbn": "9786586497182",
+  "capa": "estante/capas/pele-negra-mascaras-brancas.webp",
   "ano": 2020,
   "paginas": 315,
   "lombada": "estante/lombadas/pele-negra-mascaras-brancas.webp",
   "prop": 0.113,
   "tom": "#57585c",
   "altura_foto": 21.5,
-  "capa": "estante/capas/pele-negra-mascaras-brancas.webp",
   "prop_capa": 0.667
  },
  {
@@ -3668,11 +3668,11 @@
   "editora": "L&PM",
   "idioma": "português",
   "subarea": "Literatura uruguaia",
+  "capa": "estante/capas/essencial-eduardo-galeano.webp",
   "lombada": "estante/lombadas/essencial-eduardo-galeano.webp",
   "prop": 0.345,
   "tom": "#ea8b76",
   "altura_foto": 18,
-  "capa": "estante/capas/essencial-eduardo-galeano.webp",
   "prop_capa": 0.6
  },
  {
@@ -3683,13 +3683,13 @@
   "idioma": "português",
   "subarea": "Literatura uruguaia",
   "isbn": "9788525428356",
+  "capa": "estante/capas/o-teatro-do-bem-e-do-mal.webp",
   "ano": 2003,
   "paginas": 114,
   "lombada": "estante/lombadas/o-teatro-do-bem-e-do-mal.webp",
   "prop": 0.052,
   "tom": "#62595f",
   "altura_foto": 17.5,
-  "capa": "estante/capas/o-teatro-do-bem-e-do-mal.webp",
   "prop_capa": 0.601
  },
  {
@@ -3700,13 +3700,13 @@
   "idioma": "português",
   "subarea": "Literatura uruguaia",
   "isbn": "9788525421784",
+  "capa": "estante/capas/bocas-do-tempo.webp",
   "ano": 2010,
   "paginas": 375,
   "lombada": "estante/lombadas/bocas-do-tempo.webp",
   "prop": 0.11,
   "tom": "#6f7fb5",
   "altura_foto": 17.5,
-  "capa": "estante/capas/bocas-do-tempo.webp",
   "prop_capa": 0.601
  },
  {
@@ -3728,13 +3728,13 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "isbn": "9788532664228",
+  "capa": "estante/capas/evolucao-e-vida-social.webp",
   "ano": 2019,
   "paginas": 553,
   "lombada": "estante/lombadas/evolucao-e-vida-social.webp",
   "prop": 0.107,
   "tom": "#c38890",
   "altura_foto": 23,
-  "capa": "estante/capas/evolucao-e-vida-social.webp",
   "prop_capa": 0.695
  },
  {
@@ -3744,12 +3744,12 @@
   "editora": "Saraiva",
   "idioma": "português",
   "isbn": "9788502622005",
+  "capa": "estante/capas/manual-de-filosofia-politica.webp",
   "paginas": 337,
   "lombada": "estante/lombadas/manual-de-filosofia-politica.webp",
   "prop": 0.092,
   "tom": "#808f82",
   "altura_foto": 24,
-  "capa": "estante/capas/manual-de-filosofia-politica.webp",
   "prop_capa": 0.72
  },
  {
@@ -3768,13 +3768,13 @@
   "editora": "Ubu e Edições Sesc",
   "idioma": "português",
   "isbn": "9788571260009",
+  "capa": "estante/capas/os-sertoes.webp",
   "ano": 2018,
   "paginas": 602,
   "lombada": "estante/lombadas/os-sertoes.webp",
   "prop": 0.157,
   "tom": "#a37251",
   "altura_foto": 20.5,
-  "capa": "estante/capas/os-sertoes.webp",
   "prop_capa": 0.63
  },
  {
@@ -3795,11 +3795,11 @@
   "assunto": "Literatura norte-americana",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
+  "capa": "estante/capas/o-curioso-caso-de-benjamin-button.webp",
   "lombada": "estante/lombadas/o-curioso-caso-de-benjamin-button.webp",
   "prop": 0.035,
   "tom": "#8e8a94",
   "altura_foto": 18,
-  "capa": "estante/capas/o-curioso-caso-de-benjamin-button.webp",
   "prop_capa": 0.666
  },
  {
@@ -3809,11 +3809,11 @@
   "editora": "Folha de S.Paulo",
   "idioma": "português",
   "subarea": "Literatura inglesa",
+  "capa": "estante/capas/admiravel-mundo-novo.webp",
   "lombada": "estante/lombadas/admiravel-mundo-novo.webp",
   "prop": 0.107,
   "tom": "#958073",
   "altura_foto": 18,
-  "capa": "estante/capas/admiravel-mundo-novo.webp",
   "prop_capa": 0.671
  },
  {
@@ -3896,13 +3896,13 @@
   "idioma": "português",
   "subarea": "Literatura uruguaia",
   "isbn": "9788525434227",
+  "capa": "estante/capas/o-cacador-de-historias.webp",
   "ano": 2016,
   "paginas": 265,
   "lombada": "estante/lombadas/o-cacador-de-historias.webp",
   "prop": 0.092,
   "tom": "#4d4f61",
   "altura_foto": 17.5,
-  "capa": "estante/capas/o-cacador-de-historias.webp",
   "prop_capa": 0.667
  },
  {
@@ -3958,11 +3958,11 @@
   "assunto": "Literatura de ficção científica",
   "editora": "Aleph",
   "idioma": "português",
+  "capa": "estante/capas/fundacao.webp",
   "lombada": "estante/lombadas/fundacao.webp",
   "prop": 0.225,
   "tom": "#252629",
   "altura_foto": 21,
-  "capa": "estante/capas/fundacao.webp",
   "prop_capa": 0.663
  },
  {
@@ -3986,11 +3986,11 @@
   "editora": "Editora 34",
   "idioma": "português",
   "subarea": "Literatura alemã",
+  "capa": "estante/capas/fausto-primeira.webp",
   "lombada": "estante/lombadas/fausto.webp",
   "prop": 0.123,
   "tom": "#b3a271",
   "altura_foto": 22,
-  "capa": "estante/capas/fausto-primeira.webp",
   "prop_capa": 0.636
  },
  {
@@ -4000,11 +4000,11 @@
   "editora": "Editora 34",
   "idioma": "português",
   "subarea": "Literatura alemã",
+  "capa": "estante/capas/fausto-segunda.webp",
   "lombada": "estante/lombadas/fausto-2.webp",
   "prop": 0.222,
   "tom": "#cfd2d6",
   "altura_foto": 22,
-  "capa": "estante/capas/fausto-segunda.webp",
   "prop_capa": 0.635
  },
  {
@@ -4057,13 +4057,13 @@
   "idioma": "português",
   "subarea": "Sociologia da cultura",
   "isbn": "9786580309849",
+  "capa": "estante/capas/o-romance-de-formacao.webp",
   "ano": 2020,
   "paginas": 445,
   "lombada": "estante/lombadas/o-romance-de-formacao.webp",
   "prop": 0.13,
   "tom": "#dec3bb",
   "altura_foto": 20,
-  "capa": "estante/capas/o-romance-de-formacao.webp",
   "prop_capa": 0.66
  },
  {
@@ -4074,13 +4074,13 @@
   "idioma": "português",
   "subarea": "Literatura francesa",
   "isbn": "9788520945384",
+  "capa": "estante/capas/os-miseraveis.webp",
   "ano": 2020,
   "paginas": 2279,
   "lombada": "estante/lombadas/os-miseraveis.webp",
   "prop": 0.398,
   "tom": "#5c3733",
   "altura_foto": 24,
-  "capa": "estante/capas/os-miseraveis.webp",
   "prop_capa": 0.681
  },
  {
@@ -4090,13 +4090,13 @@
   "editora": "Global Editora",
   "idioma": "português",
   "isbn": "9786556122939",
+  "capa": "estante/capas/o-povo-brasileiro.webp",
   "ano": 2022,
   "paginas": 530,
   "lombada": "estante/lombadas/o-povo-brasileiro.webp",
   "prop": 0.095,
   "tom": "#827460",
   "altura_foto": 23,
-  "capa": "estante/capas/o-povo-brasileiro.webp",
   "prop_capa": 0.696
  },
  {
@@ -4121,13 +4121,13 @@
   "idioma": "português",
   "subarea": "Sociologia da cultura",
   "isbn": "9786586111729",
+  "capa": "estante/capas/o-olhar-do-turista-3-0.webp",
   "ano": 2022,
   "paginas": 526,
   "lombada": "estante/lombadas/o-olhar-do-turista-3-0.webp",
   "prop": 0.088,
   "tom": "#c26e71",
   "altura_foto": 23,
-  "capa": "estante/capas/o-olhar-do-turista-3-0.webp",
   "prop_capa": 0.704
  },
  {
@@ -4136,11 +4136,11 @@
   "assunto": "Filosofia",
   "editora": "Edusp",
   "idioma": "português",
+  "capa": "estante/capas/introducao-a-teoria-da-ciencia.webp",
   "lombada": "estante/lombadas/introducao-a-teoria-da-ciencia.webp",
   "prop": 0.09,
   "tom": "#62598d",
   "altura_foto": 21,
-  "capa": "estante/capas/introducao-a-teoria-da-ciencia.webp",
   "prop_capa": 0.625
  },
  {
@@ -4150,11 +4150,11 @@
   "editora": "Martino",
   "idioma": "inglês",
   "subarea": "Teoria social",
+  "capa": "estante/capas/ideology-and-utopia.webp",
   "lombada": "estante/lombadas/ideology-and-utopia.webp",
   "prop": 0.085,
   "tom": "#364362",
   "altura_foto": 23,
-  "capa": "estante/capas/ideology-and-utopia.webp",
   "prop_capa": 0.667
  },
  {
@@ -4177,11 +4177,11 @@
   "assunto": "Filosofia",
   "editora": "Artmed",
   "idioma": "português",
+  "capa": "estante/capas/nietzsche.webp",
   "lombada": "estante/lombadas/nietzsche.webp",
   "prop": 0.055,
   "tom": "#c9957d",
   "altura_foto": 23,
-  "capa": "estante/capas/nietzsche.webp",
   "prop_capa": 0.7
  },
  {
@@ -4193,11 +4193,11 @@
   "subarea": "Sociologia do trabalho",
   "ano": 2009,
   "paginas": 287,
+  "capa": "estante/capas/os-sentidos-do-trabalho.webp",
   "lombada": "estante/lombadas/os-sentidos-do-trabalho.webp",
   "prop": 0.065,
   "tom": "#a7aa83",
   "altura_foto": 23,
-  "capa": "estante/capas/os-sentidos-do-trabalho.webp",
   "prop_capa": 0.679
  },
  {
@@ -4236,13 +4236,13 @@
   "editora": "Todavia",
   "idioma": "português",
   "isbn": "9788593828638",
+  "capa": "estante/capas/valsa-brasileira.webp",
   "ano": 2018,
   "paginas": 195,
   "lombada": "estante/lombadas/valsa-brasileira.webp",
   "prop": 0.062,
   "tom": "#d96149",
   "altura_foto": 21,
-  "capa": "estante/capas/valsa-brasileira.webp",
   "prop_capa": 0.657
  },
  {
@@ -4252,11 +4252,11 @@
   "editora": "WMF Martins Fontes",
   "idioma": "português",
   "subarea": "Modernidade",
+  "capa": "estante/capas/o-antigo-regime-e-a-revolucao.webp",
   "lombada": "estante/lombadas/o-antigo-regime-e-a-revolucao.webp",
   "prop": 0.097,
   "tom": "#c9c9c1",
   "altura_foto": 20,
-  "capa": "estante/capas/o-antigo-regime-e-a-revolucao.webp",
   "prop_capa": 0.675
  },
  {
@@ -4265,11 +4265,11 @@
   "assunto": "Ciência política",
   "editora": "Edipro",
   "idioma": "português",
+  "capa": "estante/capas/reflexoes-sobre-a-revolucao-na-franca.webp",
   "lombada": "estante/lombadas/reflexoes-sobre-a-revolucao-na-franca.webp",
   "prop": 0.077,
   "tom": "#252624",
   "altura_foto": 21.5,
-  "capa": "estante/capas/reflexoes-sobre-a-revolucao-na-franca.webp",
   "prop_capa": 0.667
  },
  {
@@ -4278,11 +4278,11 @@
   "assunto": "Filosofia",
   "editora": "Penguin-Companhia",
   "idioma": "português",
+  "capa": "estante/capas/do-contrato-social.webp",
   "lombada": "estante/lombadas/do-contrato-social.webp",
   "prop": 0.053,
   "tom": "#232327",
   "altura_foto": 20,
-  "capa": "estante/capas/do-contrato-social.webp",
   "prop_capa": 0.667
  },
  {
@@ -4349,11 +4349,11 @@
   "assunto": "Ciência política",
   "editora": "Expressão Popular",
   "idioma": "português",
+  "capa": "estante/capas/o-reformismo-e-a-contrarrevolucao.webp",
   "lombada": "estante/lombadas/o-reformismo-e-a-contrarrevolucao.webp",
   "prop": 0.103,
   "tom": "#eae2de",
   "altura_foto": 21.5,
-  "capa": "estante/capas/o-reformismo-e-a-contrarrevolucao.webp",
   "prop_capa": 0.648
  },
  {
@@ -4363,13 +4363,13 @@
   "editora": "Todavia",
   "idioma": "português",
   "isbn": "9788588808140",
+  "capa": "estante/capas/como-a-democracia-chega-ao-fim.webp",
   "ano": 2018,
   "paginas": 288,
   "lombada": "estante/lombadas/como-a-democracia-chega-ao-fim.webp",
   "prop": 0.08,
   "tom": "#c16d6a",
   "altura_foto": 21,
-  "capa": "estante/capas/como-a-democracia-chega-ao-fim.webp",
   "prop_capa": 0.659
  },
  {
@@ -4379,13 +4379,13 @@
   "editora": "Contracorrente",
   "idioma": "português",
   "isbn": "9786553960565",
+  "capa": "estante/capas/reindustrializacao.webp",
   "ano": 2022,
   "paginas": 178,
   "lombada": "estante/lombadas/reindustrializacao.webp",
   "prop": 0.045,
   "tom": "#7b9792",
   "altura_foto": 24.5,
-  "capa": "estante/capas/reindustrializacao.webp",
   "prop_capa": 0.674
  },
  {
@@ -4396,13 +4396,13 @@
   "idioma": "português",
   "subarea": "Sociologia econômica",
   "isbn": "9786587233086",
+  "capa": "estante/capas/bitcoin.webp",
   "ano": 2020,
   "paginas": 292,
   "lombada": "estante/lombadas/bitcoin.webp",
   "prop": 0.092,
   "tom": "#b7b1ac",
   "altura_foto": 21,
-  "capa": "estante/capas/bitcoin.webp",
   "prop_capa": 0.66
  },
  {
@@ -4437,11 +4437,11 @@
   "assunto": "Ciência política",
   "editora": "Todavia",
   "idioma": "português",
+  "capa": "estante/capas/forcas-armadas-e-politica-no-brasil.webp",
   "lombada": "estante/lombadas/forcas-armadas-e-politica-no-brasil.webp",
   "prop": 0.093,
   "tom": "#ce4548",
   "altura_foto": 20.5,
-  "capa": "estante/capas/forcas-armadas-e-politica-no-brasil.webp",
   "prop_capa": 0.653
  },
  {
@@ -4452,12 +4452,12 @@
   "idioma": "francês",
   "subarea": "Sociologia da cultura",
   "isbn": "9791022610476",
+  "capa": "estante/capas/outsiders.webp",
   "paginas": 386,
   "lombada": "estante/lombadas/outsiders.webp",
   "prop": 0.125,
   "tom": "#5a4396",
   "altura_foto": 18,
-  "capa": "estante/capas/outsiders.webp",
   "prop_capa": 0.657
  },
  {
@@ -4482,13 +4482,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575595411",
+  "capa": "estante/capas/marx-e-engels-como-historiadores-da-literatura.webp",
   "ano": 2017,
   "paginas": 345,
   "lombada": "estante/lombadas/marx-e-engels-como-historiadores-da-literatura.webp",
   "prop": 0.063,
   "tom": "#595048",
   "altura_foto": 23.5,
-  "capa": "estante/capas/marx-e-engels-como-historiadores-da-literatura.webp",
   "prop_capa": 0.701
  },
  {
@@ -4523,11 +4523,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/cidadaos-substituidos-por-algoritmos.webp",
   "lombada": "estante/lombadas/cidadaos-substituidos-por-algoritmos.webp",
   "prop": 0.083,
   "tom": "#be9f56",
   "altura_foto": 18.5,
-  "capa": "estante/capas/cidadaos-substituidos-por-algoritmos.webp",
   "prop_capa": 0.618
  },
  {
@@ -4552,11 +4552,11 @@
   "editora": "Editora da Unicamp",
   "idioma": "português",
   "subarea": "Literatura portuguesa",
+  "capa": "estante/capas/sermoes-de-quarta-feira-de-cinza.webp",
   "lombada": "estante/lombadas/sermoes-de-quarta-feira-de-cinza.webp",
   "prop": 0.057,
   "tom": "#cdbd84",
   "altura_foto": 16,
-  "capa": "estante/capas/sermoes-de-quarta-feira-de-cinza.webp",
   "prop_capa": 0.667
  },
  {
@@ -4565,11 +4565,11 @@
   "assunto": "Filosofia",
   "editora": "Martin Claret",
   "idioma": "português",
+  "capa": "estante/capas/assim-falou-zaratustra.webp",
   "lombada": "estante/lombadas/assim-falou-zaratustra.webp",
   "prop": 0.132,
   "tom": "#89529b",
   "altura_foto": 19.5,
-  "capa": "estante/capas/assim-falou-zaratustra.webp",
   "prop_capa": 0.674
  },
  {
@@ -4580,9 +4580,9 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788572325066",
+  "capa": "estante/capas/ciencia-e-politica.webp",
   "ano": 2002,
   "paginas": 128,
-  "capa": "estante/capas/ciencia-e-politica.webp",
   "prop_capa": 0.65
  },
  {
@@ -4591,11 +4591,11 @@
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "capa": "estante/capas/historia-do-estruturalismo.webp",
   "lombada": "estante/lombadas/historia-do-estruturalismo.webp",
   "prop": 0.352,
   "tom": "#63485f",
   "altura_foto": 21,
-  "capa": "estante/capas/historia-do-estruturalismo.webp",
   "prop_capa": 0.667
  },
  {
@@ -4619,12 +4619,12 @@
   "idioma": "português",
   "subarea": "Sociologia urbana",
   "isbn": "9788571084216",
+  "capa": "estante/capas/a-sociologia-urbana-de-robert-e-park.webp",
   "ano": 2018,
   "lombada": "estante/lombadas/a-sociologia-urbana-de-robert-e-park.webp",
   "prop": 0.057,
   "tom": "#8d3429",
   "altura_foto": 20.5,
-  "capa": "estante/capas/a-sociologia-urbana-de-robert-e-park.webp",
   "prop_capa": 0.662
  },
  {
@@ -4650,9 +4650,9 @@
   "idioma": "francês",
   "subarea": "Sociologia urbana",
   "isbn": "9782080801043",
+  "capa": "estante/capas/l-ecole-de-chicago.webp",
   "ano": 2004,
   "paginas": 377,
-  "capa": "estante/capas/l-ecole-de-chicago.webp",
   "prop_capa": 0.607
  },
  {
@@ -4661,11 +4661,11 @@
   "assunto": "Filosofia",
   "editora": "Edipro",
   "idioma": "português",
+  "capa": "estante/capas/leviata.webp",
   "lombada": "estante/lombadas/leviata.webp",
   "prop": 0.175,
   "tom": "#f1e3b1",
   "altura_foto": 25,
-  "capa": "estante/capas/leviata.webp",
   "prop_capa": 0.641
  },
  {
@@ -4674,11 +4674,11 @@
   "assunto": "Ciência política",
   "editora": "Companhia das Letras",
   "idioma": "português",
+  "capa": "estante/capas/coronelismo-enxada-e-voto.webp",
   "lombada": "estante/lombadas/coronelismo-enxada-e-voto.webp",
   "prop": 0.105,
   "tom": "#e9de4b",
   "altura_foto": 21.5,
-  "capa": "estante/capas/coronelismo-enxada-e-voto.webp",
   "prop_capa": 0.674
  },
  {
@@ -4701,11 +4701,11 @@
   "assunto": "Artes",
   "editora": "Ubu Editora",
   "idioma": "português",
+  "capa": "estante/capas/elementos-do-estilo-tipografico.webp",
   "lombada": "estante/lombadas/elementos-do-estilo-tipografico.webp",
   "prop": 0.127,
   "tom": "#9a1822",
   "altura_foto": 25.5,
-  "capa": "estante/capas/elementos-do-estilo-tipografico.webp",
   "prop_capa": 0.589
  },
  {
@@ -4730,11 +4730,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/sociologia-das-religioes.webp",
   "lombada": "estante/lombadas/sociologia-das-religioes.webp",
   "prop": 0.043,
   "tom": "#0f0c0b",
   "altura_foto": 17.5,
-  "capa": "estante/capas/sociologia-das-religioes.webp",
   "prop_capa": 0.573
  },
  {
@@ -4785,11 +4785,11 @@
   "assunto": "Linguística",
   "editora": "Editora 34",
   "idioma": "português",
+  "capa": "estante/capas/marxismo-e-filosofia-da-linguagem.webp",
   "lombada": "estante/lombadas/marxismo-e-filosofia-da-linguagem.webp",
   "prop": 0.103,
   "tom": "#a5aaac",
   "altura_foto": 21,
-  "capa": "estante/capas/marxismo-e-filosofia-da-linguagem.webp",
   "prop_capa": 0.67
  },
  {
@@ -4799,13 +4799,13 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "isbn": "9788571391956",
+  "capa": "estante/capas/teorias-da-etnicidade.webp",
   "ano": 1997,
   "paginas": 264,
   "lombada": "estante/lombadas/teorias-da-etnicidade.webp",
   "prop": 0.087,
   "tom": "#dbdad9",
   "altura_foto": 21,
-  "capa": "estante/capas/teorias-da-etnicidade.webp",
   "prop_capa": 0.667
  },
  {
@@ -4814,11 +4814,11 @@
   "assunto": "Antropologia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "capa": "estante/capas/simbolos-que-representam-a-si-mesmos.webp",
   "lombada": "estante/lombadas/simbolos-que-representam-a-si-mesmos.webp",
   "prop": 0.062,
   "tom": "#d6c8af",
   "altura_foto": 21.5,
-  "capa": "estante/capas/simbolos-que-representam-a-si-mesmos.webp",
   "prop_capa": 0.667
  },
  {
@@ -4828,11 +4828,11 @@
   "editora": "Autografia",
   "idioma": "português",
   "subarea": "Romance",
+  "capa": "estante/capas/as-realidades-invisiveis.webp",
   "lombada": "estante/lombadas/as-realidades-invisiveis.webp",
   "prop": 0.122,
   "tom": "#5d5854",
   "altura_foto": 25.5,
-  "capa": "estante/capas/as-realidades-invisiveis.webp",
   "prop_capa": 0.739
  },
  {
@@ -4855,10 +4855,10 @@
   "assunto": "Filosofia",
   "editora": "Nova Fronteira/Saraiva de Bolso",
   "idioma": "português",
-  "capa": "estante/capas/o-banquete.webp",
-  "prop_capa": 0.599,
   "isbn": "9788520927410",
-  "ano": 2012
+  "capa": "estante/capas/o-banquete.webp",
+  "ano": 2012,
+  "prop_capa": 0.599
  },
  {
   "titulo": "Apologia de Sócrates",
@@ -4867,8 +4867,8 @@
   "editora": "Nova Fronteira/Saraiva de Bolso",
   "idioma": "português",
   "isbn": "9788520925850",
-  "ano": 2011,
   "capa": "estante/capas/apologia-de-socrates.webp",
+  "ano": 2011,
   "prop_capa": 0.673
  },
  {
@@ -4878,11 +4878,11 @@
   "editora": "Martin Claret",
   "idioma": "português",
   "subarea": "Romance",
+  "capa": "estante/capas/dom-casmurro.webp",
   "lombada": "estante/lombadas/dom-casmurro.webp",
   "prop": 0.047,
   "tom": "#b4b29e",
   "altura_foto": 16,
-  "capa": "estante/capas/dom-casmurro.webp",
   "prop_capa": 0.622
  },
  {
@@ -4892,13 +4892,13 @@
   "editora": "Vozes de Bolso",
   "idioma": "português",
   "isbn": "9788532642868",
+  "capa": "estante/capas/o-existencialismo-e-um-humanismo.webp",
   "ano": 2014,
   "paginas": 64,
   "lombada": "estante/lombadas/o-existencialismo-e-um-humanismo.webp",
   "prop": 0.03,
   "tom": "#232730",
   "altura_foto": 16.5,
-  "capa": "estante/capas/o-existencialismo-e-um-humanismo.webp",
   "prop_capa": 0.605
  },
  {
@@ -4922,13 +4922,13 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "isbn": "9788532655370",
+  "capa": "estante/capas/o-conceito-de-angustia.webp",
   "ano": 2017,
   "paginas": 218,
   "lombada": "estante/lombadas/o-conceito-de-angustia.webp",
   "prop": 0.083,
   "tom": "#24262e",
   "altura_foto": 16.5,
-  "capa": "estante/capas/o-conceito-de-angustia.webp",
   "prop_capa": 0.611
  },
  {
@@ -4938,13 +4938,13 @@
   "editora": "L&PM",
   "idioma": "português",
   "isbn": "9788525422859",
+  "capa": "estante/capas/o-anticristo.webp",
   "ano": 2008,
   "paginas": 128,
   "lombada": "estante/lombadas/o-anticristo.webp",
   "prop": 0.045,
   "tom": "#8ba5bf",
   "altura_foto": 17.5,
-  "capa": "estante/capas/o-anticristo.webp",
   "prop_capa": 0.641
  },
  {
@@ -4953,11 +4953,11 @@
   "assunto": "Filosofia",
   "editora": "Companhia de Bolso",
   "idioma": "português",
+  "capa": "estante/capas/humano-demasiado-humano.webp",
   "lombada": "estante/lombadas/humano-demasiado-humano.webp",
   "prop": 0.087,
   "tom": "#d8d6d3",
   "altura_foto": 18,
-  "capa": "estante/capas/humano-demasiado-humano.webp",
   "prop_capa": 0.651
  },
  {
@@ -4967,13 +4967,13 @@
   "editora": "Companhia de Bolso",
   "idioma": "português",
   "isbn": "9788554516697",
+  "capa": "estante/capas/o-nascimento-da-tragedia.webp",
   "ano": 2020,
   "paginas": 229,
   "lombada": "estante/lombadas/o-nascimento-da-tragedia.webp",
   "prop": 0.052,
   "tom": "#dad9d9",
   "altura_foto": 18,
-  "capa": "estante/capas/o-nascimento-da-tragedia.webp",
   "prop_capa": 0.693
  },
  {
@@ -4982,11 +4982,11 @@
   "assunto": "Filosofia",
   "editora": "Companhia de Bolso",
   "idioma": "português",
+  "capa": "estante/capas/ecce-homo.webp",
   "lombada": "estante/lombadas/ecce-homo.webp",
   "prop": 0.045,
   "tom": "#d6d5d4",
   "altura_foto": 18,
-  "capa": "estante/capas/ecce-homo.webp",
   "prop_capa": 0.667
  },
  {
@@ -4995,11 +4995,11 @@
   "assunto": "Filosofia",
   "editora": "Companhia de Bolso",
   "idioma": "português",
+  "capa": "estante/capas/genealogia-da-moral.webp",
   "lombada": "estante/lombadas/genealogia-da-moral.webp",
   "prop": 0.062,
   "tom": "#c4bbb9",
   "altura_foto": 18,
-  "capa": "estante/capas/genealogia-da-moral.webp",
   "prop_capa": 0.7
  },
  {
@@ -5009,13 +5009,13 @@
   "editora": "Companhia de Bolso",
   "idioma": "português",
   "isbn": "9788535920666",
+  "capa": "estante/capas/a-gaia-ciencia.webp",
   "ano": 2012,
   "paginas": 344,
   "lombada": "estante/lombadas/a-gaia-ciencia.webp",
   "prop": 0.092,
   "tom": "#c9c6c3",
   "altura_foto": 18,
-  "capa": "estante/capas/a-gaia-ciencia.webp",
   "prop_capa": 0.691
  },
  {
@@ -5050,11 +5050,11 @@
   "assunto": "Filosofia",
   "editora": "Expressão Popular",
   "idioma": "português",
+  "capa": "estante/capas/historia-natureza-trabalho-e-educacao.webp",
   "lombada": "estante/lombadas/historia-natureza-trabalho-e-educacao.webp",
   "prop": 0.175,
   "tom": "#afb0ba",
   "altura_foto": 22.5,
-  "capa": "estante/capas/historia-natureza-trabalho-e-educacao.webp",
   "prop_capa": 0.666
  },
  {
@@ -5063,11 +5063,11 @@
   "assunto": "Economia política",
   "editora": "Expressão Popular",
   "idioma": "português",
+  "capa": "estante/capas/cartas-sobre-o-capital.webp",
   "lombada": "estante/lombadas/cartas-sobre-o-capital.webp",
   "prop": 0.122,
   "tom": "#bc8d90",
   "altura_foto": 23.5,
-  "capa": "estante/capas/cartas-sobre-o-capital.webp",
   "prop_capa": 0.693
  },
  {
@@ -5090,11 +5090,11 @@
   "assunto": "Economia política",
   "editora": "Expressão Popular",
   "idioma": "português",
+  "capa": "estante/capas/capital.webp",
   "lombada": "estante/lombadas/capital.webp",
   "prop": 0.047,
   "tom": "#787d77",
   "altura_foto": 21.5,
-  "capa": "estante/capas/capital.webp",
   "prop_capa": 0.675
  },
  {
@@ -5103,11 +5103,11 @@
   "assunto": "Economia política",
   "editora": "Expressão Popular",
   "idioma": "português",
+  "capa": "estante/capas/dicionario-de-economia-politica-marxista.webp",
   "lombada": "estante/lombadas/dicionario-de-economia-politica-marxista.webp",
   "prop": 0.125,
   "tom": "#d69682",
   "altura_foto": 23.5,
-  "capa": "estante/capas/dicionario-de-economia-politica-marxista.webp",
   "prop_capa": 0.7
  },
  {
@@ -5116,11 +5116,11 @@
   "assunto": "Economia política",
   "editora": "Instituto Caio Prado Jr.",
   "idioma": "português",
+  "capa": "estante/capas/ensaio-sobre-a-teoria-do-dinheiro-de-marx.webp",
   "lombada": "estante/lombadas/ensaio-sobre-a-teoria-do-dinheiro-de-marx.webp",
   "prop": 0.052,
   "tom": "#a4b79b",
   "altura_foto": 20.5,
-  "capa": "estante/capas/ensaio-sobre-a-teoria-do-dinheiro-de-marx.webp",
   "prop_capa": 0.7
  },
  {
@@ -5145,13 +5145,13 @@
   "idioma": "português",
   "subarea": "Modernidade",
   "isbn": "9786557170267",
+  "capa": "estante/capas/friedrich-engels.webp",
   "ano": 2020,
   "paginas": 504,
   "lombada": "estante/lombadas/friedrich-engels.webp",
   "prop": 0.082,
   "tom": "#d9d5d2",
   "altura_foto": 23,
-  "capa": "estante/capas/friedrich-engels.webp",
   "prop_capa": 0.69
  },
  {
@@ -5161,13 +5161,13 @@
   "editora": "Contracorrente",
   "idioma": "português",
   "isbn": "9786588470374",
+  "capa": "estante/capas/a-teoria-comunista-do-direito.webp",
   "ano": 2021,
   "paginas": 313,
   "lombada": "estante/lombadas/a-teoria-comunista-do-direito.webp",
   "prop": 0.068,
   "tom": "#d3734b",
   "altura_foto": 23,
-  "capa": "estante/capas/a-teoria-comunista-do-direito.webp",
   "prop_capa": 0.688
  },
  {
@@ -5177,11 +5177,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/marxismo-como-ciencia-social.webp",
   "lombada": "estante/lombadas/marxismo-como-ciencia-social.webp",
   "prop": 0.05,
   "tom": "#bc8660",
   "altura_foto": 23.5,
-  "capa": "estante/capas/marxismo-como-ciencia-social.webp",
   "prop_capa": 0.696
  },
  {
@@ -5192,13 +5192,13 @@
   "idioma": "português",
   "subarea": "Sociologia política",
   "isbn": "9788575595701",
+  "capa": "estante/capas/mulheres-cultura-e-politica.webp",
   "ano": 2017,
   "paginas": 253,
   "lombada": "estante/lombadas/mulheres-cultura-e-politica.webp",
   "prop": 0.043,
   "tom": "#2f1a16",
   "altura_foto": 23,
-  "capa": "estante/capas/mulheres-cultura-e-politica.webp",
   "prop_capa": 0.69
  },
  {
@@ -5207,11 +5207,11 @@
   "assunto": "Filosofia",
   "editora": "Expressão Popular",
   "idioma": "português",
+  "capa": "estante/capas/os-marxistas-e-a-arte.webp",
   "lombada": "estante/lombadas/os-marxistas-e-a-arte.webp",
   "prop": 0.048,
   "tom": "#141413",
   "altura_foto": 23,
-  "capa": "estante/capas/os-marxistas-e-a-arte.webp",
   "prop_capa": 0.687
  },
  {
@@ -5221,11 +5221,11 @@
   "editora": "Civilização Brasileira",
   "idioma": "português",
   "isbn": "9788520005118",
+  "capa": "estante/capas/cadernos-do-carcere-vol-1.webp",
   "lombada": "estante/lombadas/cadernos-do-carcere-vol-1.webp",
   "prop": 0.145,
   "tom": "#24231c",
   "altura_foto": 20.5,
-  "capa": "estante/capas/cadernos-do-carcere-vol-1.webp",
   "prop_capa": 0.642
  },
  {
@@ -5235,13 +5235,13 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "isbn": "9788532650238",
+  "capa": "estante/capas/sentido-da-dialetica.webp",
   "ano": 2015,
   "paginas": 370,
   "lombada": "estante/lombadas/sentido-da-dialetica.webp",
   "prop": 0.093,
   "tom": "#1d1b32",
   "altura_foto": 20.5,
-  "capa": "estante/capas/sentido-da-dialetica.webp",
   "prop_capa": 0.652
  },
  {
@@ -5251,13 +5251,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575593547",
+  "capa": "estante/capas/grundrisse.webp",
   "ano": 2015,
   "paginas": 706,
   "lombada": "estante/lombadas/grundrisse.webp",
   "prop": 0.168,
   "tom": "#675e5e",
   "altura_foto": 23.5,
-  "capa": "estante/capas/grundrisse.webp",
   "prop_capa": 0.671
  },
  {
@@ -5266,11 +5266,11 @@
   "assunto": "Economia política",
   "editora": "Boitempo",
   "idioma": "português",
+  "capa": "estante/capas/o-capital-livro-i.webp",
   "lombada": "estante/lombadas/o-capital-livro-i.webp",
   "prop": 0.195,
   "tom": "#272928",
   "altura_foto": 23.5,
-  "capa": "estante/capas/o-capital-livro-i.webp",
   "prop_capa": 0.676
  },
  {
@@ -5279,11 +5279,11 @@
   "assunto": "Filosofia",
   "editora": "Expressão Popular",
   "idioma": "português",
+  "capa": "estante/capas/a-ideologia-alema.webp",
   "lombada": "estante/lombadas/a-ideologia-alema.webp",
   "prop": 0.048,
   "tom": "#e3e3df",
   "altura_foto": 20.5,
-  "capa": "estante/capas/a-ideologia-alema.webp",
   "prop_capa": 0.647
  },
  {
@@ -5306,11 +5306,11 @@
   "assunto": "Filosofia",
   "editora": "Boitempo",
   "idioma": "português",
+  "capa": "estante/capas/miseria-da-filosofia.webp",
   "lombada": "estante/lombadas/miseria-da-filosofia.webp",
   "prop": 0.057,
   "tom": "#bd7b83",
   "altura_foto": 23,
-  "capa": "estante/capas/miseria-da-filosofia.webp",
   "prop_capa": 0.696
  },
  {
@@ -5320,13 +5320,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575592175",
+  "capa": "estante/capas/critica-do-programa-de-gotha.webp",
   "ano": 2015,
   "paginas": 149,
   "lombada": "estante/lombadas/critica-do-programa-de-gotha.webp",
   "prop": 0.04,
   "tom": "#d2c45e",
   "altura_foto": 23,
-  "capa": "estante/capas/critica-do-programa-de-gotha.webp",
   "prop_capa": 0.661
  },
  {
@@ -5349,11 +5349,11 @@
   "assunto": "Filosofia",
   "editora": "Boitempo",
   "idioma": "português",
+  "capa": "estante/capas/diferenca-entre-a-filosofia-da-natureza-de-democrito-e-a-de-epicuro.webp",
   "lombada": "estante/lombadas/diferenca-entre-a-filosofia-da-natureza-de-democ.webp",
   "prop": 0.042,
   "tom": "#f8bda3",
   "altura_foto": 23,
-  "capa": "estante/capas/diferenca-entre-a-filosofia-da-natureza-de-democrito-e-a-de-epicuro.webp",
   "prop_capa": 0.69
  },
  {
@@ -5362,11 +5362,11 @@
   "assunto": "Ciência política",
   "editora": "Boitempo",
   "idioma": "português",
+  "capa": "estante/capas/manifesto-comunista-e-teses-de-abril.webp",
   "lombada": "estante/lombadas/manifesto-comunista-e-teses-de-abril.webp",
   "prop": 0.033,
   "tom": "#f8b684",
   "altura_foto": 22.5,
-  "capa": "estante/capas/manifesto-comunista-e-teses-de-abril.webp",
   "prop_capa": 0.696
  },
  {
@@ -5375,11 +5375,11 @@
   "assunto": "Ciência política",
   "editora": "Boitempo",
   "idioma": "português",
+  "capa": "estante/capas/o-18-de-brumario-de-luis-bonaparte.webp",
   "lombada": "estante/lombadas/o-18-de-brumario-de-luis-bonaparte.webp",
   "prop": 0.05,
   "tom": "#e584b0",
   "altura_foto": 23,
-  "capa": "estante/capas/o-18-de-brumario-de-luis-bonaparte.webp",
   "prop_capa": 0.667
  },
  {
@@ -5389,13 +5389,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575590645",
+  "capa": "estante/capas/critica-da-filosofia-do-direito-de-hegel.webp",
   "ano": 2005,
   "paginas": 176,
   "lombada": "estante/lombadas/critica-da-filosofia-do-direito-de-hegel.webp",
   "prop": 0.047,
   "tom": "#3bb0ea",
   "altura_foto": 23,
-  "capa": "estante/capas/critica-da-filosofia-do-direito-de-hegel.webp",
   "prop_capa": 0.673
  },
  {
@@ -5405,13 +5405,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575592014",
+  "capa": "estante/capas/manuscritos-economico-filosoficos.webp",
   "ano": 2015,
   "paginas": 192,
   "lombada": "estante/lombadas/manuscritos-economico-filosoficos.webp",
   "prop": 0.052,
   "tom": "#3298b2",
   "altura_foto": 23,
-  "capa": "estante/capas/manuscritos-economico-filosoficos.webp",
   "prop_capa": 0.687
  },
  {
@@ -5421,13 +5421,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575592946",
+  "capa": "estante/capas/as-lutas-de-classes-na-franca.webp",
   "ano": 2015,
   "paginas": 295,
   "lombada": "estante/lombadas/as-lutas-de-classes-na-franca.webp",
   "prop": 0.057,
   "tom": "#261373",
   "altura_foto": 23,
-  "capa": "estante/capas/as-lutas-de-classes-na-franca.webp",
   "prop_capa": 0.665
  },
  {
@@ -5437,13 +5437,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575591994",
+  "capa": "estante/capas/lutas-de-classes-na-alemanha.webp",
   "ano": 2015,
   "paginas": 96,
   "lombada": "estante/lombadas/lutas-de-classes-na-alemanha.webp",
   "prop": 0.03,
   "tom": "#6493a8",
   "altura_foto": 22.5,
-  "capa": "estante/capas/lutas-de-classes-na-alemanha.webp",
   "prop_capa": 0.538
  },
  {
@@ -5453,12 +5453,12 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575596821",
+  "capa": "estante/capas/a-origem-da-familia-da-propriedade-privada-e-do-estado.webp",
   "ano": 2022,
   "lombada": "estante/lombadas/a-origem-da-familia-da-propriedade-privada-e-do-.webp",
   "prop": 0.06,
   "tom": "#734189",
   "altura_foto": 23,
-  "capa": "estante/capas/a-origem-da-familia-da-propriedade-privada-e-do-estado.webp",
   "prop_capa": 0.691
  },
  {
@@ -5467,11 +5467,11 @@
   "assunto": "Filosofia",
   "editora": "Boitempo",
   "idioma": "português",
+  "capa": "estante/capas/anti-duhring.webp",
   "lombada": "estante/lombadas/anti-duhring.webp",
   "prop": 0.105,
   "tom": "#797ebd",
   "altura_foto": 22.5,
-  "capa": "estante/capas/anti-duhring.webp",
   "prop_capa": 0.705
  },
  {
@@ -5481,13 +5481,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9786557170243",
+  "capa": "estante/capas/dialetica-da-natureza.webp",
   "ano": 2020,
   "paginas": 392,
   "lombada": "estante/lombadas/dialetica-da-natureza.webp",
   "prop": 0.1,
   "tom": "#169a9e",
   "altura_foto": 22.5,
-  "capa": "estante/capas/dialetica-da-natureza.webp",
   "prop_capa": 0.677
  },
  {
@@ -5498,13 +5498,13 @@
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
   "isbn": "9788533612228",
+  "capa": "estante/capas/a-arte-da-pesquisa.webp",
   "ano": 2000,
   "paginas": 351,
   "lombada": "estante/lombadas/a-arte-da-pesquisa.webp",
   "prop": 0.132,
   "tom": "#a3c1c6",
   "altura_foto": 21.5,
-  "capa": "estante/capas/a-arte-da-pesquisa.webp",
   "prop_capa": 0.668
  },
  {
@@ -5544,11 +5544,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/bibliografia-e-a-sociologia-dos-textos.webp",
   "lombada": "estante/lombadas/bibliografia-e-a-sociologia-dos-textos.webp",
   "prop": 0.052,
   "tom": "#76685e",
   "altura_foto": 21,
-  "capa": "estante/capas/bibliografia-e-a-sociologia-dos-textos.webp",
   "prop_capa": 0.694
  },
  {
@@ -5589,13 +5589,13 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532659439",
+  "capa": "estante/capas/a-teoria-das-selecoes-cultural-e-social.webp",
   "ano": 2018,
   "paginas": 552,
   "lombada": "estante/lombadas/a-teoria-das-selecoes-cultural-e-social.webp",
   "prop": 0.065,
   "tom": "#9e6da4",
   "altura_foto": 24.5,
-  "capa": "estante/capas/a-teoria-das-selecoes-cultural-e-social.webp",
   "prop_capa": 0.699
  },
  {
@@ -5620,13 +5620,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575591864",
+  "capa": "estante/capas/critica-a-razao-dualista-o-ornitorrinco.webp",
   "ano": 2015,
   "paginas": 143,
   "lombada": "estante/lombadas/critica-a-razao-dualista-o-ornitorrinco.webp",
   "prop": 0.047,
   "tom": "#cb9ab6",
   "altura_foto": 25,
-  "capa": "estante/capas/critica-a-razao-dualista-o-ornitorrinco.webp",
   "prop_capa": 0.715
  },
  {
@@ -5635,11 +5635,11 @@
   "assunto": "Filosofia",
   "editora": "Expressão Popular",
   "idioma": "português",
+  "capa": "estante/capas/cadernos-de-paris-manuscritos-economico-filosoficos-de-1844.webp",
   "lombada": "estante/lombadas/cadernos-de-paris-manuscritos-economico-filosofi.webp",
   "prop": 0.113,
   "tom": "#c7cccf",
   "altura_foto": 22.5,
-  "capa": "estante/capas/cadernos-de-paris-manuscritos-economico-filosoficos-de-1844.webp",
   "prop_capa": 0.621
  },
  {
@@ -5663,13 +5663,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575597378",
+  "capa": "estante/capas/democracia-e-luta-de-classes.webp",
   "ano": 2019,
   "paginas": 286,
   "lombada": "estante/lombadas/democracia-e-luta-de-classes.webp",
   "prop": 0.063,
   "tom": "#d8d3c6",
   "altura_foto": 22.5,
-  "capa": "estante/capas/democracia-e-luta-de-classes.webp",
   "prop_capa": 0.736
  },
  {
@@ -5679,13 +5679,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575596418",
+  "capa": "estante/capas/cadernos-filosoficos.webp",
   "ano": 2023,
   "paginas": 424,
   "lombada": "estante/lombadas/cadernos-filosoficos.webp",
   "prop": 0.117,
   "tom": "#dad387",
   "altura_foto": 23,
-  "capa": "estante/capas/cadernos-filosoficos.webp",
   "prop_capa": 0.737
  },
  {
@@ -5708,13 +5708,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575597668",
+  "capa": "estante/capas/o-que-fazer.webp",
   "ano": 2020,
   "paginas": 308,
   "lombada": "estante/lombadas/o-que-fazer.webp",
   "prop": 0.068,
   "tom": "#bc4f75",
   "altura_foto": 23,
-  "capa": "estante/capas/o-que-fazer.webp",
   "prop_capa": 0.742
  },
  {
@@ -5739,13 +5739,13 @@
   "idioma": "inglês",
   "subarea": "Análise de redes",
   "isbn": "9780521174800",
+  "capa": "estante/capas/exploratory-social-network-analysis-with-pajek.webp",
   "ano": 2011,
   "paginas": 420,
   "lombada": "estante/lombadas/exploratory-social-network-analysis-with-pajek.webp",
   "prop": 0.14,
   "tom": "#575c5f",
   "altura_foto": 23,
-  "capa": "estante/capas/exploratory-social-network-analysis-with-pajek.webp",
   "prop_capa": 0.681
  },
  {
@@ -5755,11 +5755,11 @@
   "editora": "Tempo Brasileiro",
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
+  "capa": "estante/capas/metodos-estruturalistas-nas-ciencias-sociais.webp",
   "lombada": "estante/lombadas/metodos-estruturalistas-nas-ciencias-sociais.webp",
   "prop": 0.083,
   "tom": "#bb8847",
   "altura_foto": 20.5,
-  "capa": "estante/capas/metodos-estruturalistas-nas-ciencias-sociais.webp",
   "prop_capa": 0.646
  },
  {
@@ -5827,11 +5827,11 @@
   "assunto": "Ciência política",
   "editora": "EdUERJ",
   "idioma": "português",
+  "capa": "estante/capas/politica-comparada.webp",
   "lombada": "estante/lombadas/politica-comparada.webp",
   "prop": 0.182,
   "tom": "#95b1c2",
   "altura_foto": 25.5,
-  "capa": "estante/capas/politica-comparada.webp",
   "prop_capa": 0.691
  },
  {
@@ -5841,11 +5841,11 @@
   "editora": "Atlas",
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
+  "capa": "estante/capas/metodologia-cientifica-em-ciencias-sociais.webp",
   "lombada": "estante/lombadas/metodologia-cientifica-em-ciencias-sociais.webp",
   "prop": 0.08,
   "tom": "#baa363",
   "altura_foto": 22.5,
-  "capa": "estante/capas/metodologia-cientifica-em-ciencias-sociais.webp",
   "prop_capa": 0.704
  },
  {
@@ -5885,11 +5885,11 @@
   "editora": "Zahar",
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
+  "capa": "estante/capas/metodos-de-investigacao-sociologica.webp",
   "lombada": "estante/lombadas/metodos-de-investigacao-sociologica.webp",
   "prop": 0.072,
   "tom": "#2b3018",
   "altura_foto": 22.5,
-  "capa": "estante/capas/metodos-de-investigacao-sociologica.webp",
   "prop_capa": 0.667
  },
  {
@@ -5935,11 +5935,11 @@
   "editora": "WMF Martins Fontes",
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
+  "capa": "estante/capas/ferramentas-para-o-pesquisador-iniciante.webp",
   "lombada": "estante/lombadas/ferramentas-para-o-pesquisador-iniciante.webp",
   "prop": 0.097,
   "tom": "#a19f9c",
   "altura_foto": 21.5,
-  "capa": "estante/capas/ferramentas-para-o-pesquisador-iniciante.webp",
   "prop_capa": 0.667
  },
  {
@@ -5964,13 +5964,13 @@
   "idioma": "português",
   "subarea": "Etnografia",
   "isbn": "9786557135358",
+  "capa": "estante/capas/etnografia.webp",
   "ano": 2022,
   "paginas": 581,
   "lombada": "estante/lombadas/etnografia.webp",
   "prop": 0.098,
   "tom": "#c3c6c8",
   "altura_foto": 23.5,
-  "capa": "estante/capas/etnografia.webp",
   "prop_capa": 0.696
  },
  {
@@ -6011,13 +6011,13 @@
   "idioma": "português",
   "subarea": "Etnografia",
   "isbn": "9788532665980",
+  "capa": "estante/capas/etnografias-urbanas.webp",
   "ano": 2023,
   "paginas": 241,
   "lombada": "estante/lombadas/etnografias-urbanas.webp",
   "prop": 0.083,
   "tom": "#2c2727",
   "altura_foto": 21,
-  "capa": "estante/capas/etnografias-urbanas.webp",
   "prop_capa": 0.653
  },
  {
@@ -6042,13 +6042,13 @@
   "editora": "Livraria da Física",
   "idioma": "português",
   "subarea": "Métodos estatísticos",
+  "isbn": "9788588325869",
+  "capa": "estante/capas/introducao-elementar-as-tecnicas-do-calculo-diferencial-e-integral.webp",
   "lombada": "estante/lombadas/introducao-elementar-as-tecnicas-do-calculo-dife.webp",
   "prop": 0.03,
   "tom": "#711817",
   "altura_foto": 24,
-  "capa": "estante/capas/introducao-elementar-as-tecnicas-do-calculo-diferencial-e-integral.webp",
-  "prop_capa": 0.685,
-  "isbn": "9788588325869"
+  "prop_capa": 0.685
  },
  {
   "titulo": "A pesquisa qualitativa: enfoques epistemológicos e metodológicos",
@@ -6087,13 +6087,13 @@
   "idioma": "português",
   "subarea": "Métodos estatísticos",
   "isbn": "9788522126521",
+  "capa": "estante/capas/inferencia-estatistica.webp",
   "ano": 2010,
   "paginas": 588,
   "lombada": "estante/lombadas/inferencia-estatistica.webp",
   "prop": 0.118,
   "tom": "#1b1d2a",
   "altura_foto": 26.5,
-  "capa": "estante/capas/inferencia-estatistica.webp",
   "prop_capa": 0.695
  },
  {
@@ -6104,13 +6104,13 @@
   "idioma": "português",
   "subarea": "Métodos estatísticos",
   "isbn": "9788522701155",
+  "capa": "estante/capas/metodos-quantitativos-em-ciencia-politica.webp",
   "ano": 2019,
   "paginas": 244,
   "lombada": "estante/lombadas/metodos-quantitativos-em-ciencia-politica.webp",
   "prop": 0.073,
   "tom": "#cfcccb",
   "altura_foto": 21,
-  "capa": "estante/capas/metodos-quantitativos-em-ciencia-politica.webp",
   "prop_capa": 0.682
  },
  {
@@ -6148,13 +6148,13 @@
   "idioma": "português",
   "subarea": "Métodos estatísticos",
   "isbn": "9786557852309",
+  "capa": "estante/capas/nocoes-de-probabilidade-e-estatistica.webp",
   "ano": 2025,
   "paginas": 440,
   "lombada": "estante/lombadas/nocoes-de-probabilidade-e-estatistica.webp",
   "prop": 0.117,
   "tom": "#e1ddd7",
   "altura_foto": 23.5,
-  "capa": "estante/capas/nocoes-de-probabilidade-e-estatistica.webp",
   "prop_capa": 0.696
  },
  {
@@ -6163,11 +6163,11 @@
   "assunto": "Filosofia",
   "editora": "Edusp",
   "idioma": "português",
+  "capa": "estante/capas/logica-matematica.webp",
   "lombada": "estante/lombadas/logica-matematica.webp",
   "prop": 0.06,
   "tom": "#e7e6e6",
   "altura_foto": 23,
-  "capa": "estante/capas/logica-matematica.webp",
   "prop_capa": 0.696
  },
  {
@@ -6178,13 +6178,13 @@
   "idioma": "português",
   "subarea": "Métodos estatísticos",
   "isbn": "9788531404238",
+  "capa": "estante/capas/amostragem-probabilistica.webp",
   "ano": 1998,
   "paginas": 136,
   "lombada": "estante/lombadas/amostragem-probabilistica.webp",
   "prop": 0.04,
   "tom": "#e1dfe0",
   "altura_foto": 23,
-  "capa": "estante/capas/amostragem-probabilistica.webp",
   "prop_capa": 0.696
  },
  {
@@ -6208,11 +6208,11 @@
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "capa": "estante/capas/pensamento-alemao-no-seculo-xx.webp",
   "lombada": "estante/lombadas/pensamento-alemao-no-seculo-xx.webp",
   "prop": 0.135,
   "tom": "#c0273c",
   "altura_foto": 23,
-  "capa": "estante/capas/pensamento-alemao-no-seculo-xx.webp",
   "prop_capa": 0.694
  },
  {
@@ -6235,14 +6235,14 @@
   "assunto": "Filosofia",
   "editora": "Vozes/Editora Universitária São Francisco",
   "idioma": "português",
+  "isbn": "9788532627698",
+  "capa": "estante/capas/fenomenologia-do-espirito.webp",
+  "paginas": 552,
   "lombada": "estante/lombadas/fenomenologia-do-espirito.webp",
   "prop": 0.13,
   "tom": "#3e2f42",
   "altura_foto": 20.5,
-  "capa": "estante/capas/fenomenologia-do-espirito.webp",
-  "prop_capa": 0.652,
-  "isbn": "9788532627698",
-  "paginas": 552
+  "prop_capa": 0.652
  },
  {
   "titulo": "Epistemologia",
@@ -6251,13 +6251,13 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "isbn": "9788532648631",
+  "capa": "estante/capas/epistemologia.webp",
   "ano": 2015,
   "paginas": 199,
   "lombada": "estante/lombadas/epistemologia.webp",
   "prop": 0.053,
   "tom": "#7b161b",
   "altura_foto": 20.5,
-  "capa": "estante/capas/epistemologia.webp",
   "prop_capa": 0.652
  },
  {
@@ -6266,11 +6266,11 @@
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "capa": "estante/capas/introducao-a-epistemologia.webp",
   "lombada": "estante/lombadas/introducao-a-epistemologia.webp",
   "prop": 0.053,
   "tom": "#3f7785",
   "altura_foto": 20.5,
-  "capa": "estante/capas/introducao-a-epistemologia.webp",
   "prop_capa": 0.678
  },
  {
@@ -6280,12 +6280,12 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "isbn": "9788539306305",
+  "capa": "estante/capas/introducao-a-logica.webp",
   "ano": 2017,
   "lombada": "estante/lombadas/introducao-a-logica.webp",
   "prop": 0.137,
   "tom": "#1b5b7f",
   "altura_foto": 21,
-  "capa": "estante/capas/introducao-a-logica.webp",
   "prop_capa": 0.662
  },
  {
@@ -6294,11 +6294,11 @@
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
   "idioma": "português",
+  "capa": "estante/capas/topicos-em-ontologia-analitica.webp",
   "lombada": "estante/lombadas/topicos-em-ontologia-analitica.webp",
   "prop": 0.063,
   "tom": "#5898c0",
   "altura_foto": 21,
-  "capa": "estante/capas/topicos-em-ontologia-analitica.webp",
   "prop_capa": 0.667
  },
  {
@@ -6352,13 +6352,13 @@
   "idioma": "inglês",
   "subarea": "Desenho de pesquisa",
   "isbn": "9780231557320",
+  "capa": "estante/capas/after-positivism.webp",
   "ano": 2024,
   "paginas": 612,
   "lombada": "estante/lombadas/after-positivism.webp",
   "prop": 0.097,
   "tom": "#d8d784",
   "altura_foto": 22,
-  "capa": "estante/capas/after-positivism.webp",
   "prop_capa": 0.66
  },
  {
@@ -6398,11 +6398,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
+  "capa": "estante/capas/a-pesquisa-sociologica.webp",
   "lombada": "estante/lombadas/a-pesquisa-sociologica.webp",
   "prop": 0.075,
   "tom": "#aec169",
   "altura_foto": 22,
-  "capa": "estante/capas/a-pesquisa-sociologica.webp",
   "prop_capa": 0.677
  },
  {
@@ -6457,13 +6457,13 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788533619074",
+  "capa": "estante/capas/critica-e-resignacao.webp",
   "ano": 2003,
   "paginas": 256,
   "lombada": "estante/lombadas/critica-e-resignacao.webp",
   "prop": 0.107,
   "tom": "#bba76f",
   "altura_foto": 18,
-  "capa": "estante/capas/critica-e-resignacao.webp",
   "prop_capa": 0.677
  },
  {
@@ -6486,11 +6486,11 @@
   "assunto": "Antropologia",
   "editora": "Loyola",
   "idioma": "português",
+  "capa": "estante/capas/levi-strauss-e-as-americas.webp",
   "lombada": "estante/lombadas/levi-strauss-e-as-americas.webp",
   "prop": 0.098,
   "tom": "#57afca",
   "altura_foto": 21,
-  "capa": "estante/capas/levi-strauss-e-as-americas.webp",
   "prop_capa": 0.667
  },
  {
@@ -6529,11 +6529,11 @@
   "editora": "Editora 34",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/cultura-filosofica.webp",
   "lombada": "estante/lombadas/cultura-filosofica.webp",
   "prop": 0.085,
   "tom": "#e6e5e4",
   "altura_foto": 21,
-  "capa": "estante/capas/cultura-filosofica.webp",
   "prop_capa": 0.701
  },
  {
@@ -6567,11 +6567,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/teoria-dos-sistemas-na-pratica-vol-iii.webp",
   "lombada": "estante/lombadas/teoria-dos-sistemas-na-pratica-vol-iii.webp",
   "prop": 0.062,
   "tom": "#acc367",
   "altura_foto": 21,
-  "capa": "estante/capas/teoria-dos-sistemas-na-pratica-vol-iii.webp",
   "prop_capa": 0.742
  },
  {
@@ -6595,11 +6595,11 @@
   "editora": "Editora UFMG",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/dossie-niklas-luhmann.webp",
   "lombada": "estante/lombadas/dossie-niklas-luhmann.webp",
   "prop": 0.082,
   "tom": "#d0e36f",
   "altura_foto": 19.5,
-  "capa": "estante/capas/dossie-niklas-luhmann.webp",
   "prop_capa": 0.718
  },
  {
@@ -6610,13 +6610,13 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9786557133187",
+  "capa": "estante/capas/mente-self-e-sociedade.webp",
   "ano": 2022,
   "paginas": 382,
   "lombada": "estante/lombadas/mente-self-e-sociedade.webp",
   "prop": 0.092,
   "tom": "#d5bbaa",
   "altura_foto": 22,
-  "capa": "estante/capas/mente-self-e-sociedade.webp",
   "prop_capa": 0.685
  },
  {
@@ -6626,11 +6626,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/a-construcao-significativa-do-mundo-social.webp",
   "lombada": "estante/lombadas/a-construcao-significativa-do-mundo-social.webp",
   "prop": 0.093,
   "tom": "#687480",
   "altura_foto": 20,
-  "capa": "estante/capas/a-construcao-significativa-do-mundo-social.webp",
   "prop_capa": 0.639
  },
  {
@@ -6640,11 +6640,11 @@
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/erving-goffman-100-anos.webp",
   "lombada": "estante/lombadas/erving-goffman-100-anos.webp",
   "prop": 0.072,
   "tom": "#535e67",
   "altura_foto": 20,
-  "capa": "estante/capas/erving-goffman-100-anos.webp",
   "prop_capa": 0.706
  },
  {
@@ -6670,13 +6670,13 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532659248",
+  "capa": "estante/capas/estudos-de-etnometodologia.webp",
   "ano": 2018,
   "paginas": 559,
   "lombada": "estante/lombadas/estudos-de-etnometodologia.webp",
   "prop": 0.087,
   "tom": "#262e3d",
   "altura_foto": 22,
-  "capa": "estante/capas/estudos-de-etnometodologia.webp",
   "prop_capa": 0.674
  },
  {
@@ -6686,11 +6686,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/etnometodologia.webp",
   "lombada": "estante/lombadas/etnometodologia.webp",
   "prop": 0.04,
   "tom": "#1b1e1d",
   "altura_foto": 20,
-  "capa": "estante/capas/etnometodologia.webp",
   "prop_capa": 0.674
  },
  {
@@ -6741,11 +6741,11 @@
   "editora": "Free Press",
   "idioma": "inglês",
   "subarea": "Teoria social",
+  "capa": "estante/capas/the-social-system.webp",
   "lombada": "estante/lombadas/the-social-system.webp",
   "prop": 0.137,
   "tom": "#2c408b",
   "altura_foto": 22.5,
-  "capa": "estante/capas/the-social-system.webp",
   "prop_capa": 0.668
  },
  {
@@ -6755,11 +6755,11 @@
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/teoria-social-reconstrutiva.webp",
   "lombada": "estante/lombadas/teoria-social-reconstrutiva.webp",
   "prop": 0.093,
   "tom": "#bfb9b7",
   "altura_foto": 22.5,
-  "capa": "estante/capas/teoria-social-reconstrutiva.webp",
   "prop_capa": 0.667
  },
  {
@@ -6769,11 +6769,11 @@
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/sociologia-cultural.webp",
   "lombada": "estante/lombadas/sociologia-cultural.webp",
   "prop": 0.113,
   "tom": "#bfbbb9",
   "altura_foto": 22,
-  "capa": "estante/capas/sociologia-cultural.webp",
   "prop_capa": 0.667
  },
  {
@@ -6783,11 +6783,11 @@
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
   "subarea": "Estratificação social",
+  "capa": "estante/capas/teoria-sistemica-da-desigualdade.webp",
   "lombada": "estante/lombadas/teoria-sistemica-da-desigualdade.webp",
   "prop": 0.112,
   "tom": "#beb9b2",
   "altura_foto": 22.5,
-  "capa": "estante/capas/teoria-sistemica-da-desigualdade.webp",
   "prop_capa": 0.667
  },
  {
@@ -6797,11 +6797,11 @@
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/sociologia-relacional.webp",
   "lombada": "estante/lombadas/sociologia-relacional.webp",
   "prop": 0.117,
   "tom": "#d0ccc9",
   "altura_foto": 23,
-  "capa": "estante/capas/sociologia-relacional.webp",
   "prop_capa": 0.665
  },
  {
@@ -6823,11 +6823,11 @@
   "editora": "Civilização Brasileira",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/teorias-sociologicas-no-seculo-xx.webp",
   "lombada": "estante/lombadas/teorias-sociologicas-no-seculo-xx.webp",
   "prop": 0.035,
   "tom": "#b59f6f",
   "altura_foto": 22.5,
-  "capa": "estante/capas/teorias-sociologicas-no-seculo-xx.webp",
   "prop_capa": 0.66
  },
  {
@@ -6888,11 +6888,11 @@
   "editora": "Mestre Jou",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/sociologia.webp",
   "lombada": "estante/lombadas/sociologia.webp",
   "prop": 0.237,
   "tom": "#cc857c",
   "altura_foto": 24,
-  "capa": "estante/capas/sociologia.webp",
   "prop_capa": 0.723
  },
  {
@@ -6903,12 +6903,12 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788571084599",
+  "capa": "estante/capas/ciladas-no-caminho-do-conhecimento-sociologico.webp",
   "ano": 2020,
   "lombada": "estante/lombadas/ciladas-no-caminho-do-conhecimento-sociologico.webp",
   "prop": 0.065,
   "tom": "#e8e6e4",
   "altura_foto": 24,
-  "capa": "estante/capas/ciladas-no-caminho-do-conhecimento-sociologico.webp",
   "prop_capa": 0.703
  },
  {
@@ -6919,13 +6919,13 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9786557132791",
+  "capa": "estante/capas/por-uma-nova-sociologia-classica.webp",
   "ano": 2021,
   "paginas": 309,
   "lombada": "estante/lombadas/por-uma-nova-sociologia-classica.webp",
   "prop": 0.038,
   "tom": "#454457",
   "altura_foto": 23.5,
-  "capa": "estante/capas/por-uma-nova-sociologia-classica.webp",
   "prop_capa": 0.696
  },
  {
@@ -6966,13 +6966,13 @@
   "idioma": "português",
   "subarea": "Pensamento social",
   "isbn": "9788571261686",
+  "capa": "estante/capas/a-reducao-sociologica.webp",
   "ano": 2024,
   "paginas": 302,
   "lombada": "estante/lombadas/a-reducao-sociologica.webp",
   "prop": 0.072,
   "tom": "#738a59",
   "altura_foto": 21,
-  "capa": "estante/capas/a-reducao-sociologica.webp",
   "prop_capa": 0.662
  },
  {
@@ -7082,12 +7082,12 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532658272",
+  "capa": "estante/capas/10-licoes-sobre-luhmann.webp",
   "paginas": 72,
   "lombada": "estante/lombadas/10-licoes-sobre-luhmann.webp",
   "prop": 0.037,
   "tom": "#b55a5c",
   "altura_foto": 18,
-  "capa": "estante/capas/10-licoes-sobre-luhmann.webp",
   "prop_capa": 0.585
  },
  {
@@ -7112,11 +7112,11 @@
   "editora": "Ateliê Editorial",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/teoria-social-contemporanea-baert.webp",
   "lombada": "estante/lombadas/teoria-social-contemporanea-2.webp",
   "prop": 0.102,
   "tom": "#fbb492",
   "altura_foto": 24,
-  "capa": "estante/capas/teoria-social-contemporanea-baert.webp",
   "prop_capa": 0.655
  },
  {
@@ -7126,11 +7126,11 @@
   "editora": "Funilaria",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/a-teoria-sociologica-para-alem-do-canone.webp",
   "lombada": "estante/lombadas/a-teoria-sociologica-para-alem-do-canone.webp",
   "prop": 0.088,
   "tom": "#484645",
   "altura_foto": 24,
-  "capa": "estante/capas/a-teoria-sociologica-para-alem-do-canone.webp",
   "prop_capa": 0.665
  },
  {
@@ -7141,13 +7141,13 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532660992",
+  "capa": "estante/capas/historia-das-ideias-sociologicas.webp",
   "ano": 2019,
   "paginas": 858,
   "lombada": "estante/lombadas/historia-das-ideias-sociologicas.webp",
   "prop": 0.138,
   "tom": "#3f677e",
   "altura_foto": 23.5,
-  "capa": "estante/capas/historia-das-ideias-sociologicas.webp",
   "prop_capa": 0.691
  },
  {
@@ -7157,11 +7157,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/o-nascimento-da-sociologia.webp",
   "lombada": "estante/lombadas/o-nascimento-da-sociologia.webp",
   "prop": 0.128,
   "tom": "#a0aeb8",
   "altura_foto": 24,
-  "capa": "estante/capas/o-nascimento-da-sociologia.webp",
   "prop_capa": 0.695
  },
  {
@@ -7171,11 +7171,11 @@
   "editora": "Zahar",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/os-fundamentos-da-teoria-sociologica.webp",
   "lombada": "estante/lombadas/os-fundamentos-da-teoria-sociologica.webp",
   "prop": 0.06,
   "tom": "#a27b77",
   "altura_foto": 22,
-  "capa": "estante/capas/os-fundamentos-da-teoria-sociologica.webp",
   "prop_capa": 0.665
  },
  {
@@ -7185,11 +7185,11 @@
   "editora": "Zahar",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/elementos-de-sociologia.webp",
   "lombada": "estante/lombadas/elementos-de-sociologia.webp",
   "prop": 0.12,
   "tom": "#aa9b64",
   "altura_foto": 23,
-  "capa": "estante/capas/elementos-de-sociologia.webp",
   "prop_capa": 0.656
  },
  {
@@ -7199,11 +7199,11 @@
   "editora": "Zouk",
   "idioma": "português",
   "subarea": "Ensino",
+  "capa": "estante/capas/sociologia-para-que.webp",
   "lombada": "estante/lombadas/sociologia-para-que.webp",
   "prop": 0.088,
   "tom": "#6d5279",
   "altura_foto": 24.5,
-  "capa": "estante/capas/sociologia-para-que.webp",
   "prop_capa": 0.69
  },
  {
@@ -7252,11 +7252,11 @@
   "editora": "Alameda",
   "idioma": "português",
   "subarea": "Sociologia do trabalho",
+  "capa": "estante/capas/a-pulsao-plebeia.webp",
   "lombada": "estante/lombadas/a-pulsao-plebeia.webp",
   "prop": 0.058,
   "tom": "#a2854d",
   "altura_foto": 21,
-  "capa": "estante/capas/a-pulsao-plebeia.webp",
   "prop_capa": 0.665
  },
  {
@@ -7291,11 +7291,11 @@
   "editora": "Alameda",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/marxismo-sociologico.webp",
   "lombada": "estante/lombadas/marxismo-sociologico.webp",
   "prop": 0.078,
   "tom": "#df6850",
   "altura_foto": 20,
-  "capa": "estante/capas/marxismo-sociologico.webp",
   "prop_capa": 0.665
  },
  {
@@ -7350,13 +7350,13 @@
   "editora": "Ubu Editora",
   "idioma": "português",
   "isbn": "9788571260894",
+  "capa": "estante/capas/o-mundo-do-avesso.webp",
   "ano": 2022,
   "paginas": 311,
   "lombada": "estante/lombadas/o-mundo-do-avesso.webp",
   "prop": 0.112,
   "tom": "#e9e9e9",
   "altura_foto": 21,
-  "capa": "estante/capas/o-mundo-do-avesso.webp",
   "prop_capa": 0.669
  },
  {
@@ -7381,11 +7381,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Sociologia da IA",
+  "capa": "estante/capas/inteligencia-artificial.webp",
   "lombada": "estante/lombadas/inteligencia-artificial.webp",
   "prop": 0.083,
   "tom": "#ce9388",
   "altura_foto": 22,
-  "capa": "estante/capas/inteligencia-artificial.webp",
   "prop_capa": 0.667
  },
  {
@@ -7396,13 +7396,13 @@
   "idioma": "português",
   "subarea": "Sociologia urbana",
   "isbn": "9788571260580",
+  "capa": "estante/capas/a-cidade-inteligente.webp",
   "ano": 2020,
   "paginas": 140,
   "lombada": "estante/lombadas/a-cidade-inteligente.webp",
   "prop": 0.082,
   "tom": "#383992",
   "altura_foto": 18,
-  "capa": "estante/capas/a-cidade-inteligente.webp",
   "prop_capa": 0.603
  },
  {
@@ -7412,11 +7412,11 @@
   "editora": "Ouro sobre Azul",
   "idioma": "português",
   "subarea": "Pensamento social",
+  "capa": "estante/capas/formacao-da-literatura-brasileira.webp",
   "lombada": "estante/lombadas/formacao-da-literatura-brasileira.webp",
   "prop": 0.167,
   "tom": "#5f7890",
   "altura_foto": 23,
-  "capa": "estante/capas/formacao-da-literatura-brasileira.webp",
   "prop_capa": 0.729
  },
  {
@@ -7441,11 +7441,11 @@
   "editora": "Alta Books",
   "idioma": "português",
   "subarea": "Ciência de dados",
+  "capa": "estante/capas/python-para-data-science-e-machine-learning-descomplicado.webp",
   "lombada": "estante/lombadas/python-para-data-science.webp",
   "prop": 0.088,
   "tom": "#5a4667",
   "altura_foto": 22.5,
-  "capa": "estante/capas/python-para-data-science-e-machine-learning-descomplicado.webp",
   "prop_capa": 0.708
  },
  {
@@ -7469,11 +7469,11 @@
   "editora": "Seuil",
   "idioma": "francês",
   "subarea": "Estratificação social",
+  "capa": "estante/capas/les-classes-sociales-dans-le-capitalisme-aujourd-hui.webp",
   "lombada": "estante/lombadas/les-classes-sociales-dans-le-capitalisme-aujourd.webp",
   "prop": 0.122,
   "tom": "#cdc5ae",
   "altura_foto": 19.5,
-  "capa": "estante/capas/les-classes-sociales-dans-le-capitalisme-aujourd-hui.webp",
   "prop_capa": 0.676
  },
  {
@@ -7483,13 +7483,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575593011",
+  "capa": "estante/capas/para-uma-ontologia-do-ser-social-i.webp",
   "ano": 2012,
   "paginas": 434,
   "lombada": "estante/lombadas/para-uma-ontologia-do-ser-social-i.webp",
   "prop": 0.122,
   "tom": "#656062",
   "altura_foto": 22.5,
-  "capa": "estante/capas/para-uma-ontologia-do-ser-social-i.webp",
   "prop_capa": 0.694
  },
  {
@@ -7499,13 +7499,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9786557170069",
+  "capa": "estante/capas/essenciais-sao-os-livros-nao-escritos.webp",
   "ano": 2020,
   "paginas": 405,
   "lombada": "estante/lombadas/essenciais-sao-os-livros-nao-escritos.webp",
   "prop": 0.09,
   "tom": "#4e4344",
   "altura_foto": 23.5,
-  "capa": "estante/capas/essenciais-sao-os-livros-nao-escritos.webp",
   "prop_capa": 0.694
  },
  {
@@ -7515,13 +7515,13 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575594803",
+  "capa": "estante/capas/reboquismo-e-dialetica.webp",
   "ano": 2017,
   "paginas": 218,
   "lombada": "estante/lombadas/reboquismo-e-dialetica.webp",
   "prop": 0.038,
   "tom": "#787874",
   "altura_foto": 23.5,
-  "capa": "estante/capas/reboquismo-e-dialetica.webp",
   "prop_capa": 0.675
  },
  {
@@ -7545,13 +7545,13 @@
   "editora": "Instituto Lukács",
   "idioma": "português",
   "isbn": "9788565999250",
+  "capa": "estante/capas/conversando-com-lukacs.webp",
   "ano": 2014,
   "paginas": 192,
   "lombada": "estante/lombadas/conversando-com-lukacs.webp",
   "prop": 0.053,
   "tom": "#cdcdcf",
   "altura_foto": 21,
-  "capa": "estante/capas/conversando-com-lukacs.webp",
   "prop_capa": 0.652
  },
  {
@@ -7574,11 +7574,11 @@
   "assunto": "Filosofia",
   "editora": "Instituto Lukács",
   "idioma": "português",
+  "capa": "estante/capas/introducao-a-uma-estetica-marxista.webp",
   "lombada": "estante/lombadas/introducao-a-uma-estetica-marxista.webp",
   "prop": 0.073,
   "tom": "#a9ae4a",
   "altura_foto": 20.5,
-  "capa": "estante/capas/introducao-a-uma-estetica-marxista.webp",
   "prop_capa": 0.665
  },
  {
@@ -7616,13 +7616,13 @@
   "idioma": "português",
   "subarea": "Estratificação social",
   "isbn": "9786599036477",
+  "capa": "estante/capas/acao-afirmativa.webp",
   "ano": 2018,
   "paginas": 187,
   "lombada": "estante/lombadas/acao-afirmativa.webp",
   "prop": 0.075,
   "tom": "#d07c7a",
   "altura_foto": 20.5,
-  "capa": "estante/capas/acao-afirmativa.webp",
   "prop_capa": 0.664
  },
  {
@@ -7633,13 +7633,13 @@
   "idioma": "português",
   "subarea": "Estratificação social",
   "isbn": "9788532673763",
+  "capa": "estante/capas/a-maquina-das-desigualdades.webp",
   "ano": 2025,
   "paginas": 255,
   "lombada": "estante/lombadas/a-maquina-das-desigualdades.webp",
   "prop": 0.075,
   "tom": "#918983",
   "altura_foto": 20,
-  "capa": "estante/capas/a-maquina-das-desigualdades.webp",
   "prop_capa": 0.653
  },
  {
@@ -7650,13 +7650,13 @@
   "idioma": "francês",
   "subarea": "Estratificação social",
   "isbn": "9782200640668",
+  "capa": "estante/capas/sociologie-des-inegalites.webp",
   "ano": 2024,
   "paginas": 368,
   "lombada": "estante/lombadas/sociologie-des-inegalites.webp",
   "prop": 0.073,
   "tom": "#d2b79c",
   "altura_foto": 23.5,
-  "capa": "estante/capas/sociologie-des-inegalites.webp",
   "prop_capa": 0.666
  },
  {
@@ -7666,11 +7666,11 @@
   "editora": "Hucitec",
   "idioma": "português",
   "subarea": "Estratificação social",
+  "capa": "estante/capas/desigualdade-duradoura.webp",
   "lombada": "estante/lombadas/desigualdade-duradoura.webp",
   "prop": 0.083,
   "tom": "#a75060",
   "altura_foto": 22.5,
-  "capa": "estante/capas/desigualdade-duradoura.webp",
   "prop_capa": 0.687
  },
  {
@@ -7695,11 +7695,11 @@
   "editora": "Flammarion",
   "idioma": "francês",
   "subarea": "Teoria social",
+  "capa": "estante/capas/la-societe-de-cour.webp",
   "lombada": "estante/lombadas/la-societe-de-cour.webp",
   "prop": 0.128,
   "tom": "#d2c696",
   "altura_foto": 16.5,
-  "capa": "estante/capas/la-societe-de-cour.webp",
   "prop_capa": 0.596
  },
  {
@@ -7725,13 +7725,13 @@
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
   "isbn": "9788576006336",
+  "capa": "estante/capas/metodologia-de-pesquisa-em-sociologia.webp",
   "ano": 2024,
   "paginas": 183,
   "lombada": "estante/lombadas/metodologia-de-pesquisa-em-sociologia.webp",
   "prop": 0.063,
   "tom": "#6da492",
   "altura_foto": 19.5,
-  "capa": "estante/capas/metodologia-de-pesquisa-em-sociologia.webp",
   "prop_capa": 0.696
  },
  {
@@ -7762,13 +7762,13 @@
   "idioma": "português",
   "subarea": "Literatura alemã",
   "isbn": "9786556926803",
+  "capa": "estante/capas/kafka.webp",
   "ano": 2024,
   "paginas": 961,
   "lombada": "estante/lombadas/kafka.webp",
   "prop": 0.173,
   "tom": "#745b93",
   "altura_foto": 22.5,
-  "capa": "estante/capas/kafka.webp",
   "prop_capa": 0.691
  },
  {
@@ -7778,11 +7778,11 @@
   "editora": "Cosac Naify",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/monadologia-e-sociologia.webp",
   "lombada": "estante/lombadas/monadologia-e-sociologia.webp",
   "prop": 0.085,
   "tom": "#b6b1ac",
   "altura_foto": 18.5,
-  "capa": "estante/capas/monadologia-e-sociologia.webp",
   "prop_capa": 0.709
  },
  {
@@ -7792,13 +7792,13 @@
   "editora": "Aleph",
   "idioma": "português",
   "isbn": "9788576572039",
+  "capa": "estante/capas/eu-robo.webp",
   "ano": 2015,
   "paginas": 323,
   "lombada": "estante/lombadas/eu-robo.webp",
   "prop": 0.088,
   "tom": "#d3d4d8",
   "altura_foto": 20.5,
-  "capa": "estante/capas/eu-robo.webp",
   "prop_capa": 0.665
  },
  {
@@ -7807,11 +7807,11 @@
   "assunto": "Literatura norte-americana",
   "editora": "Penguin-Companhia",
   "idioma": "português",
+  "capa": "estante/capas/o-grande-gatsby.webp",
   "lombada": "estante/lombadas/o-grande-gatsby.webp",
   "prop": 0.072,
   "tom": "#15181c",
   "altura_foto": 20,
-  "capa": "estante/capas/o-grande-gatsby.webp",
   "prop_capa": 0.65
  },
  {
@@ -7836,13 +7836,13 @@
   "idioma": "português e inglês",
   "subarea": "Contos",
   "isbn": "9786586253399",
+  "capa": "estante/capas/short-stories-by-mario-de-andrade.webp",
   "ano": 2020,
   "paginas": 163,
   "lombada": "estante/lombadas/short-stories-by-mario-de-andrade.webp",
   "prop": 0.058,
   "tom": "#5d5f63",
   "altura_foto": 17,
-  "capa": "estante/capas/short-stories-by-mario-de-andrade.webp",
   "prop_capa": 0.582
  },
  {
@@ -7853,13 +7853,13 @@
   "idioma": "português e inglês",
   "subarea": "Contos",
   "isbn": "9786586253382",
+  "capa": "estante/capas/short-stories-by-monteiro-lobato.webp",
   "ano": 2020,
   "paginas": 141,
   "lombada": "estante/lombadas/short-stories-by-monteiro-lobato.webp",
   "prop": 0.04,
   "tom": "#4d4f50",
   "altura_foto": 17,
-  "capa": "estante/capas/short-stories-by-monteiro-lobato.webp",
   "prop_capa": 0.564
  },
  {
@@ -7881,13 +7881,13 @@
   "editora": "Penguin-Companhia",
   "idioma": "português",
   "isbn": "9788580869293",
+  "capa": "estante/capas/doze-anos-de-escravidao.webp",
   "ano": 2014,
   "paginas": 216,
   "lombada": "estante/lombadas/doze-anos-de-escravidao.webp",
   "prop": 0.065,
   "tom": "#6d6d71",
   "altura_foto": 19.5,
-  "capa": "estante/capas/doze-anos-de-escravidao.webp",
   "prop_capa": 0.652
  },
  {
@@ -7908,11 +7908,11 @@
   "assunto": "Filosofia",
   "editora": "Penguin-Companhia",
   "idioma": "português",
+  "capa": "estante/capas/utopia.webp",
   "lombada": "estante/lombadas/utopia.webp",
   "prop": 0.063,
   "tom": "#686063",
   "altura_foto": 20,
-  "capa": "estante/capas/utopia.webp",
   "prop_capa": 0.649
  },
  {
@@ -7967,13 +7967,13 @@
   "editora": "Contracorrente",
   "idioma": "português",
   "isbn": "9788569220763",
+  "capa": "estante/capas/heitor-villa-lobos.webp",
   "ano": 2021,
   "paginas": 457,
   "lombada": "estante/lombadas/heitor-villa-lobos.webp",
   "prop": 0.18,
   "tom": "#75594e",
   "altura_foto": 23.5,
-  "capa": "estante/capas/heitor-villa-lobos.webp",
   "prop_capa": 0.687
  },
  {
@@ -7983,11 +7983,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/uma-sociologia-da-viola-caipira.webp",
   "lombada": "estante/lombadas/uma-sociologia-da-viola-caipira.webp",
   "prop": 0.08,
   "tom": "#5b5053",
   "altura_foto": 23,
-  "capa": "estante/capas/uma-sociologia-da-viola-caipira.webp",
   "prop_capa": 0.696
  },
  {
@@ -8012,11 +8012,11 @@
   "editora": "Expressão Popular",
   "idioma": "português",
   "subarea": "Pensamento social",
+  "capa": "estante/capas/florestan-fernandes.webp",
   "lombada": "estante/lombadas/florestan-fernandes.webp",
   "prop": 0.048,
   "tom": "#e7e3e4",
   "altura_foto": 20,
-  "capa": "estante/capas/florestan-fernandes.webp",
   "prop_capa": 0.656
  },
  {
@@ -8040,11 +8040,11 @@
   "editora": "Cortez/Autores Associados",
   "idioma": "português",
   "subarea": "Sociologia da educação",
+  "capa": "estante/capas/a-universidade-da-comunhao-paulista.webp",
   "lombada": "estante/lombadas/a-universidade-da-comunhao-paulista.webp",
   "prop": 0.073,
   "tom": "#3c785b",
   "altura_foto": 20.5,
-  "capa": "estante/capas/a-universidade-da-comunhao-paulista.webp",
   "prop_capa": 0.667
  },
  {
@@ -8099,11 +8099,11 @@
   "editora": "Papagaio",
   "idioma": "português",
   "subarea": "Sociologia econômica",
+  "capa": "estante/capas/o-voo-da-embraer.webp",
   "lombada": "estante/lombadas/o-voo-da-embraer.webp",
   "prop": 0.05,
   "tom": "#8e9296",
   "altura_foto": 23,
-  "capa": "estante/capas/o-voo-da-embraer.webp",
   "prop_capa": 0.696
  },
  {
@@ -8113,11 +8113,11 @@
   "editora": "Papagaio",
   "idioma": "português",
   "subarea": "Sociologia econômica",
+  "capa": "estante/capas/inovar-ou-inovar.webp",
   "lombada": "estante/lombadas/inovar-ou-inovar.webp",
   "prop": 0.073,
   "tom": "#797b80",
   "altura_foto": 23.5,
-  "capa": "estante/capas/inovar-ou-inovar.webp",
   "prop_capa": 0.696
  },
  {
@@ -8127,11 +8127,11 @@
   "editora": "Contexto",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/sociologia-da-fotografia-e-da-imagem.webp",
   "lombada": "estante/lombadas/sociologia-da-fotografia-e-da-imagem.webp",
   "prop": 0.057,
   "tom": "#141316",
   "altura_foto": 25,
-  "capa": "estante/capas/sociologia-da-fotografia-e-da-imagem.webp",
   "prop_capa": 0.696
  },
  {
@@ -8142,13 +8142,13 @@
   "idioma": "português",
   "subarea": "Pensamento social",
   "isbn": "9788571661882",
+  "capa": "estante/capas/a-sociologia-enraizada-de-jose-de-souza-martins.webp",
   "ano": 2018,
   "paginas": 313,
   "lombada": "estante/lombadas/a-sociologia-enraizada-de-jose-de-souza-martins.webp",
   "prop": 0.07,
   "tom": "#c4e26e",
   "altura_foto": 27,
-  "capa": "estante/capas/a-sociologia-enraizada-de-jose-de-souza-martins.webp",
   "prop_capa": 0.688
  },
  {
@@ -8214,14 +8214,14 @@
   "editora": "Flammarion",
   "idioma": "francês",
   "subarea": "História geral",
+  "isbn": "9782081416505",
+  "capa": "estante/capas/la-mediterranee.webp",
+  "ano": 2017,
   "lombada": "estante/lombadas/la-mediterranee.webp",
   "prop": 0.105,
   "tom": "#fdd302",
   "altura_foto": 17.5,
-  "capa": "estante/capas/la-mediterranee.webp",
-  "prop_capa": 0.607,
-  "isbn": "9782081416505",
-  "ano": 2017
+  "prop_capa": 0.607
  },
  {
   "titulo": "Gestão da educação: a coordenação do trabalho coletivo na escola",
@@ -8230,11 +8230,11 @@
   "editora": "Contexto",
   "idioma": "português",
   "subarea": "Sociologia da educação",
+  "capa": "estante/capas/gestao-da-educacao.webp",
   "lombada": "estante/lombadas/gestao-da-educacao.webp",
   "prop": 0.038,
   "tom": "#84a659",
   "altura_foto": 23,
-  "capa": "estante/capas/gestao-da-educacao.webp",
   "prop_capa": 0.694
  },
  {
@@ -8244,11 +8244,11 @@
   "editora": "Points",
   "idioma": "francês",
   "subarea": "Sociologia da educação",
+  "capa": "estante/capas/tableaux-de-famille.webp",
   "lombada": "estante/lombadas/tableaux-de-famille.webp",
   "prop": 0.128,
   "tom": "#b2b4b5",
   "altura_foto": 18,
-  "capa": "estante/capas/tableaux-de-famille.webp",
   "prop_capa": 0.607
  },
  {
@@ -8258,13 +8258,13 @@
   "editora": "Editora Paz e Terra",
   "idioma": "português",
   "isbn": "9788577533503",
+  "capa": "estante/capas/o-cotidiano-e-a-historia.webp",
   "ano": 2016,
   "paginas": 154,
   "lombada": "estante/lombadas/o-cotidiano-e-a-historia.webp",
   "prop": 0.042,
   "tom": "#5d3639",
   "altura_foto": 21.5,
-  "capa": "estante/capas/o-cotidiano-e-a-historia.webp",
   "prop_capa": 0.646
  },
  {
@@ -8274,11 +8274,11 @@
   "editora": "",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/reconhecimento-redistribuicao-e-desreconhecimento.webp",
   "lombada": "estante/lombadas/reconhecimento-redistribuicao-e-desreconheciment.webp",
   "prop": 0.098,
   "tom": "#4a505b",
   "altura_foto": 21,
-  "capa": "estante/capas/reconhecimento-redistribuicao-e-desreconhecimento.webp",
   "prop_capa": 0.679
  },
  {
@@ -8288,13 +8288,13 @@
   "editora": "Todavia",
   "idioma": "português",
   "isbn": "9786556922256",
+  "capa": "estante/capas/os-orgaos-dos-sentidos.webp",
   "ano": 2022,
   "paginas": 220,
   "lombada": "estante/lombadas/os-orgaos-dos-sentidos.webp",
   "prop": 0.075,
   "tom": "#7ea793",
   "altura_foto": 20.5,
-  "capa": "estante/capas/os-orgaos-dos-sentidos.webp",
   "prop_capa": 0.653
  },
  {
@@ -8318,11 +8318,11 @@
   "assunto": "Artes",
   "editora": "Pinacoteca de São Paulo",
   "idioma": "português",
+  "capa": "estante/capas/caipiras.webp",
   "lombada": "estante/lombadas/caipiras.webp",
   "prop": 0.058,
   "tom": "#8d8163",
   "altura_foto": 26.5,
-  "capa": "estante/capas/caipiras.webp",
   "prop_capa": 0.75
  },
  {
@@ -8347,11 +8347,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/hobbes-no-concurso-de-agregacao.webp",
   "lombada": "estante/lombadas/hobbes-no-concurso-de-agregacao.webp",
   "prop": 0.03,
   "tom": "#c1c2c4",
   "altura_foto": 19.5,
-  "capa": "estante/capas/hobbes-no-concurso-de-agregacao.webp",
   "prop_capa": 0.607
  },
  {
@@ -8361,11 +8361,11 @@
   "editora": "Madras",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/montesquieu-e-rousseau.webp",
   "lombada": "estante/lombadas/montesquieu-e-rousseau.webp",
   "prop": 0.035,
   "tom": "#100f10",
   "altura_foto": 22,
-  "capa": "estante/capas/montesquieu-e-rousseau.webp",
   "prop_capa": 0.666
  },
  {
@@ -8375,11 +8375,11 @@
   "editora": "PUF",
   "idioma": "francês",
   "subarea": "Teoria social",
+  "capa": "estante/capas/les-regles-de-la-methode-sociologique.webp",
   "lombada": "estante/lombadas/les-regles-de-la-methode-sociologique.webp",
   "prop": 0.063,
   "tom": "#a35863",
   "altura_foto": 19.5,
-  "capa": "estante/capas/les-regles-de-la-methode-sociologique.webp",
   "prop_capa": 0.657
  },
  {
@@ -8390,12 +8390,12 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788546902491",
+  "capa": "estante/capas/o-suicidio.webp",
   "ano": 2019,
   "lombada": "estante/lombadas/o-suicidio.webp",
   "prop": 0.163,
   "tom": "#a07b44",
   "altura_foto": 18.5,
-  "capa": "estante/capas/o-suicidio.webp",
   "prop_capa": 0.667
  },
  {
@@ -8405,11 +8405,11 @@
   "editora": "WMF Martins Fontes",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/a-sociologia-e-as-ciencias-sociais.webp",
   "lombada": "estante/lombadas/a-sociologia-e-as-ciencias-sociais.webp",
   "prop": 0.065,
   "tom": "#8e5454",
   "altura_foto": 18.5,
-  "capa": "estante/capas/a-sociologia-e-as-ciencias-sociais.webp",
   "prop_capa": 0.677
  },
  {
@@ -8419,11 +8419,11 @@
   "editora": "Edipro",
   "idioma": "português",
   "subarea": "Sociologia da educação",
+  "capa": "estante/capas/educacao-e-sociologia.webp",
   "lombada": "estante/lombadas/educacao-e-sociologia.webp",
   "prop": 0.03,
   "tom": "#dcd9d9",
   "altura_foto": 21,
-  "capa": "estante/capas/educacao-e-sociologia.webp",
   "prop_capa": 0.666
  },
  {
@@ -8433,11 +8433,11 @@
   "editora": "Edipro",
   "idioma": "português",
   "subarea": "Teoria social",
+  "capa": "estante/capas/sociologia-e-filosofia.webp",
   "lombada": "estante/lombadas/sociologia-e-filosofia.webp",
   "prop": 0.048,
   "tom": "#a1a09c",
   "altura_foto": 21,
-  "capa": "estante/capas/sociologia-e-filosofia.webp",
   "prop_capa": 0.665
  },
  {
@@ -8447,12 +8447,12 @@
   "editora": "Edusp",
   "idioma": "português",
   "isbn": "9786557850404",
+  "capa": "estante/capas/sobre-o-totemismo.webp",
   "ano": 2021,
   "lombada": "estante/lombadas/sobre-o-totemismo.webp",
   "prop": 0.073,
   "tom": "#d5c5c5",
   "altura_foto": 21,
-  "capa": "estante/capas/sobre-o-totemismo.webp",
   "prop_capa": 0.62
  },
  {
@@ -8532,12 +8532,12 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788531416873",
+  "capa": "estante/capas/relacoes-reais-e-praticas-entre-a-psicologia-e-a-sociologia.webp",
   "ano": 2018,
   "lombada": "estante/lombadas/relacoes-reais-e-praticas-entre-a-psicologia-e-a.webp",
   "prop": 0.072,
   "tom": "#b2b6a1",
   "altura_foto": 22.5,
-  "capa": "estante/capas/relacoes-reais-e-praticas-entre-a-psicologia-e-a-sociologia.webp",
   "prop_capa": 0.617
  },
  {
@@ -8548,13 +8548,13 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9786559285532",
+  "capa": "estante/capas/o-sociologo-e-o-historiador.webp",
   "ano": 2026,
   "paginas": 128,
   "lombada": "estante/lombadas/o-sociologo-e-o-historiador.webp",
   "prop": 0.045,
   "tom": "#d6bdcf",
   "altura_foto": 20,
-  "capa": "estante/capas/o-sociologo-e-o-historiador.webp",
   "prop_capa": 0.654
  },
  {
@@ -8564,11 +8564,11 @@
   "editora": "Todavia",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
+  "capa": "estante/capas/o-discurso-e-a-cidade.webp",
   "lombada": "estante/lombadas/o-discurso-e-a-cidade.webp",
   "prop": 0.092,
   "tom": "#9b71c1",
   "altura_foto": 21,
-  "capa": "estante/capas/o-discurso-e-a-cidade.webp",
   "prop_capa": 0.656
  },
  {
@@ -8609,13 +8609,13 @@
   "idioma": "francês",
   "subarea": "Teoria social",
   "isbn": "9782707318251",
+  "capa": "estante/capas/questions-de-sociologie.webp",
   "ano": 2002,
   "paginas": 277,
   "lombada": "estante/lombadas/questions-de-sociologie.webp",
   "prop": 0.097,
   "tom": "#d1d8e9",
   "altura_foto": 19,
-  "capa": "estante/capas/questions-de-sociologie.webp",
   "prop_capa": 0.6
  },
  {
@@ -8639,14 +8639,116 @@
   "assunto": "Filosofia",
   "editora": "Verso",
   "idioma": "inglês",
+  "isbn": "9781788738538",
+  "capa": "estante/capas/minima-moralia.webp",
+  "ano": 2020,
+  "paginas": 272,
   "lombada": "estante/lombadas/minima-moralia.webp",
   "prop": 0.08,
   "tom": "#2e282a",
   "altura_foto": 19.5,
-  "capa": "estante/capas/minima-moralia.webp",
-  "prop_capa": 0.652,
-  "isbn": "9781788738538",
-  "ano": 2020,
-  "paginas": 272
+  "prop_capa": 0.652
+ },
+ {
+  "titulo": "Problemas de gênero: feminismo e subversão da identidade",
+  "autor": "Judith Butler",
+  "assunto": "Filosofia",
+  "editora": "Civilização Brasileira",
+  "idioma": "português",
+  "isbn": "9788520006115"
+ },
+ {
+  "titulo": "Visão do paraíso: os motivos edênicos no descobrimento e colonização do Brasil",
+  "autor": "Sérgio Buarque de Holanda",
+  "assunto": "História social",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Brasil"
+ },
+ {
+  "titulo": "Essencial Padre Antônio Vieira",
+  "autor": "Antônio Vieira",
+  "assunto": "Literatura europeia",
+  "editora": "Penguin-Companhia",
+  "idioma": "português",
+  "subarea": "Literatura portuguesa",
+  "isbn": "9788563560285",
+  "ano": 2011,
+  "paginas": 760
+ },
+ {
+  "titulo": "Mayombe",
+  "autor": "Pepetela",
+  "assunto": "Literatura africana",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Literatura angolana"
+ },
+ {
+  "titulo": "O signo dos quatro",
+  "autor": "Arthur Conan Doyle",
+  "assunto": "Literatura europeia",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "Um estudo em vermelho",
+  "autor": "Arthur Conan Doyle",
+  "assunto": "Literatura europeia",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "O cão dos Baskerville",
+  "autor": "Arthur Conan Doyle",
+  "assunto": "Literatura europeia",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "As aventuras de Sherlock Holmes",
+  "autor": "Arthur Conan Doyle",
+  "assunto": "Literatura europeia",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "As memórias de Sherlock Holmes",
+  "autor": "Arthur Conan Doyle",
+  "assunto": "Literatura europeia",
+  "editora": "",
+  "idioma": "português",
+  "subarea": "Literatura inglesa"
+ },
+ {
+  "titulo": "Argonautas do Pacífico ocidental",
+  "autor": "Bronisław Malinowski",
+  "assunto": "Antropologia",
+  "editora": "",
+  "idioma": "português"
+ },
+ {
+  "titulo": "O antropólogo e sua magia: trabalho de campo e texto etnográfico nas pesquisas antropológicas sobre religiões afro-brasileiras",
+  "autor": "Vagner Gonçalves da Silva",
+  "assunto": "Antropologia",
+  "editora": "Edusp",
+  "idioma": "português",
+  "isbn": "9788531405716",
+  "paginas": 200
+ },
+ {
+  "titulo": "Distribuição de renda: medidas de desigualdade, pobreza, concentração, segregação e polarização",
+  "autor": "Rodolfo Hoffmann, Diego Camargo Botassio e Josimar Gonçalves de Jesus",
+  "assunto": "Métodos",
+  "editora": "Edusp",
+  "idioma": "português",
+  "subarea": "Métodos estatísticos",
+  "isbn": "9788531417566",
+  "ano": 2019,
+  "paginas": 384
  }
 ]
