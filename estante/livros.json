@@ -1383,7 +1383,9 @@
   "altura": 22.5,
   "lombada": "estante/lombadas/a-era-das-revolucoes.webp",
   "prop": 0.152,
-  "tom": "#818388"
+  "tom": "#818388",
+  "capa": "estante/capas/a-era-das-revolucoes.webp",
+  "prop_capa": 0.674
  },
  {
   "titulo": "Utilitarismo",
@@ -2123,9 +2125,12 @@
   "idioma": "português",
   "subarea": "Literatura chilena",
   "lombada": "estante/lombadas/maniac.webp",
-  "prop": 0.103,
-  "tom": "#44b2bb",
-  "altura_foto": 20.5
+  "prop": 0.1,
+  "tom": "#01bab5",
+  "altura_foto": 20.5,
+  "capa": "estante/capas/maniac.webp",
+  "prop_capa": 0.661,
+  "isbn": "9786556925417"
  },
  {
   "titulo": "Enquanto os dentes",
@@ -2553,7 +2558,9 @@
   "lombada": "estante/lombadas/manual-de-analise-de-dados.webp",
   "prop": 0.207,
   "tom": "#2d2b2e",
-  "altura_foto": 27
+  "altura_foto": 27,
+  "capa": "estante/capas/manual-de-analise-de-dados.webp",
+  "prop_capa": 0.754
  },
  {
   "titulo": "Sociologia",
@@ -3609,7 +3616,9 @@
   "lombada": "estante/lombadas/pele-negra-mascaras-brancas.webp",
   "prop": 0.113,
   "tom": "#57585c",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/pele-negra-mascaras-brancas.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Essencial Eduardo Galeano (caixa com 5 volumes)",
@@ -3750,7 +3759,9 @@
   "lombada": "estante/lombadas/admiravel-mundo-novo.webp",
   "prop": 0.107,
   "tom": "#958073",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/admiravel-mundo-novo.webp",
+  "prop_capa": 0.671
  },
  {
   "titulo": "A morte de Ivan Ilitch",
@@ -4009,7 +4020,9 @@
   "lombada": "estante/lombadas/os-miseraveis.webp",
   "prop": 0.398,
   "tom": "#5c3733",
-  "altura_foto": 24
+  "altura_foto": 24,
+  "capa": "estante/capas/os-miseraveis.webp",
+  "prop_capa": 0.681
  },
  {
   "titulo": "O povo brasileiro",
@@ -4567,7 +4580,9 @@
   "lombada": "estante/lombadas/leviata.webp",
   "prop": 0.175,
   "tom": "#f1e3b1",
-  "altura_foto": 25
+  "altura_foto": 25,
+  "capa": "estante/capas/leviata.webp",
+  "prop_capa": 0.641
  },
  {
   "titulo": "Coronelismo, enxada e voto",
@@ -4820,7 +4835,9 @@
   "lombada": "estante/lombadas/o-conceito-de-angustia.webp",
   "prop": 0.083,
   "tom": "#24262e",
-  "altura_foto": 16.5
+  "altura_foto": 16.5,
+  "capa": "estante/capas/o-conceito-de-angustia.webp",
+  "prop_capa": 0.611
  },
  {
   "titulo": "O anticristo",
@@ -5035,7 +5052,9 @@
   "lombada": "estante/lombadas/a-teoria-comunista-do-direito.webp",
   "prop": 0.068,
   "tom": "#d3734b",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/a-teoria-comunista-do-direito.webp",
+  "prop_capa": 0.688
  },
  {
   "titulo": "Marxismo como ciência social",
@@ -5094,7 +5113,7 @@
   "altura_foto": 20.5
  },
  {
-  "titulo": "Sentido da dialética",
+  "titulo": "Sentido da dialética: Marx: lógica e política",
   "autor": "Ruy Fausto",
   "assunto": "Filosofia",
   "editora": "Editora Vozes",
@@ -5105,7 +5124,9 @@
   "lombada": "estante/lombadas/sentido-da-dialetica.webp",
   "prop": 0.093,
   "tom": "#1d1b32",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/sentido-da-dialetica.webp",
+  "prop_capa": 0.652
  },
  {
   "titulo": "Grundrisse",
@@ -6098,7 +6119,9 @@
   "lombada": "estante/lombadas/topicos-em-ontologia-analitica.webp",
   "prop": 0.063,
   "tom": "#5898c0",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/topicos-em-ontologia-analitica.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Object-Oriented Ontology",
@@ -6887,21 +6910,6 @@
   "prop": 0.082,
   "tom": "#c5b391",
   "altura_foto": 18
- },
- {
-  "titulo": "Esboço de uma sociologia do campo acadêmico",
-  "autor": "Ana Paula Hey",
-  "assunto": "Sociologia",
-  "editora": "EdUFSCar",
-  "idioma": "português",
-  "subarea": "Sociologia da educação",
-  "isbn": "9788576001157",
-  "ano": 2008,
-  "paginas": 176,
-  "lombada": "estante/lombadas/esboco-de-uma-sociologia-do-campo-academico.webp",
-  "prop": 0.037,
-  "tom": "#302a27",
-  "altura_foto": 22.5
  },
  {
   "titulo": "Teoria social contemporânea",
@@ -7983,8 +7991,8 @@
   "idioma": "francês",
   "subarea": "História geral",
   "lombada": "estante/lombadas/la-mediterranee.webp",
-  "prop": 0.108,
-  "tom": "#cdbb15",
+  "prop": 0.105,
+  "tom": "#fdd302",
   "altura_foto": 17.5,
   "capa": "estante/capas/la-mediterranee.webp",
   "prop_capa": 0.607,
