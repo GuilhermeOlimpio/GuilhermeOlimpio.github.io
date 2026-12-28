@@ -2747,7 +2747,9 @@
   "lombada": "estante/lombadas/os-intelectuais.webp",
   "prop": 0.088,
   "tom": "#d2bdb1",
-  "altura_foto": 23
+  "altura_foto": 23,
+  "capa": "estante/capas/os-intelectuais.webp",
+  "prop_capa": 0.7
  },
  {
   "titulo": "Antropologia estrutural",
@@ -4538,7 +4540,9 @@
   "subarea": "Sociologia urbana",
   "isbn": "9782080801043",
   "ano": 2004,
-  "paginas": 377
+  "paginas": 377,
+  "capa": "estante/capas/l-ecole-de-chicago.webp",
+  "prop_capa": 0.607
  },
  {
   "titulo": "Leviatã",
@@ -6335,7 +6339,9 @@
   "lombada": "estante/lombadas/teoria-dos-sistemas-na-pratica-vol-iii.webp",
   "prop": 0.062,
   "tom": "#acc367",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/teoria-dos-sistemas-na-pratica-vol-iii.webp",
+  "prop_capa": 0.742
  },
  {
   "titulo": "Sistemas sociais",
@@ -6378,7 +6384,9 @@
   "lombada": "estante/lombadas/mente-self-e-sociedade.webp",
   "prop": 0.092,
   "tom": "#d5bbaa",
-  "altura_foto": 22
+  "altura_foto": 22,
+  "capa": "estante/capas/mente-self-e-sociedade.webp",
+  "prop_capa": 0.685
  },
  {
   "titulo": "A construção significativa do mundo social",
@@ -7395,7 +7403,9 @@
   "lombada": "estante/lombadas/sociologie-des-inegalites.webp",
   "prop": 0.073,
   "tom": "#d2b79c",
-  "altura_foto": 23.5
+  "altura_foto": 23.5,
+  "capa": "estante/capas/sociologie-des-inegalites.webp",
+  "prop_capa": 0.666
  },
  {
   "titulo": "Desigualdade duradoura",
@@ -8098,7 +8108,9 @@
   "lombada": "estante/lombadas/o-suicidio.webp",
   "prop": 0.163,
   "tom": "#a07b44",
-  "altura_foto": 18.5
+  "altura_foto": 18.5,
+  "capa": "estante/capas/o-suicidio.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "A sociologia e as ciências sociais",
@@ -8234,7 +8246,9 @@
   "lombada": "estante/lombadas/relacoes-reais-e-praticas-entre-a-psicologia-e-a.webp",
   "prop": 0.072,
   "tom": "#b2b6a1",
-  "altura_foto": 22.5
+  "altura_foto": 22.5,
+  "capa": "estante/capas/relacoes-reais-e-praticas-entre-a-psicologia-e-a-sociologia.webp",
+  "prop_capa": 0.617
  },
  {
   "titulo": "O sociólogo e o historiador",
@@ -8249,7 +8263,9 @@
   "lombada": "estante/lombadas/o-sociologo-e-o-historiador.webp",
   "prop": 0.045,
   "tom": "#d6bdcf",
-  "altura_foto": 20
+  "altura_foto": 20,
+  "capa": "estante/capas/o-sociologo-e-o-historiador.webp",
+  "prop_capa": 0.654
  },
  {
   "titulo": "O discurso e a cidade",
@@ -8308,7 +8324,9 @@
   "lombada": "estante/lombadas/questions-de-sociologie.webp",
   "prop": 0.097,
   "tom": "#d1d8e9",
-  "altura_foto": 19
+  "altura_foto": 19,
+  "capa": "estante/capas/questions-de-sociologie.webp",
+  "prop_capa": 0.6
  },
  {
   "titulo": "Esquisse pour une auto-analyse",
