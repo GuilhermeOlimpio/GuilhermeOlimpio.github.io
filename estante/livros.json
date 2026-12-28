@@ -100,7 +100,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788571393639",
-  "ano": 2001
+  "ano": 2001,
+  "lombada": "estante/lombadas/em-defesa-da-sociologia.webp",
+  "prop": 0.087,
+  "tom": "#bcab8d",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Política, sociologia e teoria social: encontros com o pensamento social clássico e contemporâneo",
@@ -112,7 +116,11 @@
   "isbn": "9788571391772",
   "capa": "https://editoraunesp.com.br/catalogo/9788571391772,politica-sociologia-e-teoria/capa",
   "ano": 1998,
-  "paginas": 336
+  "paginas": 336,
+  "lombada": "estante/lombadas/politica-sociologia-e-teoria-social.webp",
+  "prop": 0.088,
+  "tom": "#4a454e",
+  "altura_foto": 21
  },
  {
   "titulo": "Conceitos essenciais da sociologia",
@@ -121,7 +129,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788539306206"
+  "isbn": "9788539306206",
+  "lombada": "estante/lombadas/conceitos-essenciais-da-sociologia.webp",
+  "prop": 0.093,
+  "tom": "#39342f",
+  "altura_foto": 21
  },
  {
   "titulo": "Teoria social: vinte lições introdutórias",
@@ -132,7 +144,10 @@
   "subarea": "Teoria social",
   "isbn": "9788532653901",
   "paginas": 656,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/teoria-social.webp",
+  "prop": 0.14,
+  "tom": "#ccbd6b"
  },
  {
   "titulo": "Teoria social contemporânea",
@@ -144,7 +159,10 @@
   "isbn": "9786556522425",
   "ano": 2023,
   "paginas": 300,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/teoria-social-contemporanea.webp",
+  "prop": 0.082,
+  "tom": "#dd6f57"
  },
  {
   "titulo": "Problemas centrais em teoria social: ação, estrutura e contradição na análise sociológica",
@@ -155,7 +173,10 @@
   "subarea": "Teoria social",
   "isbn": "9788532657688",
   "paginas": 264,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/problemas-centrais-em-teoria-social.webp",
+  "prop": 0.06,
+  "tom": "#656262"
  },
  {
   "titulo": "Teoria social realista: um diálogo franco-britânico",
@@ -165,7 +186,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788570418098",
-  "paginas": 365
+  "paginas": 365,
+  "lombada": "estante/lombadas/teoria-social-realista.webp",
+  "prop": 0.102,
+  "tom": "#b6a96f",
+  "altura_foto": 22
  },
  {
   "titulo": "Teoria social, verdade e transformação: ensaios de crítica ontológica",
@@ -177,7 +202,10 @@
   "isbn": "9786557173190",
   "ano": 2023,
   "paginas": 235,
-  "altura": 16
+  "altura": 16,
+  "lombada": "estante/lombadas/teoria-social-verdade-e-transformacao.webp",
+  "prop": 0.053,
+  "tom": "#9783ab"
  },
  {
   "titulo": "Teoria sociológica contemporânea: autores e perspectivas",
@@ -189,7 +217,10 @@
   "isbn": "9786557135099",
   "ano": 2022,
   "paginas": 573,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/teoria-sociologica-contemporanea.webp",
+  "prop": 0.102,
+  "tom": "#8fadc5"
  },
  {
   "titulo": "Existe teoria social no Brasil? conceitos e debates contemporâneos",
@@ -202,7 +233,10 @@
   "capa": "https://editoratelha.com.br/wp-content/uploads/2024/10/capa-site-894x1280-cienciassociais-16x23-372p-8500.png",
   "ano": 2024,
   "paginas": 372,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/existe-teoria-social-no-brasil-conceitos-e-debat.webp",
+  "prop": 0.1,
+  "tom": "#51535b"
  },
  {
   "titulo": "A sociedade dos indivíduos",
@@ -214,7 +248,10 @@
   "isbn": "9788571102781",
   "ano": 1994,
   "paginas": 204,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/a-sociedade-dos-individuos.webp",
+  "prop": 0.045,
+  "tom": "#131113"
  },
  {
   "titulo": "Os estabelecidos e os outsiders: sociologia das relações de poder a partir de uma pequena comunidade",
@@ -226,7 +263,10 @@
   "isbn": "9788571105478",
   "ano": 2000,
   "paginas": 228,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/os-estabelecidos-e-os-outsiders.webp",
+  "prop": 0.052,
+  "tom": "#5c2a2f"
  },
  {
   "titulo": "Trajetórias das desigualdades: como o Brasil mudou nos últimos cinquenta anos",
@@ -238,7 +278,10 @@
   "isbn": "9788539305667",
   "ano": 2015,
   "paginas": 489,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/trajetorias-das-desigualdades.webp",
+  "prop": 0.108,
+  "tom": "#cbcac7"
  },
  {
   "titulo": "Microcosmos: teoria dos campos",
@@ -250,7 +293,10 @@
   "isbn": "9786557852170",
   "ano": 2025,
   "paginas": 640,
-  "altura": 25
+  "altura": 25,
+  "lombada": "estante/lombadas/microcosmos.webp",
+  "prop": 0.123,
+  "tom": "#46ad7d"
  },
  {
   "titulo": "A reprodução: elementos para uma teoria do sistema de ensino",
@@ -261,7 +307,10 @@
   "subarea": "Estratificação social",
   "isbn": "9788532636515",
   "paginas": 280,
-  "altura": 19
+  "altura": 19,
+  "lombada": "estante/lombadas/a-reproducao.webp",
+  "prop": 0.082,
+  "tom": "#e6b084"
  },
  {
   "titulo": "O poder simbólico",
@@ -273,7 +322,10 @@
   "isbn": "9789724416663",
   "ano": 2011,
   "paginas": 460,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/o-poder-simbolico.webp",
+  "prop": 0.127,
+  "tom": "#cbb8aa"
  },
  {
   "titulo": "A miséria do mundo",
@@ -285,7 +337,10 @@
   "isbn": "9788532618184",
   "ano": 2001,
   "paginas": 752,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/a-miseria-do-mundo.webp",
+  "prop": 0.162,
+  "tom": "#3d3c3d"
  },
  {
   "titulo": "A dominação masculina",
@@ -297,7 +352,10 @@
   "isbn": "9788528607055",
   "ano": 2012,
   "paginas": 208,
-  "altura": 20.5
+  "altura": 20.5,
+  "lombada": "estante/lombadas/a-dominacao-masculina.webp",
+  "prop": 0.058,
+  "tom": "#63a4b0"
  },
  {
   "titulo": "A distinção: crítica social do julgamento",
@@ -308,7 +366,10 @@
   "subarea": "Estratificação social",
   "isbn": "9788580490121",
   "paginas": 560,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/a-distincao.webp",
+  "prop": 0.14,
+  "tom": "#3b4145"
  },
  {
   "titulo": "O senso prático",
@@ -319,7 +380,10 @@
   "subarea": "Teoria social",
   "isbn": "9788532639288",
   "paginas": 472,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/o-senso-pratico.webp",
+  "prop": 0.11,
+  "tom": "#487d50"
  },
  {
   "titulo": "Escritos de educação",
@@ -331,7 +395,10 @@
   "isbn": "9786557138830",
   "ano": 2023,
   "paginas": 344,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/escritos-de-educacao.webp",
+  "prop": 0.105,
+  "tom": "#6e7d8f"
  },
  {
   "titulo": "A economia das trocas simbólicas",
@@ -343,7 +410,10 @@
   "isbn": "9788527301404",
   "ano": 2005,
   "paginas": 337,
-  "altura": 22.5
+  "altura": 22.5,
+  "lombada": "estante/lombadas/a-economia-das-trocas-simbolicas.webp",
+  "prop": 0.102,
+  "tom": "#d1d5ce"
  },
  {
   "titulo": "Theory of Society, Volume 2",
@@ -354,7 +424,11 @@
   "subarea": "Teoria social",
   "isbn": "9780804771603",
   "ano": 2013,
-  "paginas": 472
+  "paginas": 472,
+  "lombada": "estante/lombadas/theory-of-society-volume-2.webp",
+  "prop": 0.127,
+  "tom": "#e3e1e1",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Mozart: sociologia de um gênio",
@@ -366,7 +440,10 @@
   "isbn": "9788571103023",
   "ano": 1995,
   "paginas": 152,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/mozart.webp",
+  "prop": 0.052,
+  "tom": "#6d2f2b"
  },
  {
   "titulo": "Flores, votos e balas: o movimento abolicionista brasileiro (1868-88)",
@@ -378,7 +455,10 @@
   "isbn": "9788535926613",
   "ano": 2015,
   "paginas": 536,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/flores-votos-e-balas.webp",
+  "prop": 0.142,
+  "tom": "#98483d"
  },
  {
   "titulo": "Ô da rua! O transeunte e o advento da modernidade em São Paulo",
@@ -390,7 +470,10 @@
   "isbn": "9788531412806",
   "ano": 2011,
   "paginas": 631,
-  "altura": 23.6
+  "altura": 23.6,
+  "lombada": "estante/lombadas/o-da-rua-o-transeunte-e-o-advento-da-modernidade.webp",
+  "prop": 0.152,
+  "tom": "#d9d8da"
  },
  {
   "titulo": "O tempo das ruas na São Paulo de fins do Império",
@@ -402,7 +485,10 @@
   "isbn": "9788531408373",
   "ano": 2005,
   "paginas": 271,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/o-tempo-das-ruas-na-sao-paulo-de-fins-do-imperio.webp",
+  "prop": 0.073,
+  "tom": "#898465"
  },
  {
   "titulo": "O mago, o santo e a esfinge",
@@ -414,7 +500,10 @@
   "isbn": "9786556925707",
   "ano": 2024,
   "paginas": 320,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/o-mago-o-santo-e-a-esfinge.webp",
+  "prop": 0.072,
+  "tom": "#a92733"
  },
  {
   "titulo": "O naturalismo metodológico de Émile Durkheim",
@@ -425,7 +514,11 @@
   "subarea": "Teoria social",
   "isbn": "9788598292229",
   "ano": 2006,
-  "paginas": 263
+  "paginas": 263,
+  "lombada": "estante/lombadas/o-naturalismo-metodologico-de-emile-durkheim.webp",
+  "prop": 0.073,
+  "tom": "#788698",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Introdução à sociologia",
@@ -437,7 +530,10 @@
   "isbn": "9788571398634",
   "ano": 2008,
   "paginas": 360,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/introducao-a-sociologia.webp",
+  "prop": 0.093,
+  "tom": "#303a5d"
  },
  {
   "titulo": "Intelectuais à brasileira",
@@ -449,7 +545,10 @@
   "isbn": "9788535901139",
   "ano": 2001,
   "paginas": 435,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/intelectuais-a-brasileira.webp",
+  "prop": 0.108,
+  "tom": "#405c86"
  },
  {
   "titulo": "Homens livres na ordem escravocrata",
@@ -461,7 +560,10 @@
   "isbn": "9788571391581",
   "ano": 1997,
   "paginas": 254,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/homens-livres-na-ordem-escravocrata.webp",
+  "prop": 0.068,
+  "tom": "#c3b9b4"
  },
  {
   "titulo": "Sociologia geral, vol. 1: Lutas de classificação. Curso no Collège de France (1981-1982)",
@@ -473,7 +575,10 @@
   "isbn": "9786557130513",
   "ano": 2021,
   "paginas": 196,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/sociologia-geral-vol-1.webp",
+  "prop": 0.045,
+  "tom": "#1c2022"
  },
  {
   "titulo": "Sociologia geral, vol. 2: Habitus e campo. Curso no Collège de France (1982-1983)",
@@ -485,7 +590,10 @@
   "isbn": "9786557131152",
   "ano": 2021,
   "paginas": 496,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/sociologia-geral-vol-2.webp",
+  "prop": 0.107,
+  "tom": "#17191d"
  },
  {
   "titulo": "Sociologia geral, vol. 3: As formas do capital. Curso no Collège de France (1983-1984)",
@@ -497,7 +605,10 @@
   "isbn": "9786557137000",
   "ano": 2023,
   "paginas": 496,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/sociologia-geral-vol-3.webp",
+  "prop": 0.097,
+  "tom": "#14171b"
  },
  {
   "titulo": "Sociologia geral, vol. 4: Princípios de visão. Curso no Collège de France (1984-1985)",
@@ -509,7 +620,10 @@
   "isbn": "9786557139349",
   "ano": 2023,
   "paginas": 408,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/sociologia-geral-vol-4.webp",
+  "prop": 0.077,
+  "tom": "#35383c"
  },
  {
   "titulo": "Sociologia geral, vol. 5: Política e sociologia. Curso no Collège de France (1985-1986)",
@@ -521,7 +635,10 @@
   "isbn": "9788532670458",
   "ano": 2025,
   "paginas": 352,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/sociologia-geral-vol-5.webp",
+  "prop": 0.073,
+  "tom": "#46484d"
  },
  {
   "titulo": "Antropologia econômica: curso no Collège de France (1992-1993)",
@@ -533,7 +650,10 @@
   "isbn": "9788532675934",
   "ano": 2026,
   "paginas": 288,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/antropologia-economica.webp",
+  "prop": 0.062,
+  "tom": "#edeed8"
  },
  {
   "titulo": "Conflitos: fotografia e violência política no Brasil, 1889-1964",
@@ -545,7 +665,10 @@
   "isbn": "9788583460442",
   "ano": 2017,
   "paginas": 427,
-  "altura": 27.2
+  "altura": 27.2,
+  "lombada": "estante/lombadas/conflitos.webp",
+  "prop": 0.105,
+  "tom": "#625d5f"
  },
  {
   "titulo": "Egocentric Network Analysis: Foundations, Methods, and Models",
@@ -556,7 +679,11 @@
   "subarea": "Análise de redes",
   "isbn": "9781107131439",
   "ano": 2018,
-  "paginas": 366
+  "paginas": 366,
+  "lombada": "estante/lombadas/egocentric-network-analysis.webp",
+  "prop": 0.1,
+  "tom": "#272225",
+  "altura_foto": 23
  },
  {
   "titulo": "Sociologia sistemática",
@@ -1312,7 +1439,10 @@
   "capa": "https://livrariadavila.vteximg.com.br/arquivos/ids/7733350/9786556235387.jpg",
   "ano": 2025,
   "paginas": 329,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/expansao-educacional-desigualdades-e-estratifica.webp",
+  "prop": 0.085,
+  "tom": "#464158"
  },
  {
   "titulo": "Psicologia das massas e análise do eu",
@@ -1482,7 +1612,10 @@
   "isbn": "9788575115275",
   "ano": 2022,
   "paginas": 616,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/anjos-de-fuzil.webp",
+  "prop": 0.192,
+  "tom": "#c18f75"
  },
  {
   "titulo": "Acertar as contas: aprimorando a teoria e a pesquisa social",
@@ -1493,7 +1626,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9788571083950",
   "ano": 2015,
-  "paginas": 272
+  "paginas": 272,
+  "lombada": "estante/lombadas/acertar-as-contas.webp",
+  "prop": 0.068,
+  "tom": "#e7e7e9",
+  "altura_foto": 24.5
  },
  {
   "titulo": "Social Inquiry and Bayesian Inference: Rethinking Qualitative Research",
@@ -1503,7 +1640,11 @@
   "idioma": "inglês",
   "subarea": "Desenho de pesquisa",
   "isbn": "9781108433358",
-  "ano": 2022
+  "ano": 2022,
+  "lombada": "estante/lombadas/social-inquiry-and-bayesian-inference.webp",
+  "prop": 0.163,
+  "tom": "#905666",
+  "altura_foto": 23
  },
  {
   "titulo": "Guia para a pesquisa de campo",
@@ -1515,7 +1656,10 @@
   "isbn": "9788532635730",
   "ano": 2007,
   "paginas": 240,
-  "altura": 24
+  "altura": 24,
+  "lombada": "estante/lombadas/guia-para-a-pesquisa-de-campo.webp",
+  "prop": 0.048,
+  "tom": "#344074"
  },
  {
   "titulo": "Manual de metodologia quantitativa para as ciências sociais",
@@ -1527,7 +1671,10 @@
   "isbn": "9786557134108",
   "ano": 2022,
   "paginas": 578,
-  "altura": 24
+  "altura": 24,
+  "lombada": "estante/lombadas/manual-de-metodologia-quantitativa-para-as-cienc.webp",
+  "prop": 0.132,
+  "tom": "#5a6882"
  },
  {
   "titulo": "Introdução aos métodos qualitativos: comparação histórica, QCA e process tracing",
@@ -1539,7 +1686,10 @@
   "isbn": "9786557851418",
   "ano": 2023,
   "paginas": 152,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/introducao-aos-metodos-qualitativos.webp",
+  "prop": 0.05,
+  "tom": "#ecece9"
  },
  {
   "titulo": "Living in Networks: The Dynamics of Social Relations",
@@ -1550,7 +1700,11 @@
   "subarea": "Análise de redes",
   "isbn": "9781108841436",
   "ano": 2020,
-  "paginas": 225
+  "paginas": 225,
+  "lombada": "estante/lombadas/living-in-networks.webp",
+  "prop": 0.097,
+  "tom": "#7c878d",
+  "altura_foto": 23
  },
  {
   "titulo": "Inferential Network Analysis",
@@ -1560,7 +1714,11 @@
   "idioma": "inglês",
   "subarea": "Análise de redes",
   "isbn": "9781316610855",
-  "ano": 2020
+  "ano": 2020,
+  "lombada": "estante/lombadas/inferential-network-analysis.webp",
+  "prop": 0.078,
+  "tom": "#8f7593",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Network Analysis: Integrating Social Network Theory, Method, and Application with R",
@@ -1570,7 +1728,11 @@
   "idioma": "inglês",
   "subarea": "Análise de redes",
   "isbn": "9781107611900",
-  "ano": 2023
+  "ano": 2023,
+  "lombada": "estante/lombadas/network-analysis.webp",
+  "prop": 0.123,
+  "tom": "#75787a",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A montanha mágica",
@@ -1582,7 +1744,10 @@
   "isbn": "9788535928204",
   "ano": 2016,
   "paginas": 856,
-  "altura": 23.6
+  "altura": 23.6,
+  "lombada": "estante/lombadas/a-montanha-magica.webp",
+  "prop": 0.22,
+  "tom": "#d9d8d7"
  },
  {
   "titulo": "Contos",
@@ -1594,7 +1759,10 @@
   "isbn": "9788535934052",
   "ano": 2020,
   "paginas": 432,
-  "altura": 23.5
+  "altura": 23.5,
+  "lombada": "estante/lombadas/contos.webp",
+  "prop": 0.122,
+  "tom": "#ebe9e7"
  },
  {
   "titulo": "Os Buddenbrook: decadência de uma família",
@@ -1606,7 +1774,10 @@
   "isbn": "9788535926910",
   "ano": 2016,
   "paginas": 712,
-  "altura": 23.4
+  "altura": 23.4,
+  "lombada": "estante/lombadas/os-buddenbrook.webp",
+  "prop": 0.173,
+  "tom": "#c9c9cc"
  },
  {
   "titulo": "Vidas secas",
@@ -1618,7 +1789,10 @@
   "isbn": "9786556925790",
   "ano": 2024,
   "paginas": 192,
-  "altura": 20.8
+  "altura": 20.8,
+  "lombada": "estante/lombadas/vidas-secas.webp",
+  "prop": 0.06,
+  "tom": "#64a68d"
  },
  {
   "titulo": "Dom Casmurro et les yeux de ressac",
@@ -1629,7 +1803,11 @@
   "subarea": "Romance",
   "isbn": "9782864244127",
   "ano": 2002,
-  "paginas": 334
+  "paginas": 334,
+  "lombada": "estante/lombadas/dom-casmurro-et-les-yeux-de-ressac.webp",
+  "prop": 0.118,
+  "tom": "#bac7d2",
+  "altura_foto": 18.5
  },
  {
   "titulo": "50 contos de Machado de Assis",
@@ -1641,7 +1819,10 @@
   "isbn": "9788535910391",
   "ano": 2007,
   "paginas": 496,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/50-contos-de-machado-de-assis.webp",
+  "prop": 0.108,
+  "tom": "#817c7b"
  },
  {
   "titulo": "Sociologie de Marseille",
@@ -1652,7 +1833,11 @@
   "subarea": "Sociologia urbana",
   "isbn": "9782707174321",
   "ano": 2015,
-  "paginas": 121
+  "paginas": 121,
+  "lombada": "estante/lombadas/sociologie-de-marseille.webp",
+  "prop": 0.08,
+  "tom": "#c2c0bd",
+  "altura_foto": 19
  },
  {
   "titulo": "Vagamundo",
@@ -1664,7 +1849,10 @@
   "isbn": "9786556664224",
   "ano": 2023,
   "paginas": 160,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/vagamundo.webp",
+  "prop": 0.06,
+  "tom": "#bebf2d"
  },
  {
   "titulo": "Economia e sociedade, vol. 1",
@@ -1674,7 +1862,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788523003142",
-  "paginas": 422
+  "paginas": 422,
+  "lombada": "estante/lombadas/economia-e-sociedade-vol-1.webp",
+  "prop": 0.118,
+  "tom": "#181540",
+  "altura_foto": 26
  },
  {
   "titulo": "Economia e sociedade, vol. 2",
@@ -1684,7 +1876,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788523003906",
-  "paginas": 580
+  "paginas": 580,
+  "lombada": "estante/lombadas/economia-e-sociedade-vol-2.webp",
+  "prop": 0.12,
+  "tom": "#161d64",
+  "altura_foto": 26
  },
  {
   "titulo": "Sociologia da música: os fundamentos racionais e sociológicos da música",
@@ -1696,7 +1892,10 @@
   "isbn": "9786557852873",
   "ano": 2026,
   "paginas": 144,
-  "altura": 25.5
+  "altura": 25.5,
+  "lombada": "estante/lombadas/sociologia-da-musica.webp",
+  "prop": 0.032,
+  "tom": "#502324"
  },
  {
   "titulo": "A ética protestante e o “espírito” do capitalismo",
@@ -1708,7 +1907,10 @@
   "isbn": "9788535904703",
   "ano": 2004,
   "paginas": 336,
-  "altura": 21
+  "altura": 21,
+  "lombada": "estante/lombadas/a-etica-protestante-e-o-espirito-do-capitalismo.webp",
+  "prop": 0.098,
+  "tom": "#516c62"
  },
  {
   "titulo": "Metodologia das ciências sociais",
@@ -1719,7 +1921,10 @@
   "subarea": "Teoria social",
   "isbn": "9788524923005",
   "paginas": 688,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/metodologia-das-ciencias-sociais.webp",
+  "prop": 0.142,
+  "tom": "#1f2536"
  },
  {
   "titulo": "Moderna pelo avesso: fotografia e cidade, Brasil, 1890-1930",
@@ -1730,7 +1935,10 @@
   "isbn": "9786588251119",
   "ano": 2022,
   "paginas": 216,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/moderna-pelo-avesso.webp",
+  "prop": 0.085,
+  "tom": "#b3b6bf"
  },
  {
   "titulo": "Cultura homeopática: uma investigação sobre a comunicação do desconhecimento",
@@ -1742,7 +1950,10 @@
   "isbn": "9786557112618",
   "ano": 2024,
   "paginas": 392,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/cultura-homeopatica.webp",
+  "prop": 0.11,
+  "tom": "#b9c0b7"
  },
  {
   "titulo": "Aceleração",
@@ -1751,7 +1962,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788539307814"
+  "isbn": "9788539307814",
+  "lombada": "estante/lombadas/aceleracao.webp",
+  "prop": 0.185,
+  "tom": "#2b3b56",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Alienação e aceleração",
@@ -1760,7 +1975,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9786557135761"
+  "isbn": "9786557135761",
+  "lombada": "estante/lombadas/alienacao-e-aceleracao.webp",
+  "prop": 0.043,
+  "tom": "#212125",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Dialética do esclarecimento",
@@ -1769,7 +1988,11 @@
   "editora": "Zahar",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788571104143"
+  "isbn": "9788571104143",
+  "lombada": "estante/lombadas/dialetica-do-esclarecimento.webp",
+  "prop": 0.052,
+  "tom": "#577381",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Introdução à dialética",
@@ -1778,7 +2001,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9786557111345"
+  "isbn": "9786557111345",
+  "lombada": "estante/lombadas/introducao-a-dialetica.webp",
+  "prop": 0.137,
+  "tom": "#3d4252",
+  "altura_foto": 21
  },
  {
   "titulo": "Teoria da ação comunicativa – Volume 1",
@@ -1787,7 +2014,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9786557111161"
+  "isbn": "9786557111161",
+  "lombada": "estante/lombadas/teoria-da-acao-comunicativa-volume-1.webp",
+  "prop": 0.137,
+  "tom": "#a9a8b2",
+  "altura_foto": 23
  },
  {
   "titulo": "Teoria da ação comunicativa – Volume 2",
@@ -1796,7 +2027,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9786557111178"
+  "isbn": "9786557111178",
+  "lombada": "estante/lombadas/teoria-da-acao-comunicativa-volume-2.webp",
+  "prop": 0.16,
+  "tom": "#a09da7",
+  "altura_foto": 23
  },
  {
   "titulo": "The Structure of Social Action, vol. 2",
@@ -1805,7 +2040,11 @@
   "editora": "Free Press",
   "idioma": "inglês",
   "subarea": "Teoria social",
-  "isbn": "9780029242506"
+  "isbn": "9780029242506",
+  "lombada": "estante/lombadas/the-structure-of-social-action-vol-2.webp",
+  "prop": 0.093,
+  "tom": "#1f1d1b",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Twenty Lectures: Sociological Theory Since World War II",
@@ -1814,7 +2053,11 @@
   "editora": "Columbia University Press",
   "idioma": "inglês",
   "subarea": "Teoria social",
-  "isbn": "9780231062114"
+  "isbn": "9780231062114",
+  "lombada": "estante/lombadas/twenty-lectures.webp",
+  "prop": 0.108,
+  "tom": "#3b918c",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A morte de Vivek Oji",
@@ -1822,7 +2065,11 @@
   "assunto": "Literatura africana",
   "editora": "Todavia",
   "idioma": "português",
-  "isbn": "9786556923178"
+  "isbn": "9786556923178",
+  "lombada": "estante/lombadas/a-morte-de-vivek-oji.webp",
+  "prop": 0.067,
+  "tom": "#b17c41",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Clara da luz do mar",
@@ -1830,7 +2077,11 @@
   "assunto": "Literatura caribenha",
   "editora": "Todavia",
   "idioma": "português",
-  "isbn": "9786556922041"
+  "isbn": "9786556922041",
+  "lombada": "estante/lombadas/clara-da-luz-do-mar.webp",
+  "prop": 0.073,
+  "tom": "#84bce5",
+  "altura_foto": 21
  },
  {
   "titulo": "O crime do bom nazista",
@@ -1839,7 +2090,11 @@
   "editora": "Todavia",
   "idioma": "português",
   "subarea": "Romance",
-  "isbn": "9786556924083"
+  "isbn": "9786556924083",
+  "lombada": "estante/lombadas/o-crime-do-bom-nazista.webp",
+  "prop": 0.057,
+  "tom": "#686454",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Quando deixamos de entender o mundo",
@@ -1848,7 +2103,11 @@
   "editora": "Todavia",
   "idioma": "português",
   "subarea": "Literatura chilena",
-  "isbn": "9786556922492"
+  "isbn": "9786556922492",
+  "lombada": "estante/lombadas/quando-deixamos-de-entender-o-mundo.webp",
+  "prop": 0.045,
+  "tom": "#192435",
+  "altura_foto": 23
  },
  {
   "titulo": "MANIAC",
@@ -1856,7 +2115,11 @@
   "assunto": "Literatura latino-americana",
   "editora": "Todavia",
   "idioma": "português",
-  "subarea": "Literatura chilena"
+  "subarea": "Literatura chilena",
+  "lombada": "estante/lombadas/maniac.webp",
+  "prop": 0.103,
+  "tom": "#44b2bb",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Enquanto os dentes",
@@ -1865,7 +2128,11 @@
   "editora": "Todavia",
   "idioma": "português",
   "subarea": "Romance",
-  "isbn": "9788593828300"
+  "isbn": "9788593828300",
+  "lombada": "estante/lombadas/enquanto-os-dentes.webp",
+  "prop": 0.043,
+  "tom": "#5b4f53",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Laços",
@@ -1874,7 +2141,11 @@
   "editora": "Todavia",
   "idioma": "português",
   "subarea": "Literatura italiana",
-  "isbn": "9788593828089"
+  "isbn": "9788593828089",
+  "lombada": "estante/lombadas/lacos.webp",
+  "prop": 0.05,
+  "tom": "#69464f",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Últimos contos (1898-1903)",
@@ -1883,7 +2154,11 @@
   "editora": "Todavia",
   "idioma": "português",
   "subarea": "Literatura russa",
-  "isbn": "9786556924557"
+  "isbn": "9786556924557",
+  "lombada": "estante/lombadas/ultimos-contos.webp",
+  "prop": 0.095,
+  "tom": "#ccbdb0",
+  "altura_foto": 21
  },
  {
   "titulo": "Os transparentes",
@@ -1892,7 +2167,11 @@
   "editora": "Companhia das Letras",
   "idioma": "português",
   "subarea": "Literatura angolana",
-  "isbn": "9788535922820"
+  "isbn": "9788535922820",
+  "lombada": "estante/lombadas/os-transparentes.webp",
+  "prop": 0.113,
+  "tom": "#deddd9",
+  "altura_foto": 20
  },
  {
   "titulo": "A revolução dos bichos",
@@ -1901,7 +2180,11 @@
   "editora": "Companhia das Letras",
   "idioma": "português",
   "subarea": "Literatura inglesa",
-  "isbn": "9788535909555"
+  "isbn": "9788535909555",
+  "lombada": "estante/lombadas/a-revolucao-dos-bichos.webp",
+  "prop": 0.062,
+  "tom": "#f8ed8a",
+  "altura_foto": 21.5
  },
  {
   "titulo": "O afrouxa-membros",
@@ -1910,7 +2193,11 @@
   "editora": "Patuá",
   "idioma": "português",
   "subarea": "Romance",
-  "isbn": "9786528105052"
+  "isbn": "9786528105052",
+  "lombada": "estante/lombadas/o-afrouxa-membros.webp",
+  "prop": 0.065,
+  "tom": "#3c386d",
+  "altura_foto": 24
  },
  {
   "titulo": "Fossil Capital",
@@ -1919,7 +2206,11 @@
   "editora": "Verso",
   "idioma": "inglês",
   "subarea": "Modernidade",
-  "isbn": "9781784781293"
+  "isbn": "9781784781293",
+  "lombada": "estante/lombadas/fossil-capital.webp",
+  "prop": 0.133,
+  "tom": "#c76869",
+  "altura_foto": 24
  },
  {
   "titulo": "Blood, Powder, and Residue",
@@ -1928,7 +2219,11 @@
   "editora": "Princeton University Press",
   "idioma": "inglês",
   "subarea": "Sociologia das organizações",
-  "isbn": "9780691183589"
+  "isbn": "9780691183589",
+  "lombada": "estante/lombadas/blood-powder-and-residue.webp",
+  "prop": 0.105,
+  "tom": "#daa2a6",
+  "altura_foto": 25.5
  },
  {
   "titulo": "Networked",
@@ -1937,7 +2232,11 @@
   "editora": "MIT Press",
   "idioma": "inglês",
   "subarea": "Teoria social",
-  "isbn": "9780262526166"
+  "isbn": "9780262526166",
+  "lombada": "estante/lombadas/networked.webp",
+  "prop": 0.118,
+  "tom": "#3a539a",
+  "altura_foto": 25.5
  },
  {
   "titulo": "Strangers in Their Own Land",
@@ -1946,7 +2245,11 @@
   "editora": "The New Press",
   "idioma": "inglês",
   "subarea": "Sociologia política",
-  "isbn": "9781620973493"
+  "isbn": "9781620973493",
+  "lombada": "estante/lombadas/strangers-in-their-own-land.webp",
+  "prop": 0.147,
+  "tom": "#cfd2d3",
+  "altura_foto": 23
  },
  {
   "titulo": "Análise de classe: abordagens",
@@ -1955,7 +2258,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Estratificação social",
-  "isbn": "9788532651358"
+  "isbn": "9788532651358",
+  "lombada": "estante/lombadas/analise-de-classe.webp",
+  "prop": 0.053,
+  "tom": "#ad6c60",
+  "altura_foto": 24.5
  },
  {
   "titulo": "História da vida privada 1: do Império Romano ao ano mil",
@@ -1964,7 +2271,11 @@
   "editora": "Companhia de Bolso",
   "idioma": "português",
   "subarea": "Antiguidade",
-  "isbn": "9788535913781"
+  "isbn": "9788535913781",
+  "lombada": "estante/lombadas/historia-da-vida-privada-1.webp",
+  "prop": 0.167,
+  "tom": "#b7b9be",
+  "altura_foto": 17
  },
  {
   "titulo": "História da vida privada 2: da Europa feudal à Renascença",
@@ -1972,7 +2283,11 @@
   "assunto": "História social",
   "editora": "Companhia de Bolso",
   "idioma": "português",
-  "subarea": "Medievo"
+  "subarea": "Medievo",
+  "lombada": "estante/lombadas/historia-da-vida-privada-2.webp",
+  "prop": 0.188,
+  "tom": "#bcbfc5",
+  "altura_foto": 17.5
  },
  {
   "titulo": "História da vida privada 3: da Renascença ao Século das Luzes",
@@ -1981,7 +2296,11 @@
   "editora": "Companhia de Bolso",
   "idioma": "português",
   "subarea": "Medievo",
-  "isbn": "9788535914351"
+  "isbn": "9788535914351",
+  "lombada": "estante/lombadas/historia-da-vida-privada-3.webp",
+  "prop": 0.17,
+  "tom": "#c2c4ca",
+  "altura_foto": 17.5
  },
  {
   "titulo": "História social e econômica da Idade Média",
@@ -1989,7 +2308,11 @@
   "assunto": "História econômica",
   "editora": "Zahar",
   "idioma": "português",
-  "subarea": "Medievo"
+  "subarea": "Medievo",
+  "lombada": "estante/lombadas/historia-social-e-economica-da-idade-media.webp",
+  "prop": 0.082,
+  "tom": "#c7beb3",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Passagens da Antiguidade ao feudalismo",
@@ -1998,7 +2321,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Antiguidade",
-  "isbn": "9788539306213"
+  "isbn": "9788539306213",
+  "lombada": "estante/lombadas/passagens-da-antiguidade-ao-feudalismo.webp",
+  "prop": 0.1,
+  "tom": "#3e527d",
+  "altura_foto": 23
  },
  {
   "titulo": "As origens sociais da ditadura e da democracia",
@@ -2006,7 +2333,11 @@
   "assunto": "Sociologia",
   "editora": "Edições 70",
   "idioma": "português",
-  "subarea": "Sociologia política"
+  "subarea": "Sociologia política",
+  "lombada": "estante/lombadas/as-origens-sociais-da-ditadura-e-da-democracia.webp",
+  "prop": 0.163,
+  "tom": "#e1dfdc",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Georg Lukács: etapas de seu pensamento estético",
@@ -2014,7 +2345,11 @@
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
   "idioma": "português",
-  "isbn": "9788571398337"
+  "isbn": "9788571398337",
+  "lombada": "estante/lombadas/georg-lukacs.webp",
+  "prop": 0.082,
+  "tom": "#18171c",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Hegel e o Haiti",
@@ -2023,7 +2358,11 @@
   "editora": "n-1 edições",
   "idioma": "português",
   "subarea": "Modernidade",
-  "isbn": "9788566943481"
+  "isbn": "9788566943481",
+  "lombada": "estante/lombadas/hegel-e-o-haiti.webp",
+  "prop": 0.038,
+  "tom": "#a4364d",
+  "altura_foto": 21
  },
  {
   "titulo": "Artificial Communication",
@@ -2032,7 +2371,11 @@
   "editora": "MIT Press",
   "idioma": "inglês",
   "subarea": "Sociologia da IA",
-  "isbn": "9780262046664"
+  "isbn": "9780262046664",
+  "lombada": "estante/lombadas/artificial-communication.webp",
+  "prop": 0.085,
+  "tom": "#a3a3a7",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Executivos negros",
@@ -2040,7 +2383,11 @@
   "assunto": "Antropologia",
   "editora": "Edusp",
   "idioma": "português",
-  "isbn": "9788531416224"
+  "isbn": "9788531416224",
+  "lombada": "estante/lombadas/executivos-negros.webp",
+  "prop": 0.093,
+  "tom": "#2f2926",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Python para análise de dados",
@@ -2049,7 +2396,11 @@
   "editora": "Novatec",
   "idioma": "português",
   "subarea": "Ciência de dados",
-  "isbn": "9788575228418"
+  "isbn": "9788575228418",
+  "lombada": "estante/lombadas/python-para-analise-de-dados.webp",
+  "prop": 0.125,
+  "tom": "#c0c8d1",
+  "altura_foto": 25.5
  },
  {
   "titulo": "Introdução à programação com Python",
@@ -2058,7 +2409,11 @@
   "editora": "Novatec",
   "idioma": "português",
   "subarea": "Ciência de dados",
-  "isbn": "9788575228869"
+  "isbn": "9788575228869",
+  "lombada": "estante/lombadas/introducao-a-programacao-com-python.webp",
+  "prop": 0.075,
+  "tom": "#899cc4",
+  "altura_foto": 22
  },
  {
   "titulo": "Cálculo – Volume 1",
@@ -2066,7 +2421,11 @@
   "assunto": "Ciências da natureza",
   "editora": "Cengage",
   "idioma": "português",
-  "isbn": "9788522125838"
+  "isbn": "9788522125838",
+  "lombada": "estante/lombadas/calculo-volume-1.webp",
+  "prop": 0.127,
+  "tom": "#15151d",
+  "altura_foto": 27
  },
  {
   "titulo": "Como se faz uma tese",
@@ -2075,7 +2434,11 @@
   "editora": "Editora Perspectiva",
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
-  "isbn": "9788527300797"
+  "isbn": "9788527300797",
+  "lombada": "estante/lombadas/como-se-faz-uma-tese.webp",
+  "prop": 0.052,
+  "tom": "#a3afa1",
+  "altura_foto": 19
  },
  {
   "titulo": "Probabilidade: um curso introdutório",
@@ -2084,7 +2447,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Métodos estatísticos",
-  "isbn": "9788531403996"
+  "isbn": "9788531403996",
+  "lombada": "estante/lombadas/probabilidade.webp",
+  "prop": 0.077,
+  "tom": "#d2d6d2",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Geek Girls",
@@ -2093,7 +2460,11 @@
   "editora": "New York University Press",
   "idioma": "inglês",
   "subarea": "Estratificação social",
-  "isbn": "9781479803828"
+  "isbn": "9781479803828",
+  "lombada": "estante/lombadas/geek-girls.webp",
+  "prop": 0.083,
+  "tom": "#ce964f",
+  "altura_foto": 19
  },
  {
   "titulo": "Pesquisa quantitativa nas ciências sociais",
@@ -2102,7 +2473,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Métodos estatísticos",
-  "isbn": "9786557852910"
+  "isbn": "9786557852910",
+  "lombada": "estante/lombadas/pesquisa-quantitativa-nas-ciencias-sociais.webp",
+  "prop": 0.078,
+  "tom": "#784571",
+  "altura_foto": 18
  },
  {
   "titulo": "Finding Your Social Science Project",
@@ -2111,7 +2486,11 @@
   "editora": "Cambridge University Press",
   "idioma": "inglês",
   "subarea": "Desenho de pesquisa",
-  "isbn": "9781009100397"
+  "isbn": "9781009100397",
+  "lombada": "estante/lombadas/finding-your-social-science-project.webp",
+  "prop": 0.072,
+  "tom": "#5f5c9a",
+  "altura_foto": 21
  },
  {
   "titulo": "A emergência da teoria sociológica",
@@ -2120,7 +2499,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788532651341"
+  "isbn": "9788532651341",
+  "lombada": "estante/lombadas/a-emergencia-da-teoria-sociologica.webp",
+  "prop": 0.107,
+  "tom": "#ab7a91",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Métodos de pesquisas de survey",
@@ -2129,7 +2512,11 @@
   "editora": "Editora UFMG",
   "idioma": "português",
   "subarea": "Métodos estatísticos",
-  "isbn": "9788570411754"
+  "isbn": "9788570411754",
+  "lombada": "estante/lombadas/metodos-de-pesquisas-de-survey.webp",
+  "prop": 0.148,
+  "tom": "#dbc046",
+  "altura_foto": 21
  },
  {
   "titulo": "Analyzing Social Networks Using R",
@@ -2138,7 +2525,11 @@
   "editora": "SAGE",
   "idioma": "inglês",
   "subarea": "Análise de redes",
-  "isbn": "9781529722475"
+  "isbn": "9781529722475",
+  "lombada": "estante/lombadas/analyzing-social-networks-using-r.webp",
+  "prop": 0.09,
+  "tom": "#3a2e4c",
+  "altura_foto": 22
  },
  {
   "titulo": "Manual de análise de dados",
@@ -2146,7 +2537,11 @@
   "assunto": "Métodos",
   "editora": "LTC",
   "idioma": "português",
-  "subarea": "Ciência de dados"
+  "subarea": "Ciência de dados",
+  "lombada": "estante/lombadas/manual-de-analise-de-dados.webp",
+  "prop": 0.207,
+  "tom": "#2d2b2e",
+  "altura_foto": 27
  },
  {
   "titulo": "Sociologia",
@@ -2155,7 +2550,11 @@
   "editora": "Penso",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788563899262"
+  "isbn": "9788563899262",
+  "lombada": "estante/lombadas/sociologia-2.webp",
+  "prop": 0.137,
+  "tom": "#fff613",
+  "altura_foto": 27
  },
  {
   "titulo": "Handbook of Teaching Qualitative and Mixed Research Methods",
@@ -2164,7 +2563,11 @@
   "editora": "Routledge",
   "idioma": "inglês",
   "subarea": "Ensino",
-  "isbn": "9781032100234"
+  "isbn": "9781032100234",
+  "lombada": "estante/lombadas/handbook-of-teaching-qualitative-and-mixed-resea.webp",
+  "prop": 0.093,
+  "tom": "#6fa7b1",
+  "altura_foto": 25
  },
  {
   "titulo": "The Rules of Sociological Method",
@@ -2172,7 +2575,11 @@
   "assunto": "Sociologia",
   "editora": "",
   "idioma": "inglês",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/the-rules-of-sociological-method.webp",
+  "prop": 0.088,
+  "tom": "#b8ae23",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Da divisão do trabalho social",
@@ -2181,7 +2588,11 @@
   "editora": "Edipro",
   "idioma": "português",
   "subarea": "Sociologia política",
-  "isbn": "9788572839495"
+  "isbn": "9788572839495",
+  "lombada": "estante/lombadas/da-divisao-do-trabalho-social.webp",
+  "prop": 0.118,
+  "tom": "#cac3bb",
+  "altura_foto": 21
  },
  {
   "titulo": "Lições de sociologia",
@@ -2190,7 +2601,11 @@
   "editora": "Edipro",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788572839143"
+  "isbn": "9788572839143",
+  "lombada": "estante/lombadas/licoes-de-sociologia.webp",
+  "prop": 0.082,
+  "tom": "#d9d6d4",
+  "altura_foto": 21
  },
  {
   "titulo": "As regras do método sociológico",
@@ -2199,7 +2614,11 @@
   "editora": "Edipro",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788572838061"
+  "isbn": "9788572838061",
+  "lombada": "estante/lombadas/as-regras-do-metodo-sociologico.webp",
+  "prop": 0.043,
+  "tom": "#d7cec8",
+  "altura_foto": 21
  },
  {
   "titulo": "As formas elementares da vida religiosa",
@@ -2209,7 +2628,11 @@
   "idioma": "português",
   "subarea": "Sociologia da cultura",
   "isbn": "9786556600543",
-  "capa": "desenhada"
+  "capa": "desenhada",
+  "lombada": "estante/lombadas/as-formas-elementares-da-vida-religiosa.webp",
+  "prop": 0.123,
+  "tom": "#dcdcde",
+  "altura_foto": 21
  },
  {
   "titulo": "A educação moral",
@@ -2217,7 +2640,11 @@
   "assunto": "Sociologia",
   "editora": "Edipro",
   "idioma": "português",
-  "subarea": "Sociologia moral"
+  "subarea": "Sociologia moral",
+  "lombada": "estante/lombadas/a-educacao-moral.webp",
+  "prop": 0.075,
+  "tom": "#dfdfdf",
+  "altura_foto": 21
  },
  {
   "titulo": "O socialismo",
@@ -2225,7 +2652,11 @@
   "assunto": "Sociologia",
   "editora": "Edipro",
   "idioma": "português",
-  "subarea": "Sociologia política"
+  "subarea": "Sociologia política",
+  "lombada": "estante/lombadas/o-socialismo.webp",
+  "prop": 0.06,
+  "tom": "#dededf",
+  "altura_foto": 21
  },
  {
   "titulo": "Sociologia e antropologia",
@@ -2234,7 +2665,11 @@
   "editora": "Ubu Editora",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788592886301"
+  "isbn": "9788592886301",
+  "lombada": "estante/lombadas/sociologia-e-antropologia.webp",
+  "prop": 0.123,
+  "tom": "#978c73",
+  "altura_foto": 24.5
  },
  {
   "titulo": "Ensaios de sociologia",
@@ -2243,7 +2678,11 @@
   "editora": "Editora Perspectiva",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788527301930"
+  "isbn": "9788527301930",
+  "lombada": "estante/lombadas/ensaios-de-sociologia.webp",
+  "prop": 0.112,
+  "tom": "#b3b4b0",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Sobre o sacrifício",
@@ -2252,7 +2691,11 @@
   "editora": "Ubu Editora",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
-  "isbn": "9788592886202"
+  "isbn": "9788592886202",
+  "lombada": "estante/lombadas/sobre-o-sacrificio.webp",
+  "prop": 0.038,
+  "tom": "#beb297",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A sociedade em laços",
@@ -2261,7 +2704,11 @@
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9786586972412"
+  "isbn": "9786586972412",
+  "lombada": "estante/lombadas/a-sociedade-em-lacos.webp",
+  "prop": 0.207,
+  "tom": "#bfc1c0",
+  "altura_foto": 20.5
  },
  {
   "titulo": "A justificação: sobre as economias da grandeza",
@@ -2270,7 +2717,11 @@
   "editora": "Editora UFRJ",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788571084483"
+  "isbn": "9788571084483",
+  "lombada": "estante/lombadas/a-justificacao.webp",
+  "prop": 0.152,
+  "tom": "#d7dce0",
+  "altura_foto": 23
  },
  {
   "titulo": "Os intelectuais: profissionalização, politização, internacionalização",
@@ -2278,7 +2729,11 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/os-intelectuais.webp",
+  "prop": 0.088,
+  "tom": "#d2bdb1",
+  "altura_foto": 23
  },
  {
   "titulo": "Antropologia estrutural",
@@ -2286,7 +2741,11 @@
   "assunto": "Antropologia",
   "editora": "Ubu Editora",
   "idioma": "português",
-  "isbn": "9788592886448"
+  "isbn": "9788592886448",
+  "lombada": "estante/lombadas/antropologia-estrutural.webp",
+  "prop": 0.105,
+  "tom": "#c1b7a0",
+  "altura_foto": 23
  },
  {
   "titulo": "Antropologia estrutural dois",
@@ -2294,7 +2753,11 @@
   "assunto": "Antropologia",
   "editora": "Ubu Editora",
   "idioma": "português",
-  "isbn": "9788592886394"
+  "isbn": "9788592886394",
+  "lombada": "estante/lombadas/antropologia-estrutural-dois.webp",
+  "prop": 0.107,
+  "tom": "#c0b69f",
+  "altura_foto": 23
  },
  {
   "titulo": "A revolução urbana",
@@ -2303,7 +2766,11 @@
   "editora": "Editora UFMG",
   "idioma": "português",
   "subarea": "Sociologia urbana",
-  "isbn": "9788570411952"
+  "isbn": "9788570411952",
+  "lombada": "estante/lombadas/a-revolucao-urbana.webp",
+  "prop": 0.055,
+  "tom": "#3e3c66",
+  "altura_foto": 23
  },
  {
   "titulo": "O vale de Campan: estudo de sociologia rural",
@@ -2312,7 +2779,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Sociologia urbana",
-  "isbn": "9788531412936"
+  "isbn": "9788531412936",
+  "lombada": "estante/lombadas/o-vale-de-campan.webp",
+  "prop": 0.118,
+  "tom": "#c3c5c6",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Measuring Culture",
@@ -2321,7 +2792,11 @@
   "editora": "Columbia University Press",
   "idioma": "inglês",
   "subarea": "Sociologia da cultura",
-  "isbn": "9780231180290"
+  "isbn": "9780231180290",
+  "lombada": "estante/lombadas/measuring-culture.webp",
+  "prop": 0.083,
+  "tom": "#16182d",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Pride and Prejudice",
@@ -2329,7 +2804,11 @@
   "assunto": "Literatura europeia",
   "editora": "",
   "idioma": "inglês",
-  "subarea": "Literatura inglesa"
+  "subarea": "Literatura inglesa",
+  "lombada": "estante/lombadas/pride-and-prejudice.webp",
+  "prop": 0.152,
+  "tom": "#d6d1cd",
+  "altura_foto": 17
  },
  {
   "titulo": "Les Contemplations",
@@ -2337,7 +2816,11 @@
   "assunto": "Literatura europeia",
   "editora": "",
   "idioma": "francês",
-  "subarea": "Literatura francesa"
+  "subarea": "Literatura francesa",
+  "lombada": "estante/lombadas/les-contemplations.webp",
+  "prop": 0.132,
+  "tom": "#dbdadc",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Casa-grande & senzala",
@@ -2345,7 +2828,11 @@
   "assunto": "Antropologia",
   "editora": "Global Editora",
   "idioma": "português",
-  "isbn": "9788526008694"
+  "isbn": "9788526008694",
+  "lombada": "estante/lombadas/casa-grande-senzala.webp",
+  "prop": 0.19,
+  "tom": "#1c426b",
+  "altura_foto": 23
  },
  {
   "titulo": "A civilização feudal",
@@ -2354,7 +2841,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Medievo",
-  "isbn": "9788532665607"
+  "isbn": "9788532665607",
+  "lombada": "estante/lombadas/a-civilizacao-feudal.webp",
+  "prop": 0.165,
+  "tom": "#664c3c",
+  "altura_foto": 22
  },
  {
   "titulo": "A Idade Média: nascimento do Ocidente",
@@ -2363,7 +2854,11 @@
   "editora": "Brasiliense",
   "idioma": "português",
   "subarea": "Medievo",
-  "isbn": "9788511000559"
+  "isbn": "9788511000559",
+  "lombada": "estante/lombadas/a-idade-media.webp",
+  "prop": 0.048,
+  "tom": "#b58749",
+  "altura_foto": 22.5
  },
  {
   "titulo": "História moderna",
@@ -2372,7 +2867,11 @@
   "editora": "Contexto",
   "idioma": "português",
   "subarea": "Modernidade",
-  "isbn": "9788572448208"
+  "isbn": "9788572448208",
+  "lombada": "estante/lombadas/historia-moderna.webp",
+  "prop": 0.035,
+  "tom": "#2e5640",
+  "altura_foto": 22
  },
  {
   "titulo": "Sociologia e história",
@@ -2381,7 +2880,11 @@
   "editora": "Afrontamento",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9789723602302"
+  "isbn": "9789723602302",
+  "lombada": "estante/lombadas/sociologia-e-historia.webp",
+  "prop": 0.037,
+  "tom": "#caced9",
+  "altura_foto": 20
  },
  {
   "titulo": "Lógicas da história",
@@ -2390,7 +2893,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788532653413"
+  "isbn": "9788532653413",
+  "lombada": "estante/lombadas/logicas-da-historia.webp",
+  "prop": 0.075,
+  "tom": "#4b95aa",
+  "altura_foto": 22
  },
  {
   "titulo": "Violência e a história da desigualdade",
@@ -2399,7 +2906,11 @@
   "editora": "Zahar",
   "idioma": "português",
   "subarea": "Estratificação social",
-  "isbn": "9788537818763"
+  "isbn": "9788537818763",
+  "lombada": "estante/lombadas/violencia-e-a-historia-da-desigualdade.webp",
+  "prop": 0.153,
+  "tom": "#d8d8d2",
+  "altura_foto": 23
  },
  {
   "titulo": "Social Mindscapes",
@@ -2408,7 +2919,11 @@
   "editora": "Harvard University Press",
   "idioma": "inglês",
   "subarea": "Sociologia da cultura",
-  "isbn": "9780674813908"
+  "isbn": "9780674813908",
+  "lombada": "estante/lombadas/social-mindscapes.webp",
+  "prop": 0.098,
+  "tom": "#a1a19f",
+  "altura_foto": 22
  },
  {
   "titulo": "Cem anos de solidão",
@@ -2417,7 +2932,11 @@
   "editora": "Editora Record",
   "idioma": "português",
   "subarea": "Literatura colombiana",
-  "isbn": "9788501012074"
+  "isbn": "9788501012074",
+  "lombada": "estante/lombadas/cem-anos-de-solidao.webp",
+  "prop": 0.103,
+  "tom": "#a5967f",
+  "altura_foto": 20.5
  },
  {
   "titulo": "As mortas",
@@ -2429,7 +2948,10 @@
   "isbn": "9786583919038",
   "ano": 2025,
   "paginas": 200,
-  "altura": 21.7
+  "altura": 21.7,
+  "lombada": "estante/lombadas/as-mortas.webp",
+  "prop": 0.083,
+  "tom": "#9f4633"
  },
  {
   "titulo": "Mercado de opinião política",
@@ -2438,7 +2960,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
-  "isbn": "9786557852491"
+  "isbn": "9786557852491",
+  "lombada": "estante/lombadas/mercado-de-opiniao-politica.webp",
+  "prop": 0.075,
+  "tom": "#b9bbc0",
+  "altura_foto": 23
  },
  {
   "titulo": "Lukács e seus contemporâneos",
@@ -2446,7 +2972,11 @@
   "assunto": "Filosofia",
   "editora": "Editora Perspectiva",
   "idioma": "português",
-  "isbn": "9788527310673"
+  "isbn": "9788527310673",
+  "lombada": "estante/lombadas/lukacs-e-seus-contemporaneos.webp",
+  "prop": 0.118,
+  "tom": "#dfdfdd",
+  "altura_foto": 20
  },
  {
   "titulo": "O conceito de dialética em Lukács",
@@ -2454,7 +2984,11 @@
   "assunto": "Filosofia",
   "editora": "Boitempo",
   "idioma": "português",
-  "isbn": "9788575593554"
+  "isbn": "9788575593554",
+  "lombada": "estante/lombadas/o-conceito-de-dialetica-em-lukacs.webp",
+  "prop": 0.04,
+  "tom": "#60475b",
+  "altura_foto": 23
  },
  {
   "titulo": "O jovem Hegel e os problemas da sociedade capitalista",
@@ -2462,7 +2996,11 @@
   "assunto": "Filosofia",
   "editora": "Boitempo",
   "idioma": "português",
-  "isbn": "9788575596562"
+  "isbn": "9788575596562",
+  "lombada": "estante/lombadas/o-jovem-hegel-e-os-problemas-da-sociedade-capita.webp",
+  "prop": 0.153,
+  "tom": "#7b7781",
+  "altura_foto": 23
  },
  {
   "titulo": "Prolegômenos para uma ontologia do ser social",
@@ -2478,7 +3016,11 @@
   "assunto": "Filosofia",
   "editora": "WMF Martins Fontes",
   "idioma": "português",
-  "isbn": "9788578275037"
+  "isbn": "9788578275037",
+  "lombada": "estante/lombadas/historia-e-consciencia-de-classe.webp",
+  "prop": 0.177,
+  "tom": "#a0a5b7",
+  "altura_foto": 18.5
  },
  {
   "titulo": "Marxismo e teoria da literatura",
@@ -2486,7 +3028,11 @@
   "assunto": "Filosofia",
   "editora": "Expressão Popular",
   "idioma": "português",
-  "isbn": "9788577431670"
+  "isbn": "9788577431670",
+  "lombada": "estante/lombadas/marxismo-e-teoria-da-literatura.webp",
+  "prop": 0.08,
+  "tom": "#25282c",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A destruição da razão",
@@ -2494,7 +3040,11 @@
   "assunto": "Filosofia",
   "editora": "Instituto Lukács",
   "idioma": "português",
-  "isbn": "9786588554012"
+  "isbn": "9786588554012",
+  "lombada": "estante/lombadas/a-destruicao-da-razao.webp",
+  "prop": 0.168,
+  "tom": "#d9dadb",
+  "altura_foto": 25.5
  },
  {
   "titulo": "O privilégio da servidão",
@@ -2503,7 +3053,11 @@
   "editora": "Boitempo",
   "idioma": "português",
   "subarea": "Sociologia do trabalho",
-  "isbn": "9788575597545"
+  "isbn": "9788575597545",
+  "lombada": "estante/lombadas/o-privilegio-da-servidao.webp",
+  "prop": 0.102,
+  "tom": "#7f807e",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Uberização, trabalho digital e indústria 4.0",
@@ -2512,7 +3066,11 @@
   "editora": "Boitempo",
   "idioma": "português",
   "subarea": "Sociologia do trabalho",
-  "isbn": "9786557170113"
+  "isbn": "9786557170113",
+  "lombada": "estante/lombadas/uberizacao-trabalho-digital-e-industria-4-0.webp",
+  "prop": 0.095,
+  "tom": "#484868",
+  "altura_foto": 23
  },
  {
   "titulo": "Retorno à condição operária",
@@ -2520,7 +3078,11 @@
   "assunto": "Filosofia",
   "editora": "Boitempo",
   "idioma": "português",
-  "isbn": "9788575591390"
+  "isbn": "9788575591390",
+  "lombada": "estante/lombadas/retorno-a-condicao-operaria.webp",
+  "prop": 0.083,
+  "tom": "#c8d460",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Trabalho e sindicalismo no Brasil e na Argentina",
@@ -2529,7 +3091,11 @@
   "editora": "Hucitec",
   "idioma": "português",
   "subarea": "Sociologia do trabalho",
-  "isbn": "9788564806467"
+  "isbn": "9788564806467",
+  "lombada": "estante/lombadas/trabalho-e-sindicalismo-no-brasil-e-na-argentina.webp",
+  "prop": 0.107,
+  "tom": "#d1262e",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Trabalho em grupo e sociabilidade privada",
@@ -2538,7 +3104,11 @@
   "editora": "Editora 34",
   "idioma": "português",
   "subarea": "Sociologia do trabalho",
-  "isbn": "9788573262803"
+  "isbn": "9788573262803",
+  "lombada": "estante/lombadas/trabalho-em-grupo-e-sociabilidade-privada.webp",
+  "prop": 0.098,
+  "tom": "#283f65",
+  "altura_foto": 21
  },
  {
   "titulo": "Pobreza e cidadania",
@@ -2547,7 +3117,11 @@
   "editora": "Editora 34",
   "idioma": "português",
   "subarea": "Sociologia urbana",
-  "isbn": "9788573262049"
+  "isbn": "9788573262049",
+  "lombada": "estante/lombadas/pobreza-e-cidadania.webp",
+  "prop": 0.055,
+  "tom": "#388c8a",
+  "altura_foto": 21
  },
  {
   "titulo": "The Eye of the Master",
@@ -2556,7 +3130,11 @@
   "editora": "Verso",
   "idioma": "inglês",
   "subarea": "Sociologia da IA",
-  "isbn": "9781788730068"
+  "isbn": "9781788730068",
+  "lombada": "estante/lombadas/the-eye-of-the-master.webp",
+  "prop": 0.078,
+  "tom": "#dedfda",
+  "altura_foto": 24.5
  },
  {
   "titulo": "Machine Habitus",
@@ -2565,7 +3143,11 @@
   "editora": "Polity",
   "idioma": "inglês",
   "subarea": "Sociologia da IA",
-  "isbn": "9781509543281"
+  "isbn": "9781509543281",
+  "lombada": "estante/lombadas/machine-habitus.webp",
+  "prop": 0.093,
+  "tom": "#2b292e",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Uma arte média",
@@ -2574,7 +3156,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
-  "isbn": "9788532675521"
+  "isbn": "9788532675521",
+  "lombada": "estante/lombadas/uma-arte-media.webp",
+  "prop": 0.068,
+  "tom": "#181827",
+  "altura_foto": 23.5
  },
  {
   "titulo": "O interesse no desinteresse",
@@ -2583,7 +3169,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
-  "isbn": "9788532671097"
+  "isbn": "9788532671097",
+  "lombada": "estante/lombadas/o-interesse-no-desinteresse.webp",
+  "prop": 0.078,
+  "tom": "#526978",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Manet: uma revolução simbólica",
@@ -2591,7 +3181,11 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/manet.webp",
+  "prop": 0.145,
+  "tom": "#bcb1b6",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Um convite à sociologia reflexiva",
@@ -2600,7 +3194,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "subarea": "Teoria social",
-  "isbn": "9788532673602"
+  "isbn": "9788532673602",
+  "lombada": "estante/lombadas/um-convite-a-sociologia-reflexiva.webp",
+  "prop": 0.075,
+  "tom": "#7d5da0",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A revolução burguesa no Brasil",
@@ -2609,7 +3207,11 @@
   "editora": "Contracorrente",
   "idioma": "português",
   "subarea": "Sociologia política",
-  "isbn": "9788569220749"
+  "isbn": "9788569220749",
+  "lombada": "estante/lombadas/a-revolucao-burguesa-no-brasil.webp",
+  "prop": 0.107,
+  "tom": "#c8866e",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A função social da guerra na sociedade tupinambá",
@@ -2617,7 +3219,11 @@
   "assunto": "Sociologia",
   "editora": "Contracorrente",
   "idioma": "português",
-  "subarea": "Sociologia política"
+  "subarea": "Sociologia política",
+  "lombada": "estante/lombadas/a-funcao-social-da-guerra-na-sociedade-tupinamba.webp",
+  "prop": 0.16,
+  "tom": "#cb5c51",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A integração do negro na sociedade de classes",
@@ -2626,7 +3232,11 @@
   "editora": "Contracorrente",
   "idioma": "português",
   "subarea": "Estratificação social",
-  "isbn": "9786588470350"
+  "isbn": "9786588470350",
+  "lombada": "estante/lombadas/a-integracao-do-negro-na-sociedade-de-classes.webp",
+  "prop": 0.203,
+  "tom": "#683d8d",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Os parceiros do Rio Bonito",
@@ -2635,7 +3245,11 @@
   "editora": "Todavia",
   "idioma": "português",
   "subarea": "Sociologia da cultura",
-  "isbn": "9786556924069"
+  "isbn": "9786556924069",
+  "lombada": "estante/lombadas/os-parceiros-do-rio-bonito.webp",
+  "prop": 0.105,
+  "tom": "#f3be78",
+  "altura_foto": 21
  },
  {
   "titulo": "Capitalismo e escravidão na sociedade pós-escravista",
@@ -2644,7 +3258,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Sociologia política",
-  "isbn": "9786557112014"
+  "isbn": "9786557112014",
+  "lombada": "estante/lombadas/capitalismo-e-escravidao-na-sociedade-pos-escrav.webp",
+  "prop": 0.082,
+  "tom": "#b9b39e",
+  "altura_foto": 21
  },
  {
   "titulo": "A sociologia como aventura",
@@ -2653,7 +3271,11 @@
   "editora": "Contexto",
   "idioma": "português",
   "subarea": "Pensamento social",
-  "isbn": "9788572448109"
+  "isbn": "9788572448109",
+  "lombada": "estante/lombadas/a-sociologia-como-aventura.webp",
+  "prop": 0.098,
+  "tom": "#0b346a",
+  "altura_foto": 25
  },
  {
   "titulo": "Sentido da formação",
@@ -2671,7 +3293,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Pensamento social",
-  "isbn": "9788531410628"
+  "isbn": "9788531410628",
+  "lombada": "estante/lombadas/entre-sociologos.webp",
+  "prop": 0.083,
+  "tom": "#b9b07c",
+  "altura_foto": 24
  },
  {
   "titulo": "A tradição esquecida",
@@ -2680,7 +3306,11 @@
   "editora": "Editora UFMG",
   "idioma": "português",
   "subarea": "Pensamento social",
-  "isbn": "9788570412676"
+  "isbn": "9788570412676",
+  "lombada": "estante/lombadas/a-tradicao-esquecida.webp",
+  "prop": 0.09,
+  "tom": "#6a7a6b",
+  "altura_foto": 23
  },
  {
   "titulo": "Conversas com sociólogos brasileiros",
@@ -2689,7 +3319,11 @@
   "editora": "Editora 34",
   "idioma": "português",
   "subarea": "Pensamento social",
-  "isbn": "9788573263619"
+  "isbn": "9788573263619",
+  "lombada": "estante/lombadas/conversas-com-sociologos-brasileiros.webp",
+  "prop": 0.095,
+  "tom": "#2f6dae",
+  "altura_foto": 23
  },
  {
   "titulo": "A abolição",
@@ -2698,7 +3332,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Brasil",
-  "isbn": "9788571398320"
+  "isbn": "9788571398320",
+  "lombada": "estante/lombadas/a-abolicao.webp",
+  "prop": 0.04,
+  "tom": "#bfbcbd",
+  "altura_foto": 21
  },
  {
   "titulo": "Da Monarquia à República",
@@ -2707,7 +3345,11 @@
   "editora": "Editora Unesp",
   "idioma": "português",
   "subarea": "Brasil",
-  "isbn": "9788571397408"
+  "isbn": "9788571397408",
+  "lombada": "estante/lombadas/da-monarquia-a-republica.webp",
+  "prop": 0.148,
+  "tom": "#58758f",
+  "altura_foto": 21
  },
  {
   "titulo": "O negro da Filadélfia",
@@ -2716,7 +3358,11 @@
   "editora": "Autêntica",
   "idioma": "português",
   "subarea": "Estratificação social",
-  "isbn": "9786559282616"
+  "isbn": "9786559282616",
+  "lombada": "estante/lombadas/o-negro-da-filadelfia.webp",
+  "prop": 0.082,
+  "tom": "#837b75",
+  "altura_foto": 23.5
  },
  {
   "titulo": "História do Brasil",
@@ -2725,7 +3371,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Brasil",
-  "isbn": "9788531402401"
+  "isbn": "9788531402401",
+  "lombada": "estante/lombadas/historia-do-brasil.webp",
+  "prop": 0.15,
+  "tom": "#30685d",
+  "altura_foto": 26.5
  },
  {
   "titulo": "História concisa do Brasil",
@@ -2734,7 +3384,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "subarea": "Brasil",
-  "isbn": "9788531405921"
+  "isbn": "9788531405921",
+  "lombada": "estante/lombadas/historia-concisa-do-brasil.webp",
+  "prop": 0.112,
+  "tom": "#4d6685",
+  "altura_foto": 23
  },
  {
   "titulo": "Ideias econômicas, decisões políticas",
@@ -2742,7 +3396,11 @@
   "assunto": "Ciência política",
   "editora": "Edusp",
   "idioma": "português",
-  "isbn": "9786557851654"
+  "isbn": "9786557851654",
+  "lombada": "estante/lombadas/ideias-economicas-decisoes-politicas.webp",
+  "prop": 0.1,
+  "tom": "#563733",
+  "altura_foto": 27
  },
  {
   "titulo": "Classes médias no Brasil",
@@ -2751,7 +3409,11 @@
   "editora": "Editora UFRJ",
   "idioma": "português",
   "subarea": "Estratificação social",
-  "isbn": "9788571084759"
+  "isbn": "9788571084759",
+  "lombada": "estante/lombadas/classes-medias-no-brasil.webp",
+  "prop": 0.082,
+  "tom": "#e9e9e5",
+  "altura_foto": 22
  },
  {
   "titulo": "Uma história de desigualdade",
@@ -2760,7 +3422,11 @@
   "editora": "Hucitec",
   "idioma": "português",
   "subarea": "Estratificação social",
-  "isbn": "9788584041732"
+  "isbn": "9788584041732",
+  "lombada": "estante/lombadas/uma-historia-de-desigualdade.webp",
+  "prop": 0.105,
+  "tom": "#607387",
+  "altura_foto": 20.5
  },
  {
   "titulo": "O impacto das cotas",
@@ -2769,7 +3435,11 @@
   "editora": "Autêntica",
   "idioma": "português",
   "subarea": "Estratificação social",
-  "isbn": "9786559285334"
+  "isbn": "9786559285334",
+  "lombada": "estante/lombadas/o-impacto-das-cotas.webp",
+  "prop": 0.058,
+  "tom": "#e4e5eb",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Ciência em ação",
@@ -2790,7 +3460,10 @@
   "isbn": "9788532663504",
   "ano": 2020,
   "paginas": 648,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/as-fontes-do-poder-social-vol-1.webp",
+  "prop": 0.133,
+  "tom": "#a9a8a1"
  },
  {
   "titulo": "As fontes do poder social, vol. 2: o surgimento das classes e dos Estados-nações, 1760-1914",
@@ -2802,7 +3475,10 @@
   "isbn": "9786557133446",
   "ano": 2022,
   "paginas": 896,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/as-fontes-do-poder-social-vol-2.webp",
+  "prop": 0.185,
+  "tom": "#b6b9b8"
  },
  {
   "titulo": "As fontes do poder social, vol. 3: impérios globais e revolução, 1890-1945",
@@ -2814,7 +3490,10 @@
   "isbn": "9786557133774",
   "ano": 2021,
   "paginas": 608,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/as-fontes-do-poder-social-vol-3.webp",
+  "prop": 0.132,
+  "tom": "#929485"
  },
  {
   "titulo": "As fontes do poder social, vol. 4: globalizações, 1945-2011",
@@ -2826,7 +3505,10 @@
   "isbn": "9786557133781",
   "ano": 2021,
   "paginas": 576,
-  "altura": 23
+  "altura": 23,
+  "lombada": "estante/lombadas/as-fontes-do-poder-social-vol-4.webp",
+  "prop": 0.125,
+  "tom": "#9a9a8f"
  },
  {
   "titulo": "Ulysses",
@@ -2849,7 +3531,11 @@
   "assunto": "Literatura europeia",
   "editora": "Antofágica",
   "idioma": "português",
-  "subarea": "Literatura inglesa"
+  "subarea": "Literatura inglesa",
+  "lombada": "estante/lombadas/1984.webp",
+  "prop": 0.152,
+  "tom": "#786260",
+  "altura_foto": 25.5
  },
  {
   "titulo": "Jamais fomos modernos",
@@ -2859,7 +3545,11 @@
   "idioma": "português",
   "isbn": "9788585490386",
   "ano": 1994,
-  "paginas": 164
+  "paginas": 164,
+  "lombada": "estante/lombadas/jamais-fomos-modernos.webp",
+  "prop": 0.06,
+  "tom": "#047bae",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Cotidiano: conhecimento e crítica",
@@ -2869,7 +3559,11 @@
   "idioma": "português",
   "isbn": "9788524900921",
   "ano": 1987,
-  "paginas": 93
+  "paginas": 93,
+  "lombada": "estante/lombadas/cotidiano.webp",
+  "prop": 0.035,
+  "tom": "#e4dbb7",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Pele negra, máscaras brancas",
@@ -2879,7 +3573,11 @@
   "idioma": "português",
   "isbn": "9786586497182",
   "ano": 2020,
-  "paginas": 315
+  "paginas": 315,
+  "lombada": "estante/lombadas/pele-negra-mascaras-brancas.webp",
+  "prop": 0.113,
+  "tom": "#57585c",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Essencial Eduardo Galeano (caixa com 5 volumes)",
@@ -2887,7 +3585,11 @@
   "assunto": "Literatura latino-americana",
   "editora": "L&PM",
   "idioma": "português",
-  "subarea": "Literatura uruguaia"
+  "subarea": "Literatura uruguaia",
+  "lombada": "estante/lombadas/essencial-eduardo-galeano.webp",
+  "prop": 0.345,
+  "tom": "#ea8b76",
+  "altura_foto": 18
  },
  {
   "titulo": "O teatro do bem e do mal",
@@ -2898,7 +3600,11 @@
   "subarea": "Literatura uruguaia",
   "isbn": "9788525428356",
   "ano": 2003,
-  "paginas": 114
+  "paginas": 114,
+  "lombada": "estante/lombadas/o-teatro-do-bem-e-do-mal.webp",
+  "prop": 0.052,
+  "tom": "#62595f",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Bocas do tempo",
@@ -2909,7 +3615,11 @@
   "subarea": "Literatura uruguaia",
   "isbn": "9788525421784",
   "ano": 2010,
-  "paginas": 375
+  "paginas": 375,
+  "lombada": "estante/lombadas/bocas-do-tempo.webp",
+  "prop": 0.11,
+  "tom": "#6f7fb5",
+  "altura_foto": 17.5
  },
  {
   "titulo": "A memória e as ciências humanas: um conceito transdisciplinar em pesquisas atuais na Alemanha e no Brasil",
@@ -2917,7 +3627,11 @@
   "assunto": "Sociologia",
   "editora": "Humanitas",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/a-memoria-e-as-ciencias-humanas.webp",
+  "prop": 0.08,
+  "tom": "#e2eff5",
+  "altura_foto": 21
  },
  {
   "titulo": "Evolução e vida social",
@@ -2927,7 +3641,11 @@
   "idioma": "português",
   "isbn": "9788532664228",
   "ano": 2019,
-  "paginas": 553
+  "paginas": 553,
+  "lombada": "estante/lombadas/evolucao-e-vida-social.webp",
+  "prop": 0.107,
+  "tom": "#c38890",
+  "altura_foto": 23
  },
  {
   "titulo": "Manual de filosofia política",
@@ -2936,7 +3654,11 @@
   "editora": "Saraiva",
   "idioma": "português",
   "isbn": "9788502622005",
-  "paginas": 337
+  "paginas": 337,
+  "lombada": "estante/lombadas/manual-de-filosofia-politica.webp",
+  "prop": 0.092,
+  "tom": "#808f82",
+  "altura_foto": 24
  },
  {
   "titulo": "Batman: a piada mortal",
@@ -2953,7 +3675,11 @@
   "idioma": "português",
   "isbn": "9788571260009",
   "ano": 2018,
-  "paginas": 602
+  "paginas": 602,
+  "lombada": "estante/lombadas/os-sertoes.webp",
+  "prop": 0.157,
+  "tom": "#a37251",
+  "altura_foto": 20.5
  },
  {
   "titulo": "No caminho de Swann",
@@ -2961,14 +3687,22 @@
   "assunto": "Literatura europeia",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
-  "subarea": "Literatura francesa"
+  "subarea": "Literatura francesa",
+  "lombada": "estante/lombadas/no-caminho-de-swann.webp",
+  "prop": 0.122,
+  "tom": "#81aeba",
+  "altura_foto": 18
  },
  {
   "titulo": "O curioso caso de Benjamin Button",
   "autor": "F. Scott Fitzgerald",
   "assunto": "Literatura norte-americana",
   "editora": "Folha de S.Paulo",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/o-curioso-caso-de-benjamin-button.webp",
+  "prop": 0.035,
+  "tom": "#8e8a94",
+  "altura_foto": 18
  },
  {
   "titulo": "Admirável mundo novo",
@@ -2976,7 +3710,11 @@
   "assunto": "Literatura europeia",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
-  "subarea": "Literatura inglesa"
+  "subarea": "Literatura inglesa",
+  "lombada": "estante/lombadas/admiravel-mundo-novo.webp",
+  "prop": 0.107,
+  "tom": "#958073",
+  "altura_foto": 18
  },
  {
   "titulo": "A morte de Ivan Ilitch",
@@ -2984,7 +3722,11 @@
   "assunto": "Literatura europeia",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
-  "subarea": "Literatura russa"
+  "subarea": "Literatura russa",
+  "lombada": "estante/lombadas/a-morte-de-ivan-ilitch.webp",
+  "prop": 0.045,
+  "tom": "#2f9cd0",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Um retrato do artista quando jovem",
@@ -2992,7 +3734,11 @@
   "assunto": "Literatura europeia",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
-  "subarea": "Literatura irlandesa"
+  "subarea": "Literatura irlandesa",
+  "lombada": "estante/lombadas/um-retrato-do-artista-quando-jovem.webp",
+  "prop": 0.108,
+  "tom": "#879ab6",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Os sofrimentos do jovem Werther",
@@ -3000,7 +3746,11 @@
   "assunto": "Literatura europeia",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
-  "subarea": "Literatura alemã"
+  "subarea": "Literatura alemã",
+  "lombada": "estante/lombadas/os-sofrimentos-do-jovem-werther.webp",
+  "prop": 0.06,
+  "tom": "#b7a287",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Férias de Natal",
@@ -3008,7 +3758,11 @@
   "assunto": "Literatura europeia",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
-  "subarea": "Literatura inglesa"
+  "subarea": "Literatura inglesa",
+  "lombada": "estante/lombadas/ferias-de-natal.webp",
+  "prop": 0.105,
+  "tom": "#bca8a7",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Memórias póstumas de Brás Cubas",
@@ -3016,7 +3770,11 @@
   "assunto": "Literatura brasileira",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
-  "subarea": "Romance"
+  "subarea": "Romance",
+  "lombada": "estante/lombadas/memorias-postumas-de-bras-cubas.webp",
+  "prop": 0.137,
+  "tom": "#74b3d4",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Coração das trevas",
@@ -3024,7 +3782,11 @@
   "assunto": "Literatura europeia",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
-  "subarea": "Literatura inglesa"
+  "subarea": "Literatura inglesa",
+  "lombada": "estante/lombadas/coracao-das-trevas.webp",
+  "prop": 0.063,
+  "tom": "#94b7ab",
+  "altura_foto": 17.5
  },
  {
   "titulo": "O caçador de histórias",
@@ -3035,7 +3797,11 @@
   "subarea": "Literatura uruguaia",
   "isbn": "9788525434227",
   "ano": 2016,
-  "paginas": 265
+  "paginas": 265,
+  "lombada": "estante/lombadas/o-cacador-de-historias.webp",
+  "prop": 0.092,
+  "tom": "#4d4f61",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Poemas e cartas a um jovem poeta",
@@ -3066,7 +3832,11 @@
   "subarea": "Teoria social",
   "isbn": "9788573265149",
   "ano": 2013,
-  "paginas": 303
+  "paginas": 303,
+  "lombada": "estante/lombadas/ensaios-de-sociologia-da-ciencia.webp",
+  "prop": 0.082,
+  "tom": "#547273",
+  "altura_foto": 21
  },
  {
   "titulo": "Paulo Freire: vida e obra",
@@ -3074,14 +3844,22 @@
   "assunto": "Sociologia",
   "editora": "Expressão Popular",
   "idioma": "português",
-  "subarea": "Sociologia da educação"
+  "subarea": "Sociologia da educação",
+  "lombada": "estante/lombadas/paulo-freire.webp",
+  "prop": 0.055,
+  "tom": "#d1d0cd",
+  "altura_foto": 18.5
  },
  {
   "titulo": "Fundação",
   "autor": "Isaac Asimov",
   "assunto": "Literatura de ficção científica",
   "editora": "Aleph",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/fundacao.webp",
+  "prop": 0.225,
+  "tom": "#252629",
+  "altura_foto": 21
  },
  {
   "titulo": "The Adventures of Sherlock Holmes and Other Stories",
@@ -3091,7 +3869,11 @@
   "idioma": "inglês",
   "subarea": "Literatura inglesa",
   "isbn": "9781607108702",
-  "ano": 2012
+  "ano": 2012,
+  "lombada": "estante/lombadas/the-adventures-of-sherlock-holmes-and-other-stor.webp",
+  "prop": 0.238,
+  "tom": "#937353",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Fausto: primeira parte",
@@ -3099,7 +3881,11 @@
   "assunto": "Literatura europeia",
   "editora": "Editora 34",
   "idioma": "português",
-  "subarea": "Literatura alemã"
+  "subarea": "Literatura alemã",
+  "lombada": "estante/lombadas/fausto.webp",
+  "prop": 0.123,
+  "tom": "#b3a271",
+  "altura_foto": 22
  },
  {
   "titulo": "Fausto: segunda parte",
@@ -3107,7 +3893,11 @@
   "assunto": "Literatura europeia",
   "editora": "Editora 34",
   "idioma": "português",
-  "subarea": "Literatura alemã"
+  "subarea": "Literatura alemã",
+  "lombada": "estante/lombadas/fausto-2.webp",
+  "prop": 0.222,
+  "tom": "#cfd2d6",
+  "altura_foto": 22
  },
  {
   "titulo": "O hobbit",
@@ -3115,7 +3905,11 @@
   "assunto": "Literatura europeia",
   "editora": "HarperCollins",
   "idioma": "português",
-  "subarea": "Literatura inglesa"
+  "subarea": "Literatura inglesa",
+  "lombada": "estante/lombadas/o-hobbit.webp",
+  "prop": 0.107,
+  "tom": "#9a9a95",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Morte e vida de grandes cidades",
@@ -3126,7 +3920,11 @@
   "subarea": "Sociologia urbana",
   "isbn": "9788546906413",
   "ano": 2024,
-  "paginas": 550
+  "paginas": 550,
+  "lombada": "estante/lombadas/morte-e-vida-de-grandes-cidades.webp",
+  "prop": 0.125,
+  "tom": "#21acd8",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Cidade de quartzo: escavando o futuro em Los Angeles",
@@ -3137,7 +3935,11 @@
   "subarea": "Sociologia urbana",
   "isbn": "9788575591321",
   "ano": 2009,
-  "paginas": 425
+  "paginas": 425,
+  "lombada": "estante/lombadas/cidade-de-quartzo.webp",
+  "prop": 0.105,
+  "tom": "#b7aeae",
+  "altura_foto": 22
  },
  {
   "titulo": "O romance de formação",
@@ -3148,7 +3950,11 @@
   "subarea": "Sociologia da cultura",
   "isbn": "9786580309849",
   "ano": 2020,
-  "paginas": 445
+  "paginas": 445,
+  "lombada": "estante/lombadas/o-romance-de-formacao.webp",
+  "prop": 0.13,
+  "tom": "#dec3bb",
+  "altura_foto": 20
  },
  {
   "titulo": "Os miseráveis",
@@ -3159,7 +3965,11 @@
   "subarea": "Literatura francesa",
   "isbn": "9788520945384",
   "ano": 2020,
-  "paginas": 2279
+  "paginas": 2279,
+  "lombada": "estante/lombadas/os-miseraveis.webp",
+  "prop": 0.398,
+  "tom": "#5c3733",
+  "altura_foto": 24
  },
  {
   "titulo": "O povo brasileiro",
@@ -3169,7 +3979,11 @@
   "idioma": "português",
   "isbn": "9786556122939",
   "ano": 2022,
-  "paginas": 530
+  "paginas": 530,
+  "lombada": "estante/lombadas/o-povo-brasileiro.webp",
+  "prop": 0.095,
+  "tom": "#827460",
+  "altura_foto": 23
  },
  {
   "titulo": "Textos básicos de antropologia",
@@ -3179,7 +3993,11 @@
   "idioma": "português",
   "isbn": "9788537815908",
   "ano": 2016,
-  "paginas": 435
+  "paginas": 435,
+  "lombada": "estante/lombadas/textos-basicos-de-antropologia.webp",
+  "prop": 0.075,
+  "tom": "#a9b387",
+  "altura_foto": 23
  },
  {
   "titulo": "O olhar do turista 3.0",
@@ -3190,14 +4008,22 @@
   "subarea": "Sociologia da cultura",
   "isbn": "9786586111729",
   "ano": 2022,
-  "paginas": 526
+  "paginas": 526,
+  "lombada": "estante/lombadas/o-olhar-do-turista-3-0.webp",
+  "prop": 0.088,
+  "tom": "#c26e71",
+  "altura_foto": 23
  },
  {
   "titulo": "Introdução à teoria da ciência",
   "autor": "Chikara Sasaki",
   "assunto": "Filosofia",
   "editora": "Edusp",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/introducao-a-teoria-da-ciencia.webp",
+  "prop": 0.09,
+  "tom": "#62598d",
+  "altura_foto": 21
  },
  {
   "titulo": "Ideology and Utopia",
@@ -3205,7 +4031,11 @@
   "assunto": "Sociologia",
   "editora": "Martino",
   "idioma": "inglês",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/ideology-and-utopia.webp",
+  "prop": 0.085,
+  "tom": "#364362",
+  "altura_foto": 23
  },
  {
   "titulo": "Um antropólogo na cidade",
@@ -3215,14 +4045,22 @@
   "idioma": "português",
   "isbn": "9788537810286",
   "ano": 2013,
-  "paginas": 198
+  "paginas": 198,
+  "lombada": "estante/lombadas/um-antropologo-na-cidade.webp",
+  "prop": 0.042,
+  "tom": "#88858d",
+  "altura_foto": 22
  },
  {
   "titulo": "Nietzsche",
   "autor": "Ullrich Haase",
   "assunto": "Filosofia",
   "editora": "Artmed",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/nietzsche.webp",
+  "prop": 0.055,
+  "tom": "#c9957d",
+  "altura_foto": 23
  },
  {
   "titulo": "Os sentidos do trabalho",
@@ -3233,7 +4071,11 @@
   "subarea": "Sociologia do trabalho",
   "isbn": "9786557174449",
   "ano": 2025,
-  "paginas": 314
+  "paginas": 314,
+  "lombada": "estante/lombadas/os-sentidos-do-trabalho.webp",
+  "prop": 0.065,
+  "tom": "#a7aa83",
+  "altura_foto": 23
  },
  {
   "titulo": "Capitalismo, socialismo e democracia",
@@ -3243,7 +4085,11 @@
   "idioma": "português",
   "isbn": "9788595461031",
   "ano": 2017,
-  "paginas": 613
+  "paginas": 613,
+  "lombada": "estante/lombadas/capitalismo-socialismo-e-democracia.webp",
+  "prop": 0.147,
+  "tom": "#6a6570",
+  "altura_foto": 23
  },
  {
   "titulo": "Sobre história",
@@ -3254,7 +4100,11 @@
   "subarea": "História geral",
   "isbn": "9788580865929",
   "ano": 2013,
-  "paginas": 307
+  "paginas": 307,
+  "lombada": "estante/lombadas/sobre-historia.webp",
+  "prop": 0.122,
+  "tom": "#f2f9fb",
+  "altura_foto": 18
  },
  {
   "titulo": "Valsa brasileira",
@@ -3264,7 +4114,11 @@
   "idioma": "português",
   "isbn": "9788593828638",
   "ano": 2018,
-  "paginas": 195
+  "paginas": 195,
+  "lombada": "estante/lombadas/valsa-brasileira.webp",
+  "prop": 0.062,
+  "tom": "#d96149",
+  "altura_foto": 21
  },
  {
   "titulo": "O Antigo Regime e a Revolução",
@@ -3272,21 +4126,33 @@
   "assunto": "História social",
   "editora": "WMF Martins Fontes",
   "idioma": "português",
-  "subarea": "Modernidade"
+  "subarea": "Modernidade",
+  "lombada": "estante/lombadas/o-antigo-regime-e-a-revolucao.webp",
+  "prop": 0.097,
+  "tom": "#c9c9c1",
+  "altura_foto": 20
  },
  {
   "titulo": "Reflexões sobre a Revolução na França",
   "autor": "Edmund Burke",
   "assunto": "Ciência política",
   "editora": "Edipro",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/reflexoes-sobre-a-revolucao-na-franca.webp",
+  "prop": 0.077,
+  "tom": "#252624",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Do contrato social",
   "autor": "Jean-Jacques Rousseau",
   "assunto": "Filosofia",
   "editora": "Penguin-Companhia",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/do-contrato-social.webp",
+  "prop": 0.053,
+  "tom": "#232327",
+  "altura_foto": 20
  },
  {
   "titulo": "Farsa de Inês Pereira, Auto da barca do inferno, Auto da alma e Pranto de Maria Parda",
@@ -3296,7 +4162,11 @@
   "idioma": "português",
   "isbn": "9788572325011",
   "ano": 2007,
-  "paginas": 133
+  "paginas": 133,
+  "lombada": "estante/lombadas/farsa-de-ines-pereira-auto-da-barca-do-inferno-a.webp",
+  "prop": 0.063,
+  "tom": "#c7b089",
+  "altura_foto": 18.5
  },
  {
   "titulo": "O que ler na ciência social brasileira (1970-1995), vol. 2: sociologia",
@@ -3307,7 +4177,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788585408299",
   "ano": 1999,
-  "paginas": 340
+  "paginas": 340,
+  "lombada": "estante/lombadas/o-que-ler-na-ciencia-social-brasileira.webp",
+  "prop": 0.073,
+  "tom": "#a18c99",
+  "altura_foto": 22.5
  },
  {
   "titulo": "História de empresas e desenvolvimento econômico",
@@ -3318,7 +4192,11 @@
   "subarea": "Brasil",
   "isbn": "9788531406874",
   "ano": 2002,
-  "paginas": 408
+  "paginas": 408,
+  "lombada": "estante/lombadas/historia-de-empresas-e-desenvolvimento-economico.webp",
+  "prop": 0.123,
+  "tom": "#131f18",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Memória imaginativa nas lembranças de Erico Verissimo",
@@ -3328,14 +4206,22 @@
   "idioma": "português",
   "subarea": "Sociologia da cultura",
   "isbn": "9786525103266",
-  "ano": 2021
+  "ano": 2021,
+  "lombada": "estante/lombadas/memoria-imaginativa-nas-lembrancas-de-erico-veri.webp",
+  "prop": 0.052,
+  "tom": "#419ad6",
+  "altura_foto": 22
  },
  {
   "titulo": "O reformismo e a contrarrevolução: estudos sobre o Chile",
   "autor": "Ruy Mauro Marini",
   "assunto": "Ciência política",
   "editora": "Expressão Popular",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/o-reformismo-e-a-contrarrevolucao.webp",
+  "prop": 0.103,
+  "tom": "#eae2de",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Como a democracia chega ao fim",
@@ -3345,7 +4231,11 @@
   "idioma": "português",
   "isbn": "9788588808140",
   "ano": 2018,
-  "paginas": 288
+  "paginas": 288,
+  "lombada": "estante/lombadas/como-a-democracia-chega-ao-fim.webp",
+  "prop": 0.08,
+  "tom": "#c16d6a",
+  "altura_foto": 21
  },
  {
   "titulo": "Reindustrialização: para o desenvolvimento brasileiro",
@@ -3355,7 +4245,11 @@
   "idioma": "português",
   "isbn": "9786553960565",
   "ano": 2022,
-  "paginas": 178
+  "paginas": 178,
+  "lombada": "estante/lombadas/reindustrializacao.webp",
+  "prop": 0.045,
+  "tom": "#7b9792",
+  "altura_foto": 24.5
  },
  {
   "titulo": "Bitcoin: a utopia tecnocrática do dinheiro apolítico",
@@ -3366,7 +4260,11 @@
   "subarea": "Sociologia econômica",
   "isbn": "9786587233086",
   "ano": 2020,
-  "paginas": 292
+  "paginas": 292,
+  "lombada": "estante/lombadas/bitcoin.webp",
+  "prop": 0.092,
+  "tom": "#b7b1ac",
+  "altura_foto": 21
  },
  {
   "titulo": "Curso de linguística geral",
@@ -3376,7 +4274,11 @@
   "idioma": "português",
   "isbn": "9788531601026",
   "ano": 2008,
-  "paginas": 308
+  "paginas": 308,
+  "lombada": "estante/lombadas/curso-de-linguistica-geral.webp",
+  "prop": 0.065,
+  "tom": "#fcc16e",
+  "altura_foto": 25.5
  },
  {
   "titulo": "Formação das ciências sociais no Brasil",
@@ -3384,14 +4286,22 @@
   "assunto": "Sociologia",
   "editora": "LGE e Editora Unesp",
   "idioma": "português",
-  "subarea": "Pensamento social"
+  "subarea": "Pensamento social",
+  "lombada": "estante/lombadas/formacao-das-ciencias-sociais-no-brasil.webp",
+  "prop": 0.092,
+  "tom": "#f96450",
+  "altura_foto": 24
  },
  {
   "titulo": "Forças armadas e política no Brasil",
   "autor": "José Murilo de Carvalho",
   "assunto": "Ciência política",
   "editora": "Todavia",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/forcas-armadas-e-politica-no-brasil.webp",
+  "prop": 0.093,
+  "tom": "#ce4548",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Outsiders",
@@ -3401,7 +4311,11 @@
   "idioma": "francês",
   "subarea": "Sociologia da cultura",
   "isbn": "9791022610476",
-  "paginas": 386
+  "paginas": 386,
+  "lombada": "estante/lombadas/outsiders.webp",
+  "prop": 0.125,
+  "tom": "#5a4396",
+  "altura_foto": 18
  },
  {
   "titulo": "Ciladas da diferença",
@@ -3412,7 +4326,11 @@
   "subarea": "Sociologia política",
   "isbn": "9788573261349",
   "ano": 1999,
-  "paginas": 232
+  "paginas": 232,
+  "lombada": "estante/lombadas/ciladas-da-diferenca.webp",
+  "prop": 0.063,
+  "tom": "#2772c7",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Marx e Engels como historiadores da literatura",
@@ -3422,7 +4340,11 @@
   "idioma": "português",
   "isbn": "9788575595411",
   "ano": 2017,
-  "paginas": 345
+  "paginas": 345,
+  "lombada": "estante/lombadas/marx-e-engels-como-historiadores-da-literatura.webp",
+  "prop": 0.063,
+  "tom": "#595048",
+  "altura_foto": 23.5
  },
  {
   "titulo": "A teoria da alienação em Marx",
@@ -3432,14 +4354,22 @@
   "idioma": "português",
   "isbn": "9788575595442",
   "ano": 2017,
-  "paginas": 464
+  "paginas": 464,
+  "lombada": "estante/lombadas/a-teoria-da-alienacao-em-marx.webp",
+  "prop": 0.07,
+  "tom": "#6a3132",
+  "altura_foto": 23
  },
  {
   "titulo": "A teoria da alienação em Marx",
   "autor": "István Mészáros",
   "assunto": "Filosofia",
   "editora": "Boitempo",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/a-teoria-da-alienacao-em-marx-2.webp",
+  "prop": 0.077,
+  "tom": "#90968f",
+  "altura_foto": 22
  },
  {
   "titulo": "Cidadãos substituídos por algoritmos",
@@ -3447,7 +4377,11 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/cidadaos-substituidos-por-algoritmos.webp",
+  "prop": 0.083,
+  "tom": "#be9f56",
+  "altura_foto": 18.5
  },
  {
   "titulo": "A revolução coreana",
@@ -3458,7 +4392,11 @@
   "subarea": "Modernidade",
   "isbn": "9788595462533",
   "ano": 2018,
-  "paginas": 122
+  "paginas": 122,
+  "lombada": "estante/lombadas/a-revolucao-coreana.webp",
+  "prop": 0.077,
+  "tom": "#2f241c",
+  "altura_foto": 16.5
  },
  {
   "titulo": "Sermões de Quarta-feira de Cinza",
@@ -3466,14 +4404,22 @@
   "assunto": "Literatura europeia",
   "editora": "Editora da Unicamp",
   "idioma": "português",
-  "subarea": "Literatura portuguesa"
+  "subarea": "Literatura portuguesa",
+  "lombada": "estante/lombadas/sermoes-de-quarta-feira-de-cinza.webp",
+  "prop": 0.057,
+  "tom": "#cdbd84",
+  "altura_foto": 16
  },
  {
   "titulo": "Assim falou Zaratustra",
   "autor": "Friedrich Nietzsche",
   "assunto": "Filosofia",
   "editora": "Martin Claret",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/assim-falou-zaratustra.webp",
+  "prop": 0.132,
+  "tom": "#89529b",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Ciência e política: duas vocações",
@@ -3491,7 +4437,11 @@
   "autor": "François Dosse",
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/historia-do-estruturalismo.webp",
+  "prop": 0.352,
+  "tom": "#63485f",
+  "altura_foto": 21
  },
  {
   "titulo": "O estruturalismo e a miséria da razão",
@@ -3500,7 +4450,11 @@
   "editora": "Expressão Popular",
   "idioma": "português",
   "isbn": "9788577431526",
-  "paginas": 224
+  "paginas": 224,
+  "lombada": "estante/lombadas/o-estruturalismo-e-a-miseria-da-razao.webp",
+  "prop": 0.067,
+  "tom": "#bfbdbe",
+  "altura_foto": 20.5
  },
  {
   "titulo": "A sociologia urbana de Robert E. Park",
@@ -3510,7 +4464,11 @@
   "idioma": "português",
   "subarea": "Sociologia urbana",
   "isbn": "9788571084216",
-  "ano": 2018
+  "ano": 2018,
+  "lombada": "estante/lombadas/a-sociologia-urbana-de-robert-e-park.webp",
+  "prop": 0.057,
+  "tom": "#8d3429",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Estrutura urbana e ecologia humana",
@@ -3521,7 +4479,11 @@
   "subarea": "Sociologia urbana",
   "isbn": "9788573261325",
   "ano": 1999,
-  "paginas": 303
+  "paginas": 303,
+  "lombada": "estante/lombadas/estrutura-urbana-e-ecologia-humana.webp",
+  "prop": 0.105,
+  "tom": "#161b5f",
+  "altura_foto": 20.5
  },
  {
   "titulo": "L'école de Chicago",
@@ -3539,14 +4501,22 @@
   "autor": "Thomas Hobbes",
   "assunto": "Filosofia",
   "editora": "Edipro",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/leviata.webp",
+  "prop": 0.175,
+  "tom": "#f1e3b1",
+  "altura_foto": 25
  },
  {
   "titulo": "Coronelismo, enxada e voto",
   "autor": "Victor Nunes Leal",
   "assunto": "Ciência política",
   "editora": "Companhia das Letras",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/coronelismo-enxada-e-voto.webp",
+  "prop": 0.105,
+  "tom": "#e9de4b",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Estado e democracia",
@@ -3556,14 +4526,22 @@
   "idioma": "português",
   "isbn": "9788537819012",
   "ano": 2021,
-  "paginas": 304
+  "paginas": 304,
+  "lombada": "estante/lombadas/estado-e-democracia.webp",
+  "prop": 0.09,
+  "tom": "#d6a777",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Elementos do estilo tipográfico",
   "autor": "Robert Bringhurst",
   "assunto": "Artes",
   "editora": "Ubu Editora",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/elementos-do-estilo-tipografico.webp",
+  "prop": 0.127,
+  "tom": "#9a1822",
+  "altura_foto": 25.5
  },
  {
   "titulo": "O poder no pensamento social",
@@ -3574,7 +4552,11 @@
   "subarea": "Sociologia política",
   "isbn": "9788570416940",
   "ano": 2008,
-  "paginas": 184
+  "paginas": 184,
+  "lombada": "estante/lombadas/o-poder-no-pensamento-social.webp",
+  "prop": 0.057,
+  "tom": "#324339",
+  "altura_foto": 25.5
  },
  {
   "titulo": "Sociologia das religiões",
@@ -3582,7 +4564,11 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/sociologia-das-religioes.webp",
+  "prop": 0.043,
+  "tom": "#0f0c0b",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Racismo estrutural",
@@ -3593,7 +4579,11 @@
   "subarea": "Estratificação social",
   "isbn": "9788598349749",
   "ano": 2019,
-  "paginas": 255
+  "paginas": 255,
+  "lombada": "estante/lombadas/racismo-estrutural.webp",
+  "prop": 0.085,
+  "tom": "#a5c190",
+  "altura_foto": 16
  },
  {
   "titulo": "Pedagogia socialista: legado da revolução de 1917 e desafios atuais",
@@ -3601,7 +4591,11 @@
   "assunto": "Sociologia",
   "editora": "Expressão Popular",
   "idioma": "português",
-  "subarea": "Sociologia da educação"
+  "subarea": "Sociologia da educação",
+  "lombada": "estante/lombadas/pedagogia-socialista.webp",
+  "prop": 0.095,
+  "tom": "#dddcdb",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Pedagogia da autonomia",
@@ -3612,14 +4606,22 @@
   "subarea": "Sociologia da educação",
   "isbn": "9786555480337",
   "ano": 2021,
-  "paginas": 191
+  "paginas": 191,
+  "lombada": "estante/lombadas/pedagogia-da-autonomia.webp",
+  "prop": 0.045,
+  "tom": "#bed0d5",
+  "altura_foto": 20
  },
  {
   "titulo": "Marxismo e filosofia da linguagem",
   "autor": "Valentin Volóchinov",
   "assunto": "Linguística",
   "editora": "Editora 34",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/marxismo-e-filosofia-da-linguagem.webp",
+  "prop": 0.103,
+  "tom": "#a5aaac",
+  "altura_foto": 21
  },
  {
   "titulo": "Teorias da etnicidade",
@@ -3629,14 +4631,22 @@
   "idioma": "português",
   "isbn": "9788571391956",
   "ano": 1997,
-  "paginas": 264
+  "paginas": 264,
+  "lombada": "estante/lombadas/teorias-da-etnicidade.webp",
+  "prop": 0.087,
+  "tom": "#dbdad9",
+  "altura_foto": 21
  },
  {
   "titulo": "Símbolos que representam a si mesmos",
   "autor": "Roy Wagner",
   "assunto": "Antropologia",
   "editora": "Editora Unesp",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/simbolos-que-representam-a-si-mesmos.webp",
+  "prop": 0.062,
+  "tom": "#d6c8af",
+  "altura_foto": 21.5
  },
  {
   "titulo": "As realidades invisíveis",
@@ -3647,7 +4657,11 @@
   "subarea": "Romance",
   "isbn": "9781095409459",
   "ano": 2019,
-  "paginas": 432
+  "paginas": 432,
+  "lombada": "estante/lombadas/as-realidades-invisiveis.webp",
+  "prop": 0.122,
+  "tom": "#5d5854",
+  "altura_foto": 25.5
  },
  {
   "titulo": "Entre o fogo cruzado e o campo minado",
@@ -3657,7 +4671,11 @@
   "idioma": "português",
   "subarea": "Sociologia urbana",
   "isbn": "9788571084773",
-  "ano": 2023
+  "ano": 2023,
+  "lombada": "estante/lombadas/entre-o-fogo-cruzado-e-o-campo-minado.webp",
+  "prop": 0.145,
+  "tom": "#4a1518",
+  "altura_foto": 26
  },
  {
   "titulo": "O banquete",
@@ -3682,7 +4700,11 @@
   "assunto": "Literatura brasileira",
   "editora": "Martin Claret",
   "idioma": "português",
-  "subarea": "Romance"
+  "subarea": "Romance",
+  "lombada": "estante/lombadas/dom-casmurro.webp",
+  "prop": 0.047,
+  "tom": "#b4b29e",
+  "altura_foto": 16
  },
  {
   "titulo": "O existencialismo é um humanismo",
@@ -3692,7 +4714,11 @@
   "idioma": "português",
   "isbn": "9788532666826",
   "ano": 2023,
-  "paginas": 53
+  "paginas": 53,
+  "lombada": "estante/lombadas/o-existencialismo-e-um-humanismo.webp",
+  "prop": 0.03,
+  "tom": "#232730",
+  "altura_foto": 16.5
  },
  {
   "titulo": "A arte da guerra",
@@ -3702,7 +4728,11 @@
   "idioma": "português",
   "isbn": "9788532645739",
   "ano": 2011,
-  "paginas": 53
+  "paginas": 53,
+  "lombada": "estante/lombadas/a-arte-da-guerra.webp",
+  "prop": 0.04,
+  "tom": "#4b494e",
+  "altura_foto": 16.5
  },
  {
   "titulo": "O conceito de angústia",
@@ -3712,7 +4742,11 @@
   "idioma": "português",
   "isbn": "9788532655370",
   "ano": 2017,
-  "paginas": 218
+  "paginas": 218,
+  "lombada": "estante/lombadas/o-conceito-de-angustia.webp",
+  "prop": 0.083,
+  "tom": "#24262e",
+  "altura_foto": 16.5
  },
  {
   "titulo": "O anticristo",
@@ -3722,14 +4756,22 @@
   "idioma": "português",
   "isbn": "9788525422859",
   "ano": 2008,
-  "paginas": 128
+  "paginas": 128,
+  "lombada": "estante/lombadas/o-anticristo.webp",
+  "prop": 0.045,
+  "tom": "#8ba5bf",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Humano, demasiado humano",
   "autor": "Friedrich Nietzsche",
   "assunto": "Filosofia",
   "editora": "Companhia de Bolso",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/humano-demasiado-humano.webp",
+  "prop": 0.087,
+  "tom": "#d8d6d3",
+  "altura_foto": 18
  },
  {
   "titulo": "O nascimento da tragédia",
@@ -3739,21 +4781,33 @@
   "idioma": "português",
   "isbn": "9788554516697",
   "ano": 2020,
-  "paginas": 229
+  "paginas": 229,
+  "lombada": "estante/lombadas/o-nascimento-da-tragedia.webp",
+  "prop": 0.052,
+  "tom": "#dad9d9",
+  "altura_foto": 18
  },
  {
   "titulo": "Ecce homo",
   "autor": "Friedrich Nietzsche",
   "assunto": "Filosofia",
   "editora": "Companhia de Bolso",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/ecce-homo.webp",
+  "prop": 0.045,
+  "tom": "#d6d5d4",
+  "altura_foto": 18
  },
  {
   "titulo": "Genealogia da moral",
   "autor": "Friedrich Nietzsche",
   "assunto": "Filosofia",
   "editora": "Companhia de Bolso",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/genealogia-da-moral.webp",
+  "prop": 0.062,
+  "tom": "#c4bbb9",
+  "altura_foto": 18
  },
  {
   "titulo": "A gaia ciência",
@@ -3763,7 +4817,11 @@
   "idioma": "português",
   "isbn": "9788535920666",
   "ano": 2012,
-  "paginas": 344
+  "paginas": 344,
+  "lombada": "estante/lombadas/a-gaia-ciencia.webp",
+  "prop": 0.092,
+  "tom": "#c9c6c3",
+  "altura_foto": 18
  },
  {
   "titulo": "Crepúsculo dos ídolos",
@@ -3772,7 +4830,11 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "isbn": "9788532648334",
-  "ano": 2014
+  "ano": 2014,
+  "lombada": "estante/lombadas/crepusculo-dos-idolos.webp",
+  "prop": 0.05,
+  "tom": "#4f485b",
+  "altura_foto": 18
  },
  {
   "titulo": "Além do bem e do mal",
@@ -3781,21 +4843,33 @@
   "editora": "Editora Vozes",
   "idioma": "português",
   "isbn": "9788532642875",
-  "ano": 2017
+  "ano": 2017,
+  "lombada": "estante/lombadas/alem-do-bem-e-do-mal.webp",
+  "prop": 0.088,
+  "tom": "#272630",
+  "altura_foto": 18
  },
  {
   "titulo": "História, natureza, trabalho e educação",
   "autor": "Karl Marx e Friedrich Engels",
   "assunto": "Filosofia",
   "editora": "Expressão Popular",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/historia-natureza-trabalho-e-educacao.webp",
+  "prop": 0.175,
+  "tom": "#afb0ba",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Cartas sobre O capital",
   "autor": "Karl Marx e Friedrich Engels",
   "assunto": "Economia política",
   "editora": "Expressão Popular",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/cartas-sobre-o-capital.webp",
+  "prop": 0.122,
+  "tom": "#bc8d90",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Dance of the Dialectic: Steps in Marx's Method",
@@ -3805,28 +4879,44 @@
   "idioma": "inglês",
   "isbn": "9780252071188",
   "ano": 2003,
-  "paginas": 252
+  "paginas": 252,
+  "lombada": "estante/lombadas/dance-of-the-dialectic.webp",
+  "prop": 0.063,
+  "tom": "#a3b1ad",
+  "altura_foto": 23
  },
  {
   "titulo": "Capital: essência e aparência",
   "autor": "Reinaldo Carcanholo",
   "assunto": "Economia política",
   "editora": "Expressão Popular",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/capital.webp",
+  "prop": 0.047,
+  "tom": "#787d77",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Dicionário de economia política marxista",
   "autor": "Ben Fine e Alfredo Saad Filho",
   "assunto": "Economia política",
   "editora": "Expressão Popular",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/dicionario-de-economia-politica-marxista.webp",
+  "prop": 0.125,
+  "tom": "#d69682",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Ensaio sobre a teoria do dinheiro de Marx",
   "autor": "Isaak I. Rubin",
   "assunto": "Economia política",
   "editora": "",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/ensaio-sobre-a-teoria-do-dinheiro-de-marx.webp",
+  "prop": 0.052,
+  "tom": "#a4b79b",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Economia política: uma introdução crítica",
@@ -3836,7 +4926,11 @@
   "idioma": "português",
   "isbn": "9786555550771",
   "ano": 2021,
-  "paginas": 312
+  "paginas": 312,
+  "lombada": "estante/lombadas/economia-politica.webp",
+  "prop": 0.057,
+  "tom": "#c0413e",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Friedrich Engels: uma biografia",
@@ -3847,7 +4941,11 @@
   "subarea": "Modernidade",
   "isbn": "9786557170267",
   "ano": 2020,
-  "paginas": 504
+  "paginas": 504,
+  "lombada": "estante/lombadas/friedrich-engels.webp",
+  "prop": 0.082,
+  "tom": "#d9d5d2",
+  "altura_foto": 23
  },
  {
   "titulo": "A teoria comunista do direito",
@@ -3857,7 +4955,11 @@
   "idioma": "português",
   "isbn": "9786588470374",
   "ano": 2021,
-  "paginas": 313
+  "paginas": 313,
+  "lombada": "estante/lombadas/a-teoria-comunista-do-direito.webp",
+  "prop": 0.068,
+  "tom": "#d3734b",
+  "altura_foto": 23
  },
  {
   "titulo": "Marxismo como ciência social",
@@ -3865,7 +4967,11 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/marxismo-como-ciencia-social.webp",
+  "prop": 0.05,
+  "tom": "#bc8660",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Mulheres, cultura e política",
@@ -3876,14 +4982,22 @@
   "subarea": "Sociologia política",
   "isbn": "9788575595701",
   "ano": 2017,
-  "paginas": 253
+  "paginas": 253,
+  "lombada": "estante/lombadas/mulheres-cultura-e-politica.webp",
+  "prop": 0.043,
+  "tom": "#2f1a16",
+  "altura_foto": 23
  },
  {
   "titulo": "Os marxistas e a arte",
   "autor": "Leandro Konder",
   "assunto": "Filosofia",
   "editora": "Expressão Popular",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/os-marxistas-e-a-arte.webp",
+  "prop": 0.048,
+  "tom": "#141413",
+  "altura_foto": 23
  },
  {
   "titulo": "Cadernos do cárcere, vol. 1",
@@ -3893,7 +5007,11 @@
   "idioma": "português",
   "isbn": "9786558021100",
   "ano": 2023,
-  "paginas": 564
+  "paginas": 564,
+  "lombada": "estante/lombadas/cadernos-do-carcere-vol-1.webp",
+  "prop": 0.145,
+  "tom": "#24231c",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Sentido da dialética",
@@ -3903,7 +5021,11 @@
   "idioma": "português",
   "isbn": "9788532650238",
   "ano": 2015,
-  "paginas": 370
+  "paginas": 370,
+  "lombada": "estante/lombadas/sentido-da-dialetica.webp",
+  "prop": 0.093,
+  "tom": "#1d1b32",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Grundrisse",
@@ -3913,21 +5035,33 @@
   "idioma": "português",
   "isbn": "9788575593547",
   "ano": 2015,
-  "paginas": 706
+  "paginas": 706,
+  "lombada": "estante/lombadas/grundrisse.webp",
+  "prop": 0.168,
+  "tom": "#675e5e",
+  "altura_foto": 23.5
  },
  {
   "titulo": "O capital, livro I",
   "autor": "Karl Marx",
   "assunto": "Economia política",
   "editora": "Boitempo",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/o-capital-livro-i.webp",
+  "prop": 0.195,
+  "tom": "#272928",
+  "altura_foto": 23.5
  },
  {
   "titulo": "A ideologia alemã",
   "autor": "Karl Marx e Friedrich Engels",
   "assunto": "Filosofia",
   "editora": "Expressão Popular",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/a-ideologia-alema.webp",
+  "prop": 0.048,
+  "tom": "#e3e3df",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Os despossuídos",
@@ -3937,14 +5071,22 @@
   "idioma": "português",
   "isbn": "9788575595428",
   "ano": 2017,
-  "paginas": 174
+  "paginas": 174,
+  "lombada": "estante/lombadas/os-despossuidos.webp",
+  "prop": 0.045,
+  "tom": "#b76441",
+  "altura_foto": 23
  },
  {
   "titulo": "Miséria da filosofia",
   "autor": "Karl Marx",
   "assunto": "Filosofia",
   "editora": "Boitempo",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/miseria-da-filosofia.webp",
+  "prop": 0.057,
+  "tom": "#bd7b83",
+  "altura_foto": 23
  },
  {
   "titulo": "Crítica do programa de Gotha",
@@ -3954,7 +5096,11 @@
   "idioma": "português",
   "isbn": "9788575592175",
   "ano": 2015,
-  "paginas": 149
+  "paginas": 149,
+  "lombada": "estante/lombadas/critica-do-programa-de-gotha.webp",
+  "prop": 0.04,
+  "tom": "#d2c45e",
+  "altura_foto": 23
  },
  {
   "titulo": "Sobre a questão judaica",
@@ -3964,28 +5110,44 @@
   "idioma": "português",
   "isbn": "9788575591444",
   "ano": 2010,
-  "paginas": 145
+  "paginas": 145,
+  "lombada": "estante/lombadas/sobre-a-questao-judaica.webp",
+  "prop": 0.048,
+  "tom": "#eb8e23",
+  "altura_foto": 23
  },
  {
   "titulo": "Diferença entre a filosofia da natureza de Demócrito e a de Epicuro",
   "autor": "Karl Marx",
   "assunto": "Filosofia",
   "editora": "Boitempo",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/diferenca-entre-a-filosofia-da-natureza-de-democ.webp",
+  "prop": 0.042,
+  "tom": "#f8bda3",
+  "altura_foto": 23
  },
  {
   "titulo": "Manifesto comunista e Teses de abril",
   "autor": "Karl Marx, Friedrich Engels e Vladímir Ilitch Lênin",
   "assunto": "Ciência política",
   "editora": "Boitempo",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/manifesto-comunista-e-teses-de-abril.webp",
+  "prop": 0.033,
+  "tom": "#f8b684",
+  "altura_foto": 22.5
  },
  {
   "titulo": "O 18 de brumário de Luís Bonaparte",
   "autor": "Karl Marx",
   "assunto": "Ciência política",
   "editora": "Boitempo",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/o-18-de-brumario-de-luis-bonaparte.webp",
+  "prop": 0.05,
+  "tom": "#e584b0",
+  "altura_foto": 23
  },
  {
   "titulo": "Crítica da filosofia do direito de Hegel",
@@ -3995,7 +5157,11 @@
   "idioma": "português",
   "isbn": "9788575590645",
   "ano": 2005,
-  "paginas": 176
+  "paginas": 176,
+  "lombada": "estante/lombadas/critica-da-filosofia-do-direito-de-hegel.webp",
+  "prop": 0.047,
+  "tom": "#3bb0ea",
+  "altura_foto": 23
  },
  {
   "titulo": "Manuscritos econômico-filosóficos",
@@ -4005,7 +5171,11 @@
   "idioma": "português",
   "isbn": "9788575592014",
   "ano": 2015,
-  "paginas": 192
+  "paginas": 192,
+  "lombada": "estante/lombadas/manuscritos-economico-filosoficos.webp",
+  "prop": 0.052,
+  "tom": "#3298b2",
+  "altura_foto": 23
  },
  {
   "titulo": "As lutas de classes na França",
@@ -4015,7 +5185,11 @@
   "idioma": "português",
   "isbn": "9788575592946",
   "ano": 2015,
-  "paginas": 295
+  "paginas": 295,
+  "lombada": "estante/lombadas/as-lutas-de-classes-na-franca.webp",
+  "prop": 0.057,
+  "tom": "#261373",
+  "altura_foto": 23
  },
  {
   "titulo": "Lutas de classes na Alemanha",
@@ -4025,7 +5199,11 @@
   "idioma": "português",
   "isbn": "9788575591994",
   "ano": 2015,
-  "paginas": 96
+  "paginas": 96,
+  "lombada": "estante/lombadas/lutas-de-classes-na-alemanha.webp",
+  "prop": 0.03,
+  "tom": "#6493a8",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A origem da família, da propriedade privada e do Estado",
@@ -4034,14 +5212,22 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575596821",
-  "ano": 2022
+  "ano": 2022,
+  "lombada": "estante/lombadas/a-origem-da-familia-da-propriedade-privada-e-do-.webp",
+  "prop": 0.06,
+  "tom": "#734189",
+  "altura_foto": 23
  },
  {
   "titulo": "Anti-Dühring",
   "autor": "Friedrich Engels",
   "assunto": "Filosofia",
   "editora": "Boitempo",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/anti-duhring.webp",
+  "prop": 0.105,
+  "tom": "#797ebd",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Dialética da natureza",
@@ -4051,7 +5237,11 @@
   "idioma": "português",
   "isbn": "9786557170243",
   "ano": 2020,
-  "paginas": 392
+  "paginas": 392,
+  "lombada": "estante/lombadas/dialetica-da-natureza.webp",
+  "prop": 0.1,
+  "tom": "#169a9e",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A arte da pesquisa",
@@ -4062,7 +5252,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9788533612228",
   "ano": 2000,
-  "paginas": 351
+  "paginas": 351,
+  "lombada": "estante/lombadas/a-arte-da-pesquisa.webp",
+  "prop": 0.132,
+  "tom": "#a3c1c6",
+  "altura_foto": 21.5
  },
  {
   "titulo": "La cadre-analyse d'Erving Goffman",
@@ -4073,7 +5267,11 @@
   "subarea": "Teoria social",
   "isbn": "9782271122339",
   "ano": 2020,
-  "paginas": 168
+  "paginas": 168,
+  "lombada": "estante/lombadas/la-cadre-analyse-d-erving-goffman.webp",
+  "prop": 0.057,
+  "tom": "#d8dada",
+  "altura_foto": 21.5
  },
  {
   "titulo": "A embalagem do sistema",
@@ -4084,7 +5282,11 @@
   "subarea": "Sociologia da cultura",
   "isbn": "9788531415111",
   "ano": 2015,
-  "paginas": 206
+  "paginas": 206,
+  "lombada": "estante/lombadas/a-embalagem-do-sistema.webp",
+  "prop": 0.055,
+  "tom": "#d9dbdb",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Bibliografia e a sociologia dos textos",
@@ -4092,7 +5294,11 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/bibliografia-e-a-sociologia-dos-textos.webp",
+  "prop": 0.052,
+  "tom": "#76685e",
+  "altura_foto": 21
  },
  {
   "titulo": "Coerção, capital e Estados europeus",
@@ -4103,7 +5309,11 @@
   "subarea": "Sociologia política",
   "isbn": "9788531403521",
   "ano": 1996,
-  "paginas": 368
+  "paginas": 368,
+  "lombada": "estante/lombadas/coercao-capital-e-estados-europeus.webp",
+  "prop": 0.08,
+  "tom": "#c58a58",
+  "altura_foto": 26.5
  },
  {
   "titulo": "La desigualdad persistente",
@@ -4114,7 +5324,11 @@
   "subarea": "Estratificação social",
   "isbn": "9789875000490",
   "ano": 2000,
-  "paginas": 302
+  "paginas": 302,
+  "lombada": "estante/lombadas/la-desigualdad-persistente.webp",
+  "prop": 0.08,
+  "tom": "#1b181b",
+  "altura_foto": 23.5
  },
  {
   "titulo": "A teoria das seleções cultural e social",
@@ -4125,7 +5339,11 @@
   "subarea": "Teoria social",
   "isbn": "9788532659439",
   "ano": 2018,
-  "paginas": 552
+  "paginas": 552,
+  "lombada": "estante/lombadas/a-teoria-das-selecoes-cultural-e-social.webp",
+  "prop": 0.065,
+  "tom": "#9e6da4",
+  "altura_foto": 24.5
  },
  {
   "titulo": "O processo civilizador, vol. 2",
@@ -4136,7 +5354,11 @@
   "subarea": "Teoria social",
   "isbn": "9788571102576",
   "ano": 2010,
-  "paginas": 307
+  "paginas": 307,
+  "lombada": "estante/lombadas/o-processo-civilizador-vol-2.webp",
+  "prop": 0.083,
+  "tom": "#5a5752",
+  "altura_foto": 25
  },
  {
   "titulo": "Crítica à razão dualista / O ornitorrinco",
@@ -4146,14 +5368,22 @@
   "idioma": "português",
   "isbn": "9788575591864",
   "ano": 2015,
-  "paginas": 143
+  "paginas": 143,
+  "lombada": "estante/lombadas/critica-a-razao-dualista-o-ornitorrinco.webp",
+  "prop": 0.047,
+  "tom": "#cb9ab6",
+  "altura_foto": 25
  },
  {
   "titulo": "Cadernos de Paris & Manuscritos econômico-filosóficos de 1844",
   "autor": "Karl Marx",
   "assunto": "Filosofia",
   "editora": "Expressão Popular",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/cadernos-de-paris-manuscritos-economico-filosofi.webp",
+  "prop": 0.113,
+  "tom": "#c7cccf",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A ecologia de Marx",
@@ -4163,7 +5393,11 @@
   "idioma": "português",
   "isbn": "9788520005477",
   "ano": 2005,
-  "paginas": 432
+  "paginas": 432,
+  "lombada": "estante/lombadas/a-ecologia-de-marx.webp",
+  "prop": 0.108,
+  "tom": "#40533a",
+  "altura_foto": 25
  },
  {
   "titulo": "Democracia e luta de classes",
@@ -4173,7 +5407,11 @@
   "idioma": "português",
   "isbn": "9788575597378",
   "ano": 2019,
-  "paginas": 286
+  "paginas": 286,
+  "lombada": "estante/lombadas/democracia-e-luta-de-classes.webp",
+  "prop": 0.063,
+  "tom": "#d8d3c6",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Cadernos filosóficos",
@@ -4183,7 +5421,11 @@
   "idioma": "português",
   "isbn": "9788575596418",
   "ano": 2023,
-  "paginas": 424
+  "paginas": 424,
+  "lombada": "estante/lombadas/cadernos-filosoficos.webp",
+  "prop": 0.117,
+  "tom": "#dad387",
+  "altura_foto": 23
  },
  {
   "titulo": "O Estado e a revolução",
@@ -4192,7 +5434,11 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575595749",
-  "ano": 2021
+  "ano": 2021,
+  "lombada": "estante/lombadas/o-estado-e-a-revolucao.webp",
+  "prop": 0.068,
+  "tom": "#d4c928",
+  "altura_foto": 23
  },
  {
   "titulo": "O que fazer?",
@@ -4202,7 +5448,11 @@
   "idioma": "português",
   "isbn": "9788575597668",
   "ano": 2020,
-  "paginas": 308
+  "paginas": 308,
+  "lombada": "estante/lombadas/o-que-fazer.webp",
+  "prop": 0.068,
+  "tom": "#bc4f75",
+  "altura_foto": 23
  },
  {
   "titulo": "Analyzing Social Networks (2ª ed.)",
@@ -4212,7 +5462,11 @@
   "idioma": "inglês",
   "subarea": "Análise de redes",
   "isbn": "9781526418463",
-  "ano": 2018
+  "ano": 2018,
+  "lombada": "estante/lombadas/analyzing-social-networks.webp",
+  "prop": 0.088,
+  "tom": "#45464b",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Exploratory Social Network Analysis with Pajek",
@@ -4223,7 +5477,11 @@
   "subarea": "Análise de redes",
   "isbn": "9781108474146",
   "ano": 2018,
-  "paginas": 487
+  "paginas": 487,
+  "lombada": "estante/lombadas/exploratory-social-network-analysis-with-pajek.webp",
+  "prop": 0.14,
+  "tom": "#575c5f",
+  "altura_foto": 23
  },
  {
   "titulo": "Métodos estruturalistas nas ciências sociais",
@@ -4231,7 +5489,11 @@
   "assunto": "Métodos",
   "editora": "Tempo Brasileiro",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/metodos-estruturalistas-nas-ciencias-sociais.webp",
+  "prop": 0.083,
+  "tom": "#bb8847",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Redes e sociologia econômica",
@@ -4242,7 +5504,11 @@
   "subarea": "Sociologia econômica",
   "isbn": "9788576001485",
   "ano": 2009,
-  "paginas": 336
+  "paginas": 336,
+  "lombada": "estante/lombadas/redes-e-sociologia-economica.webp",
+  "prop": 0.075,
+  "tom": "#4d4748",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Redes sociais, segregação e pobreza",
@@ -4253,7 +5519,11 @@
   "subarea": "Estratificação social",
   "isbn": "9788539300129",
   "ano": 2010,
-  "paginas": 215
+  "paginas": 215,
+  "lombada": "estante/lombadas/redes-sociais-segregacao-e-pobreza.webp",
+  "prop": 0.047,
+  "tom": "#df7036",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Introdução à pesquisa qualitativa",
@@ -4264,7 +5534,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9788536318523",
   "ano": 2008,
-  "paginas": 405
+  "paginas": 405,
+  "lombada": "estante/lombadas/introducao-a-pesquisa-qualitativa.webp",
+  "prop": 0.087,
+  "tom": "#334365",
+  "altura_foto": 24.5
  },
  {
   "titulo": "Leitura e escrita de textos argumentativos",
@@ -4274,14 +5548,22 @@
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
   "isbn": "9788531417375",
-  "paginas": 356
+  "paginas": 356,
+  "lombada": "estante/lombadas/leitura-e-escrita-de-textos-argumentativos.webp",
+  "prop": 0.083,
+  "tom": "#dfdfe0",
+  "altura_foto": 27
  },
  {
   "titulo": "Política comparada: teoria e método",
   "autor": "Renato Perissinotto, João Carlos Amoroso Botelho, Bruno Bolognesi, Mariana Batista e Manoel Leonardo Santos",
   "assunto": "Ciência política",
   "editora": "EdUERJ",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/politica-comparada.webp",
+  "prop": 0.182,
+  "tom": "#95b1c2",
+  "altura_foto": 25.5
  },
  {
   "titulo": "Metodologia científica em ciências sociais",
@@ -4289,7 +5571,11 @@
   "assunto": "Métodos",
   "editora": "Atlas",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/metodologia-cientifica-em-ciencias-sociais.webp",
+  "prop": 0.08,
+  "tom": "#baa363",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Metodologia da pesquisa em ciências sociais",
@@ -4300,7 +5586,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9788512603407",
   "ano": 1979,
-  "paginas": 378
+  "paginas": 378,
+  "lombada": "estante/lombadas/metodologia-da-pesquisa-em-ciencias-sociais.webp",
+  "prop": 0.113,
+  "tom": "#aea96e",
+  "altura_foto": 22
  },
  {
   "titulo": "O método em sociologia",
@@ -4311,7 +5601,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9788515025954",
   "ano": 2004,
-  "paginas": 193
+  "paginas": 193,
+  "lombada": "estante/lombadas/o-metodo-em-sociologia.webp",
+  "prop": 0.045,
+  "tom": "#9b6e4e",
+  "altura_foto": 17
  },
  {
   "titulo": "Métodos de investigação sociológica",
@@ -4319,7 +5613,11 @@
   "assunto": "Métodos",
   "editora": "Zahar",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/metodos-de-investigacao-sociologica.webp",
+  "prop": 0.072,
+  "tom": "#2b3018",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Os métodos da sociologia",
@@ -4327,7 +5625,11 @@
   "assunto": "Métodos",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/os-metodos-da-sociologia.webp",
+  "prop": 0.038,
+  "tom": "#bdab8c",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Pesquisa social",
@@ -4335,7 +5637,11 @@
   "assunto": "Métodos",
   "editora": "",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/pesquisa-social.webp",
+  "prop": 0.085,
+  "tom": "#cfc7b1",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Pesquisa social: introdução às suas técnicas",
@@ -4343,7 +5649,11 @@
   "assunto": "Métodos",
   "editora": "Companhia Editora Nacional",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/pesquisa-social-2.webp",
+  "prop": 0.065,
+  "tom": "#cebda5",
+  "altura_foto": 21
  },
  {
   "titulo": "Ferramentas para o pesquisador iniciante",
@@ -4351,7 +5661,11 @@
   "assunto": "Métodos",
   "editora": "WMF Martins Fontes",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/ferramentas-para-o-pesquisador-iniciante.webp",
+  "prop": 0.097,
+  "tom": "#a19f9c",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Definições",
@@ -4361,7 +5675,11 @@
   "idioma": "português",
   "isbn": "9788531601064",
   "ano": 1974,
-  "paginas": 136
+  "paginas": 136,
+  "lombada": "estante/lombadas/definicoes.webp",
+  "prop": 0.058,
+  "tom": "#ccc0aa",
+  "altura_foto": 20
  },
  {
   "titulo": "Etnografia: princípios em prática",
@@ -4372,7 +5690,11 @@
   "subarea": "Etnografia",
   "isbn": "9786557135358",
   "ano": 2022,
-  "paginas": 581
+  "paginas": 581,
+  "lombada": "estante/lombadas/etnografia.webp",
+  "prop": 0.098,
+  "tom": "#c3c6c8",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Data Analysis in Qualitative Research",
@@ -4383,7 +5705,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9780226817729",
   "ano": 2022,
-  "paginas": 202
+  "paginas": 202,
+  "lombada": "estante/lombadas/data-analysis-in-qualitative-research.webp",
+  "prop": 0.065,
+  "tom": "#48888d",
+  "altura_foto": 24.5
  },
  {
   "titulo": "Histoire et histoires de vie",
@@ -4394,7 +5720,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9782336000251",
   "ano": 2013,
-  "paginas": 149
+  "paginas": 149,
+  "lombada": "estante/lombadas/histoire-et-histoires-de-vie.webp",
+  "prop": 0.04,
+  "tom": "#96344e",
+  "altura_foto": 25
  },
  {
   "titulo": "Etnografias urbanas",
@@ -4405,7 +5735,11 @@
   "subarea": "Etnografia",
   "isbn": "9788532665980",
   "ano": 2023,
-  "paginas": 241
+  "paginas": 241,
+  "lombada": "estante/lombadas/etnografias-urbanas.webp",
+  "prop": 0.083,
+  "tom": "#2c2727",
+  "altura_foto": 21
  },
  {
   "titulo": "Evidências",
@@ -4416,7 +5750,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9786557824498",
   "ano": 2022,
-  "paginas": 366
+  "paginas": 366,
+  "lombada": "estante/lombadas/evidencias.webp",
+  "prop": 0.133,
+  "tom": "#b01d14",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Introdução elementar às técnicas do cálculo diferencial e integral",
@@ -4424,7 +5762,11 @@
   "assunto": "Métodos",
   "editora": "",
   "idioma": "português",
-  "subarea": "Métodos estatísticos"
+  "subarea": "Métodos estatísticos",
+  "lombada": "estante/lombadas/introducao-elementar-as-tecnicas-do-calculo-dife.webp",
+  "prop": 0.03,
+  "tom": "#711817",
+  "altura_foto": 24
  },
  {
   "titulo": "A pesquisa qualitativa: enfoques epistemológicos e metodológicos",
@@ -4435,7 +5777,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9788532636812",
   "ano": 2008,
-  "paginas": 464
+  "paginas": 464,
+  "lombada": "estante/lombadas/a-pesquisa-qualitativa.webp",
+  "prop": 0.1,
+  "tom": "#292c56",
+  "altura_foto": 23
  },
  {
   "titulo": "Manual de pesquisa qualitativa",
@@ -4445,7 +5791,11 @@
   "idioma": "português",
   "subarea": "Desenho de pesquisa",
   "isbn": "9788532655028",
-  "ano": 2017
+  "ano": 2017,
+  "lombada": "estante/lombadas/manual-de-pesquisa-qualitativa.webp",
+  "prop": 0.085,
+  "tom": "#32363a",
+  "altura_foto": 23
  },
  {
   "titulo": "Inferência estatística",
@@ -4456,7 +5806,11 @@
   "subarea": "Métodos estatísticos",
   "isbn": "9788522126521",
   "ano": 2010,
-  "paginas": 588
+  "paginas": 588,
+  "lombada": "estante/lombadas/inferencia-estatistica.webp",
+  "prop": 0.118,
+  "tom": "#1b1d2a",
+  "altura_foto": 26.5
  },
  {
   "titulo": "Métodos quantitativos em ciência política",
@@ -4467,7 +5821,11 @@
   "subarea": "Métodos estatísticos",
   "isbn": "9788522701155",
   "ano": 2019,
-  "paginas": 244
+  "paginas": 244,
+  "lombada": "estante/lombadas/metodos-quantitativos-em-ciencia-politica.webp",
+  "prop": 0.073,
+  "tom": "#cfcccb",
+  "altura_foto": 21
  },
  {
   "titulo": "Análise de dados através de métodos de estatística multivariada",
@@ -4478,7 +5836,11 @@
   "subarea": "Métodos estatísticos",
   "isbn": "9788570414519",
   "ano": 2005,
-  "paginas": 308
+  "paginas": 308,
+  "lombada": "estante/lombadas/analise-de-dados-atraves-de-metodos-de-estatisti.webp",
+  "prop": 0.062,
+  "tom": "#2090aa",
+  "altura_foto": 27
  },
  {
   "titulo": "O que é a grounded theory?",
@@ -4486,7 +5848,11 @@
   "assunto": "Métodos",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/o-que-e-a-grounded-theory.webp",
+  "prop": 0.062,
+  "tom": "#76705f",
+  "altura_foto": 21
  },
  {
   "titulo": "Noções de probabilidade e estatística",
@@ -4497,14 +5863,22 @@
   "subarea": "Métodos estatísticos",
   "isbn": "9788531406775",
   "ano": 2002,
-  "paginas": 420
+  "paginas": 420,
+  "lombada": "estante/lombadas/nocoes-de-probabilidade-e-estatistica.webp",
+  "prop": 0.117,
+  "tom": "#e1ddd7",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Lógica matemática",
   "autor": "Rogério Augusto dos Santos Fajardo",
   "assunto": "Filosofia",
   "editora": "Edusp",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/logica-matematica.webp",
+  "prop": 0.06,
+  "tom": "#e7e6e6",
+  "altura_foto": 23
  },
  {
   "titulo": "Amostragem probabilística",
@@ -4515,7 +5889,11 @@
   "subarea": "Métodos estatísticos",
   "isbn": "9788531404238",
   "ano": 1998,
-  "paginas": 136
+  "paginas": 136,
+  "lombada": "estante/lombadas/amostragem-probabilistica.webp",
+  "prop": 0.04,
+  "tom": "#e1dfe0",
+  "altura_foto": 23
  },
  {
   "titulo": "A arte da estatística",
@@ -4526,14 +5904,22 @@
   "subarea": "Métodos estatísticos",
   "isbn": "9786557826348",
   "ano": 2022,
-  "paginas": 295
+  "paginas": 295,
+  "lombada": "estante/lombadas/a-arte-da-estatistica.webp",
+  "prop": 0.102,
+  "tom": "#5e8dbf",
+  "altura_foto": 23
  },
  {
   "titulo": "Pensamento alemão no século XX",
   "autor": "Jorge de Almeida e Wolfgang Bader",
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/pensamento-alemao-no-seculo-xx.webp",
+  "prop": 0.135,
+  "tom": "#c0273c",
+  "altura_foto": 23
  },
  {
   "titulo": "Idealismo alemão",
@@ -4543,14 +5929,22 @@
   "idioma": "português",
   "isbn": "9788532645418",
   "ano": 2013,
-  "paginas": 214
+  "paginas": 214,
+  "lombada": "estante/lombadas/idealismo-alemao.webp",
+  "prop": 0.063,
+  "tom": "#322b2b",
+  "altura_foto": 20
  },
  {
   "titulo": "Fenomenologia do espírito",
   "autor": "Georg Wilhelm Friedrich Hegel",
   "assunto": "Filosofia",
   "editora": "Editora Vozes",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/fenomenologia-do-espirito.webp",
+  "prop": 0.13,
+  "tom": "#3e2f42",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Epistemologia",
@@ -4560,14 +5954,22 @@
   "idioma": "português",
   "isbn": "9788532648631",
   "ano": 2015,
-  "paginas": 199
+  "paginas": 199,
+  "lombada": "estante/lombadas/epistemologia.webp",
+  "prop": 0.053,
+  "tom": "#7b161b",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Introdução à epistemologia",
   "autor": "Luiz Henrique de Araújo Dutra",
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/introducao-a-epistemologia.webp",
+  "prop": 0.053,
+  "tom": "#3f7785",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Introdução à lógica",
@@ -4577,14 +5979,22 @@
   "idioma": "português",
   "isbn": "9788571393370",
   "ano": 2001,
-  "paginas": 416
+  "paginas": 416,
+  "lombada": "estante/lombadas/introducao-a-logica.webp",
+  "prop": 0.137,
+  "tom": "#1b5b7f",
+  "altura_foto": 21
  },
  {
   "titulo": "Tópicos em ontologia analítica",
   "autor": "Décio Krause",
   "assunto": "Filosofia",
   "editora": "Editora Unesp",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/topicos-em-ontologia-analitica.webp",
+  "prop": 0.063,
+  "tom": "#5898c0",
+  "altura_foto": 21
  },
  {
   "titulo": "Object-Oriented Ontology",
@@ -4593,7 +6003,11 @@
   "editora": "Pelican",
   "idioma": "inglês",
   "isbn": "9780241269152",
-  "ano": 2018
+  "ano": 2018,
+  "lombada": "estante/lombadas/object-oriented-ontology.webp",
+  "prop": 0.102,
+  "tom": "#c7eaef",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Para uma crítica do presente",
@@ -4604,7 +6018,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788573261844",
   "ano": 2001,
-  "paginas": 296
+  "paginas": 296,
+  "lombada": "estante/lombadas/para-uma-critica-do-presente.webp",
+  "prop": 0.08,
+  "tom": "#bd8894",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Regression Inside Out",
@@ -4615,7 +6033,11 @@
   "subarea": "Métodos estatísticos",
   "isbn": "9781108841108",
   "ano": 2024,
-  "paginas": 281
+  "paginas": 281,
+  "lombada": "estante/lombadas/regression-inside-out.webp",
+  "prop": 0.067,
+  "tom": "#6b8263",
+  "altura_foto": 23.5
  },
  {
   "titulo": "After Positivism: New Approaches to Comparison in Historical Sociology",
@@ -4626,7 +6048,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9780231557320",
   "ano": 2024,
-  "paginas": 612
+  "paginas": 612,
+  "lombada": "estante/lombadas/after-positivism.webp",
+  "prop": 0.097,
+  "tom": "#d8d784",
+  "altura_foto": 22
  },
  {
   "titulo": "Advances in Comparative-Historical Analysis",
@@ -4637,7 +6063,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9781107110021",
   "ano": 2015,
-  "paginas": 325
+  "paginas": 325,
+  "lombada": "estante/lombadas/advances-in-comparative-historical-analysis.webp",
+  "prop": 0.082,
+  "tom": "#cbcac2",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Process-Tracing Methods",
@@ -4648,7 +6078,11 @@
   "subarea": "QCA & Process tracing",
   "isbn": "9780472037353",
   "ano": 2019,
-  "paginas": 329
+  "paginas": 329,
+  "lombada": "estante/lombadas/process-tracing-methods.webp",
+  "prop": 0.098,
+  "tom": "#2d2b2f",
+  "altura_foto": 21.5
  },
  {
   "titulo": "A pesquisa sociológica",
@@ -4656,7 +6090,11 @@
   "assunto": "Métodos",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/a-pesquisa-sociologica.webp",
+  "prop": 0.075,
+  "tom": "#aec169",
+  "altura_foto": 22
  },
  {
   "titulo": "Data Analysis for Social Science",
@@ -4666,7 +6104,11 @@
   "idioma": "inglês",
   "subarea": "Métodos estatísticos",
   "isbn": "9780691199429",
-  "ano": 2022
+  "ano": 2022,
+  "lombada": "estante/lombadas/data-analysis-for-social-science.webp",
+  "prop": 0.048,
+  "tom": "#b42d31",
+  "altura_foto": 25
  },
  {
   "titulo": "Métodos estatísticos para as ciências sociais",
@@ -4677,7 +6119,11 @@
   "subarea": "Métodos estatísticos",
   "isbn": "9788563899651",
   "ano": 2012,
-  "paginas": 666
+  "paginas": 666,
+  "lombada": "estante/lombadas/metodos-estatisticos-para-as-ciencias-sociais.webp",
+  "prop": 0.127,
+  "tom": "#553c62",
+  "altura_foto": 23.5
  },
  {
   "titulo": "O desencantamento do mundo: todos os passos do conceito em Max Weber",
@@ -4688,7 +6134,11 @@
   "subarea": "Teoria social",
   "isbn": "9788573262780",
   "ano": 2013,
-  "paginas": 248
+  "paginas": 248,
+  "lombada": "estante/lombadas/o-desencantamento-do-mundo.webp",
+  "prop": 0.07,
+  "tom": "#c8db70",
+  "altura_foto": 21
  },
  {
   "titulo": "Crítica e resignação",
@@ -4699,7 +6149,11 @@
   "subarea": "Teoria social",
   "isbn": "9788533619074",
   "ano": 2003,
-  "paginas": 256
+  "paginas": 256,
+  "lombada": "estante/lombadas/critica-e-resignacao.webp",
+  "prop": 0.107,
+  "tom": "#bba76f",
+  "altura_foto": 18
  },
  {
   "titulo": "O desencantamento do mundo: seis estudos sobre Max Weber",
@@ -4709,14 +6163,22 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788571083912",
-  "paginas": 212
+  "paginas": 212,
+  "lombada": "estante/lombadas/o-desencantamento-do-mundo-2.webp",
+  "prop": 0.06,
+  "tom": "#cc845f",
+  "altura_foto": 21
  },
  {
   "titulo": "Lévi-Strauss e as Américas",
   "autor": "Ivan Domingues",
   "assunto": "Antropologia",
   "editora": "Loyola",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/levi-strauss-e-as-americas.webp",
+  "prop": 0.098,
+  "tom": "#57afca",
+  "altura_foto": 21
  },
  {
   "titulo": "Epistemologia das ciências humanas, tomo I",
@@ -4726,7 +6188,11 @@
   "idioma": "português",
   "isbn": "9788515029600",
   "ano": 2004,
-  "paginas": 673
+  "paginas": 673,
+  "lombada": "estante/lombadas/epistemologia-das-ciencias-humanas-tomo-i.webp",
+  "prop": 0.157,
+  "tom": "#4fc2e3",
+  "altura_foto": 21
  },
  {
   "titulo": "As aventuras de Georg Simmel",
@@ -4737,7 +6203,11 @@
   "subarea": "Teoria social",
   "isbn": "9788573261806",
   "ano": 2000,
-  "paginas": 600
+  "paginas": 600,
+  "lombada": "estante/lombadas/as-aventuras-de-georg-simmel.webp",
+  "prop": 0.142,
+  "tom": "#3d97bb",
+  "altura_foto": 21
  },
  {
   "titulo": "Cultura filosófica",
@@ -4745,7 +6215,11 @@
   "assunto": "Sociologia",
   "editora": "Editora 34",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/cultura-filosofica.webp",
+  "prop": 0.085,
+  "tom": "#e6e5e4",
+  "altura_foto": 21
  },
  {
   "titulo": "Teoria dos sistemas na prática, vol. I",
@@ -4753,7 +6227,11 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/teoria-dos-sistemas-na-pratica-vol-i.webp",
+  "prop": 0.06,
+  "tom": "#9bb15e",
+  "altura_foto": 21
  },
  {
   "titulo": "Teoria dos sistemas na prática, vol. II",
@@ -4761,7 +6239,11 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/teoria-dos-sistemas-na-pratica-vol-ii.webp",
+  "prop": 0.038,
+  "tom": "#a5bd67",
+  "altura_foto": 21
  },
  {
   "titulo": "Teoria dos sistemas na prática, vol. III",
@@ -4769,7 +6251,11 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/teoria-dos-sistemas-na-pratica-vol-iii.webp",
+  "prop": 0.062,
+  "tom": "#acc367",
+  "altura_foto": 21
  },
  {
   "titulo": "Sistemas sociais",
@@ -4779,7 +6265,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532652331",
-  "paginas": 576
+  "paginas": 576,
+  "lombada": "estante/lombadas/sistemas-sociais.webp",
+  "prop": 0.113,
+  "tom": "#ad9bb2",
+  "altura_foto": 21
  },
  {
   "titulo": "Dossiê Niklas Luhmann",
@@ -4787,7 +6277,11 @@
   "assunto": "Sociologia",
   "editora": "Editora UFMG",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/dossie-niklas-luhmann.webp",
+  "prop": 0.082,
+  "tom": "#d0e36f",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Mente, self e sociedade",
@@ -4798,7 +6292,11 @@
   "subarea": "Teoria social",
   "isbn": "9786557133187",
   "ano": 2022,
-  "paginas": 382
+  "paginas": 382,
+  "lombada": "estante/lombadas/mente-self-e-sociedade.webp",
+  "prop": 0.092,
+  "tom": "#d5bbaa",
+  "altura_foto": 22
  },
  {
   "titulo": "A construção significativa do mundo social",
@@ -4806,7 +6304,11 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/a-construcao-significativa-do-mundo-social.webp",
+  "prop": 0.093,
+  "tom": "#687480",
+  "altura_foto": 20
  },
  {
   "titulo": "Erving Goffman 100 anos",
@@ -4814,7 +6316,11 @@
   "assunto": "Sociologia",
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/erving-goffman-100-anos.webp",
+  "prop": 0.072,
+  "tom": "#535e67",
+  "altura_foto": 20
  },
  {
   "titulo": "A representação do eu na vida cotidiana",
@@ -4825,7 +6331,11 @@
   "subarea": "Teoria social",
   "isbn": "9788532608758",
   "ano": 2004,
-  "paginas": 233
+  "paginas": 233,
+  "lombada": "estante/lombadas/a-representacao-do-eu-na-vida-cotidiana.webp",
+  "prop": 0.067,
+  "tom": "#5c3d42",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Estudos de etnometodologia",
@@ -4836,7 +6346,11 @@
   "subarea": "Teoria social",
   "isbn": "9788532659248",
   "ano": 2018,
-  "paginas": 559
+  "paginas": 559,
+  "lombada": "estante/lombadas/estudos-de-etnometodologia.webp",
+  "prop": 0.087,
+  "tom": "#262e3d",
+  "altura_foto": 22
  },
  {
   "titulo": "Etnometodologia",
@@ -4844,7 +6358,11 @@
   "assunto": "Sociologia",
   "editora": "Editora Vozes",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/etnometodologia.webp",
+  "prop": 0.04,
+  "tom": "#1b1e1d",
+  "altura_foto": 20
  },
  {
   "titulo": "Espelhos e máscaras",
@@ -4855,7 +6373,11 @@
   "subarea": "Teoria social",
   "isbn": "9788531405167",
   "ano": 1999,
-  "paginas": 186
+  "paginas": 186,
+  "lombada": "estante/lombadas/espelhos-e-mascaras.webp",
+  "prop": 0.048,
+  "tom": "#6b9cac",
+  "altura_foto": 24
  },
  {
   "titulo": "A ideia de uma ciência social e sua relação com a filosofia",
@@ -4865,7 +6387,11 @@
   "idioma": "português",
   "isbn": "9786557140154",
   "ano": 2020,
-  "paginas": 144
+  "paginas": 144,
+  "lombada": "estante/lombadas/a-ideia-de-uma-ciencia-social-e-sua-relacao-com-.webp",
+  "prop": 0.052,
+  "tom": "#15130f",
+  "altura_foto": 21
  },
  {
   "titulo": "Fundamentos empíricos da explicação sociológica",
@@ -4873,7 +6399,11 @@
   "assunto": "Métodos",
   "editora": "LTC",
   "idioma": "português",
-  "subarea": "Desenho de pesquisa"
+  "subarea": "Desenho de pesquisa",
+  "lombada": "estante/lombadas/fundamentos-empiricos-da-explicacao-sociologica.webp",
+  "prop": 0.112,
+  "tom": "#39427a",
+  "altura_foto": 22.5
  },
  {
   "titulo": "The Social System",
@@ -4881,7 +6411,11 @@
   "assunto": "Sociologia",
   "editora": "Free Press",
   "idioma": "inglês",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/the-social-system.webp",
+  "prop": 0.137,
+  "tom": "#2c408b",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Teoria social reconstrutiva",
@@ -4889,7 +6423,11 @@
   "assunto": "Sociologia",
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/teoria-social-reconstrutiva.webp",
+  "prop": 0.093,
+  "tom": "#bfb9b7",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Sociologia cultural",
@@ -4897,7 +6435,11 @@
   "assunto": "Sociologia",
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/sociologia-cultural.webp",
+  "prop": 0.113,
+  "tom": "#bfbbb9",
+  "altura_foto": 22
  },
  {
   "titulo": "Teoria sistêmica da desigualdade",
@@ -4905,7 +6447,11 @@
   "assunto": "Sociologia",
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
-  "subarea": "Estratificação social"
+  "subarea": "Estratificação social",
+  "lombada": "estante/lombadas/teoria-sistemica-da-desigualdade.webp",
+  "prop": 0.112,
+  "tom": "#beb9b2",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Sociologia relacional",
@@ -4913,7 +6459,11 @@
   "assunto": "Sociologia",
   "editora": "Ateliê de Humanidades",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/sociologia-relacional.webp",
+  "prop": 0.117,
+  "tom": "#d0ccc9",
+  "altura_foto": 23
  },
  {
   "titulo": "Horizontes das ciências sociais no Brasil: sociologia",
@@ -4921,7 +6471,11 @@
   "assunto": "Sociologia",
   "editora": "Anpocs",
   "idioma": "português",
-  "subarea": "Pensamento social"
+  "subarea": "Pensamento social",
+  "lombada": "estante/lombadas/horizontes-das-ciencias-sociais-no-brasil.webp",
+  "prop": 0.11,
+  "tom": "#365462",
+  "altura_foto": 25
  },
  {
   "titulo": "Teorias sociológicas no século XX",
@@ -4929,7 +6483,11 @@
   "assunto": "Sociologia",
   "editora": "Civilização Brasileira",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/teorias-sociologicas-no-seculo-xx.webp",
+  "prop": 0.035,
+  "tom": "#b59f6f",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Homem e sociedade",
@@ -4937,7 +6495,11 @@
   "assunto": "Sociologia",
   "editora": "Companhia Editora Nacional",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/homem-e-sociedade.webp",
+  "prop": 0.092,
+  "tom": "#a38e54",
+  "altura_foto": 22
  },
  {
   "titulo": "Sociologia e sociedade: leituras de introdução à sociologia",
@@ -4948,7 +6510,11 @@
   "subarea": "Teoria social",
   "isbn": "9788521605997",
   "ano": 1999,
-  "paginas": 308
+  "paginas": 308,
+  "lombada": "estante/lombadas/sociologia-e-sociedade.webp",
+  "prop": 0.085,
+  "tom": "#ead261",
+  "altura_foto": 24.5
  },
  {
   "titulo": "Introdução crítica à sociologia",
@@ -4956,7 +6522,11 @@
   "assunto": "Sociologia",
   "editora": "Zahar",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/introducao-critica-a-sociologia.webp",
+  "prop": 0.047,
+  "tom": "#d5bcaa",
+  "altura_foto": 21.5
  },
  {
   "titulo": "A sociologia como crítica social",
@@ -4964,7 +6534,11 @@
   "assunto": "Sociologia",
   "editora": "Zahar",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/a-sociologia-como-critica-social.webp",
+  "prop": 0.088,
+  "tom": "#c49a62",
+  "altura_foto": 22
  },
  {
   "titulo": "Sociologia: teoria e estrutura",
@@ -4972,7 +6546,11 @@
   "assunto": "Sociologia",
   "editora": "Mestre Jou",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/sociologia.webp",
+  "prop": 0.237,
+  "tom": "#cc857c",
+  "altura_foto": 24
  },
  {
   "titulo": "Ciladas no caminho do conhecimento sociológico",
@@ -4982,7 +6560,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788571084599",
-  "ano": 2020
+  "ano": 2020,
+  "lombada": "estante/lombadas/ciladas-no-caminho-do-conhecimento-sociologico.webp",
+  "prop": 0.065,
+  "tom": "#e8e6e4",
+  "altura_foto": 24
  },
  {
   "titulo": "Por uma nova sociologia clássica",
@@ -4993,7 +6575,11 @@
   "subarea": "Teoria social",
   "isbn": "9786557132791",
   "ano": 2021,
-  "paginas": 309
+  "paginas": 309,
+  "lombada": "estante/lombadas/por-uma-nova-sociologia-classica.webp",
+  "prop": 0.038,
+  "tom": "#454457",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Textos básicos de sociologia",
@@ -5004,7 +6590,11 @@
   "subarea": "Teoria social",
   "isbn": "9788537812730",
   "ano": 2014,
-  "paginas": 279
+  "paginas": 279,
+  "lombada": "estante/lombadas/textos-basicos-de-sociologia.webp",
+  "prop": 0.048,
+  "tom": "#749ec3",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Essencial sociologia",
@@ -5015,7 +6605,11 @@
   "subarea": "Teoria social",
   "isbn": "9788563560780",
   "ano": 2013,
-  "paginas": 610
+  "paginas": 610,
+  "lombada": "estante/lombadas/essencial-sociologia.webp",
+  "prop": 0.157,
+  "tom": "#373231",
+  "altura_foto": 20.5
  },
  {
   "titulo": "A redução sociológica",
@@ -5026,7 +6620,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788571261686",
   "ano": 2024,
-  "paginas": 302
+  "paginas": 302,
+  "lombada": "estante/lombadas/a-reducao-sociologica.webp",
+  "prop": 0.072,
+  "tom": "#738a59",
+  "altura_foto": 21
  },
  {
   "titulo": "Guerreiro Ramos e a redenção sociológica",
@@ -5037,7 +6635,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788539301508",
   "ano": 2011,
-  "paginas": 339
+  "paginas": 339,
+  "lombada": "estante/lombadas/guerreiro-ramos-e-a-redencao-sociologica.webp",
+  "prop": 0.097,
+  "tom": "#262724",
+  "altura_foto": 21
  },
  {
   "titulo": "A sociologia de Max Weber",
@@ -5047,7 +6649,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532653093",
-  "ano": 2016
+  "ano": 2016,
+  "lombada": "estante/lombadas/a-sociologia-de-max-weber.webp",
+  "prop": 0.047,
+  "tom": "#473b31",
+  "altura_foto": 19
  },
  {
   "titulo": "A sociologia de Anthony Giddens",
@@ -5057,7 +6663,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532653055",
-  "ano": 2016
+  "ano": 2016,
+  "lombada": "estante/lombadas/a-sociologia-de-anthony-giddens.webp",
+  "prop": 0.053,
+  "tom": "#6f6862",
+  "altura_foto": 19
  },
  {
   "titulo": "A sociologia de Erving Goffman",
@@ -5067,7 +6677,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532653062",
-  "ano": 2016
+  "ano": 2016,
+  "lombada": "estante/lombadas/a-sociologia-de-erving-goffman.webp",
+  "prop": 0.045,
+  "tom": "#515155",
+  "altura_foto": 19
  },
  {
   "titulo": "A teoria de Pierre Bourdieu e seus usos sociológicos",
@@ -5077,7 +6691,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532654168",
-  "ano": 2017
+  "ano": 2017,
+  "lombada": "estante/lombadas/a-teoria-de-pierre-bourdieu-e-seus-usos-sociolog.webp",
+  "prop": 0.058,
+  "tom": "#3e4340",
+  "altura_foto": 19.5
  },
  {
   "titulo": "As sociologias de Georg Simmel",
@@ -5087,7 +6705,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532658364",
-  "ano": 2018
+  "ano": 2018,
+  "lombada": "estante/lombadas/as-sociologias-de-georg-simmel.webp",
+  "prop": 0.082,
+  "tom": "#362c24",
+  "altura_foto": 19.5
  },
  {
   "titulo": "A sociologia de Durkheim",
@@ -5097,7 +6719,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532652355",
-  "ano": 2016
+  "ano": 2016,
+  "lombada": "estante/lombadas/a-sociologia-de-durkheim.webp",
+  "prop": 0.068,
+  "tom": "#4b3e36",
+  "altura_foto": 19.5
  },
  {
   "titulo": "10 lições sobre Luhmann",
@@ -5107,7 +6733,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788532658272",
-  "paginas": 72
+  "paginas": 72,
+  "lombada": "estante/lombadas/10-licoes-sobre-luhmann.webp",
+  "prop": 0.037,
+  "tom": "#b55a5c",
+  "altura_foto": 18
  },
  {
   "titulo": "Labirintos simétricos",
@@ -5118,7 +6748,11 @@
   "subarea": "Teoria social",
   "isbn": "9788570413000",
   "ano": 2002,
-  "paginas": 220
+  "paginas": 220,
+  "lombada": "estante/lombadas/labirintos-simetricos.webp",
+  "prop": 0.082,
+  "tom": "#c5b391",
+  "altura_foto": 18
  },
  {
   "titulo": "Esboço de uma sociologia do campo acadêmico",
@@ -5129,7 +6763,11 @@
   "subarea": "Sociologia da educação",
   "isbn": "9788576001157",
   "ano": 2008,
-  "paginas": 176
+  "paginas": 176,
+  "lombada": "estante/lombadas/esboco-de-uma-sociologia-do-campo-academico.webp",
+  "prop": 0.037,
+  "tom": "#302a27",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Teoria social contemporânea",
@@ -5137,7 +6775,11 @@
   "assunto": "Sociologia",
   "editora": "",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/teoria-social-contemporanea-2.webp",
+  "prop": 0.102,
+  "tom": "#fbb492",
+  "altura_foto": 24
  },
  {
   "titulo": "A teoria sociológica para além do cânone",
@@ -5145,7 +6787,11 @@
   "assunto": "Sociologia",
   "editora": "Funilaria",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/a-teoria-sociologica-para-alem-do-canone.webp",
+  "prop": 0.088,
+  "tom": "#484645",
+  "altura_foto": 24
  },
  {
   "titulo": "História das ideias sociológicas",
@@ -5156,7 +6802,11 @@
   "subarea": "Teoria social",
   "isbn": "9788532660992",
   "ano": 2019,
-  "paginas": 858
+  "paginas": 858,
+  "lombada": "estante/lombadas/historia-das-ideias-sociologicas.webp",
+  "prop": 0.138,
+  "tom": "#3f677e",
+  "altura_foto": 23.5
  },
  {
   "titulo": "O nascimento da sociologia",
@@ -5164,7 +6814,11 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/o-nascimento-da-sociologia.webp",
+  "prop": 0.128,
+  "tom": "#a0aeb8",
+  "altura_foto": 24
  },
  {
   "titulo": "Os fundamentos da teoria sociológica",
@@ -5172,7 +6826,11 @@
   "assunto": "Sociologia",
   "editora": "Zahar",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/os-fundamentos-da-teoria-sociologica.webp",
+  "prop": 0.06,
+  "tom": "#a27b77",
+  "altura_foto": 22
  },
  {
   "titulo": "Elementos de sociologia",
@@ -5180,7 +6838,11 @@
   "assunto": "Sociologia",
   "editora": "Zahar",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/elementos-de-sociologia.webp",
+  "prop": 0.12,
+  "tom": "#aa9b64",
+  "altura_foto": 23
  },
  {
   "titulo": "Sociologia para quê?",
@@ -5188,7 +6850,11 @@
   "assunto": "Sociologia",
   "editora": "Zouk",
   "idioma": "português",
-  "subarea": "Ensino"
+  "subarea": "Ensino",
+  "lombada": "estante/lombadas/sociologia-para-que.webp",
+  "prop": 0.088,
+  "tom": "#6d5279",
+  "altura_foto": 24.5
  },
  {
   "titulo": "Teoria social hoje",
@@ -5199,7 +6865,11 @@
   "subarea": "Teoria social",
   "isbn": "9788571392618",
   "ano": 2005,
-  "paginas": 624
+  "paginas": 624,
+  "lombada": "estante/lombadas/teoria-social-hoje.webp",
+  "prop": 0.16,
+  "tom": "#504a63",
+  "altura_foto": 21
  },
  {
   "titulo": "I Fórum de Políticas Universitárias: a USP e seus desafios, módulo 1",
@@ -5207,7 +6877,11 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
-  "subarea": "Sociologia da educação"
+  "subarea": "Sociologia da educação",
+  "lombada": "estante/lombadas/i-forum-de-politicas-universitarias.webp",
+  "prop": 0.09,
+  "tom": "#484445",
+  "altura_foto": 24.5
  },
  {
   "titulo": "I Fórum de Políticas Universitárias: a USP e seus desafios, módulos 2 e 3",
@@ -5215,7 +6889,11 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
-  "subarea": "Sociologia da educação"
+  "subarea": "Sociologia da educação",
+  "lombada": "estante/lombadas/i-forum-de-politicas-universitarias-2.webp",
+  "prop": 0.083,
+  "tom": "#1b1c1b",
+  "altura_foto": 25
  },
  {
   "titulo": "A pulsão plebeia",
@@ -5223,7 +6901,11 @@
   "assunto": "Sociologia",
   "editora": "Alameda",
   "idioma": "português",
-  "subarea": "Sociologia do trabalho"
+  "subarea": "Sociologia do trabalho",
+  "lombada": "estante/lombadas/a-pulsao-plebeia.webp",
+  "prop": 0.058,
+  "tom": "#a2854d",
+  "altura_foto": 21
  },
  {
   "titulo": "Sociologia do trabalho",
@@ -5234,7 +6916,11 @@
   "subarea": "Sociologia do trabalho",
   "isbn": "9788571107847",
   "ano": 2004,
-  "paginas": 64
+  "paginas": 64,
+  "lombada": "estante/lombadas/sociologia-do-trabalho.webp",
+  "prop": 0.03,
+  "tom": "#8a836c",
+  "altura_foto": 17
  },
  {
   "titulo": "O que é sindicalismo",
@@ -5250,7 +6936,11 @@
   "assunto": "Sociologia",
   "editora": "Alameda",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/marxismo-sociologico.webp",
+  "prop": 0.078,
+  "tom": "#df6850",
+  "altura_foto": 20
  },
  {
   "titulo": "Empresário industrial e desenvolvimento econômico no Brasil",
@@ -5261,7 +6951,11 @@
   "subarea": "Sociologia econômica",
   "isbn": "9788520011164",
   "ano": 2020,
-  "paginas": 238
+  "paginas": 238,
+  "lombada": "estante/lombadas/empresario-industrial-e-desenvolvimento-economic.webp",
+  "prop": 0.06,
+  "tom": "#4e66b3",
+  "altura_foto": 22
  },
  {
   "titulo": "Formação do Brasil colonial: pré-capitalismo e capitalismo",
@@ -5272,7 +6966,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788531410406",
   "ano": 2008,
-  "paginas": 291
+  "paginas": 291,
+  "lombada": "estante/lombadas/formacao-do-brasil-colonial.webp",
+  "prop": 0.093,
+  "tom": "#e6e3e3",
+  "altura_foto": 21
  },
  {
   "titulo": "Reforma trabalhista no Brasil: promessas e realidade",
@@ -5283,7 +6981,11 @@
   "subarea": "Sociologia do trabalho",
   "isbn": "9788599944493",
   "ano": 2019,
-  "paginas": 223
+  "paginas": 223,
+  "lombada": "estante/lombadas/reforma-trabalhista-no-brasil.webp",
+  "prop": 0.057,
+  "tom": "#8b7f79",
+  "altura_foto": 23
  },
  {
   "titulo": "O mundo do avesso: verdade e política na era digital",
@@ -5293,7 +6995,11 @@
   "idioma": "português",
   "isbn": "9788571260894",
   "ano": 2022,
-  "paginas": 311
+  "paginas": 311,
+  "lombada": "estante/lombadas/o-mundo-do-avesso.webp",
+  "prop": 0.112,
+  "tom": "#e9e9e9",
+  "altura_foto": 21
  },
  {
   "titulo": "Big tech: a ascensão dos dados e a morte da política",
@@ -5304,7 +7010,11 @@
   "subarea": "Sociologia da IA",
   "isbn": "9788571260054",
   "ano": 2018,
-  "paginas": 170
+  "paginas": 170,
+  "lombada": "estante/lombadas/big-tech.webp",
+  "prop": 0.093,
+  "tom": "#d8d6d6",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Inteligência artificial",
@@ -5312,7 +7022,11 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
-  "subarea": "Sociologia da IA"
+  "subarea": "Sociologia da IA",
+  "lombada": "estante/lombadas/inteligencia-artificial.webp",
+  "prop": 0.083,
+  "tom": "#ce9388",
+  "altura_foto": 22
  },
  {
   "titulo": "A cidade inteligente",
@@ -5323,7 +7037,11 @@
   "subarea": "Sociologia urbana",
   "isbn": "9788571260580",
   "ano": 2020,
-  "paginas": 140
+  "paginas": 140,
+  "lombada": "estante/lombadas/a-cidade-inteligente.webp",
+  "prop": 0.082,
+  "tom": "#383992",
+  "altura_foto": 18
  },
  {
   "titulo": "Formação da literatura brasileira",
@@ -5331,7 +7049,11 @@
   "assunto": "Sociologia",
   "editora": "Ouro sobre Azul",
   "idioma": "português",
-  "subarea": "Pensamento social"
+  "subarea": "Pensamento social",
+  "lombada": "estante/lombadas/formacao-da-literatura-brasileira.webp",
+  "prop": 0.167,
+  "tom": "#5f7890",
+  "altura_foto": 23
  },
  {
   "titulo": "Algoritmos e lógica de programação",
@@ -5342,7 +7064,11 @@
   "subarea": "Ciência de dados",
   "isbn": "9788522128150",
   "ano": 2020,
-  "paginas": 304
+  "paginas": 304,
+  "lombada": "estante/lombadas/algoritmos-e-logica-de-programacao.webp",
+  "prop": 0.078,
+  "tom": "#3d3e40",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Python para data science",
@@ -5350,7 +7076,11 @@
   "assunto": "Métodos",
   "editora": "Alta Books",
   "idioma": "português",
-  "subarea": "Ciência de dados"
+  "subarea": "Ciência de dados",
+  "lombada": "estante/lombadas/python-para-data-science.webp",
+  "prop": 0.088,
+  "tom": "#5a4667",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Luta por reconhecimento",
@@ -5360,7 +7090,11 @@
   "idioma": "português",
   "isbn": "9788573262810",
   "ano": 2003,
-  "paginas": 291
+  "paginas": 291,
+  "lombada": "estante/lombadas/luta-por-reconhecimento.webp",
+  "prop": 0.097,
+  "tom": "#cac6c1",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Les classes sociales dans le capitalisme aujourd'hui",
@@ -5368,7 +7102,11 @@
   "assunto": "Sociologia",
   "editora": "Seuil",
   "idioma": "francês",
-  "subarea": "Estratificação social"
+  "subarea": "Estratificação social",
+  "lombada": "estante/lombadas/les-classes-sociales-dans-le-capitalisme-aujourd.webp",
+  "prop": 0.122,
+  "tom": "#cdc5ae",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Para uma ontologia do ser social I",
@@ -5378,7 +7116,11 @@
   "idioma": "português",
   "isbn": "9788575593011",
   "ano": 2012,
-  "paginas": 434
+  "paginas": 434,
+  "lombada": "estante/lombadas/para-uma-ontologia-do-ser-social-i.webp",
+  "prop": 0.122,
+  "tom": "#656062",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Essenciais são os livros não escritos",
@@ -5388,7 +7130,11 @@
   "idioma": "português",
   "isbn": "9786557170069",
   "ano": 2020,
-  "paginas": 405
+  "paginas": 405,
+  "lombada": "estante/lombadas/essenciais-sao-os-livros-nao-escritos.webp",
+  "prop": 0.09,
+  "tom": "#4e4344",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Reboquismo e dialética",
@@ -5398,7 +7144,11 @@
   "idioma": "português",
   "isbn": "9788575594803",
   "ano": 2017,
-  "paginas": 218
+  "paginas": 218,
+  "lombada": "estante/lombadas/reboquismo-e-dialetica.webp",
+  "prop": 0.038,
+  "tom": "#787874",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Pensamento vivido: autobiografia em diálogo",
@@ -5408,7 +7158,11 @@
   "idioma": "português",
   "isbn": "9788565999342",
   "ano": 2017,
-  "paginas": 239
+  "paginas": 239,
+  "lombada": "estante/lombadas/pensamento-vivido.webp",
+  "prop": 0.062,
+  "tom": "#98988f",
+  "altura_foto": 21
  },
  {
   "titulo": "Conversando com Lukács",
@@ -5418,7 +7172,11 @@
   "idioma": "português",
   "isbn": "9788565999250",
   "ano": 2014,
-  "paginas": 192
+  "paginas": 192,
+  "lombada": "estante/lombadas/conversando-com-lukacs.webp",
+  "prop": 0.053,
+  "tom": "#cdcdcf",
+  "altura_foto": 21
  },
  {
   "titulo": "Notas para uma ética",
@@ -5428,14 +7186,22 @@
   "idioma": "português",
   "isbn": "9788565999335",
   "ano": 2015,
-  "paginas": 366
+  "paginas": 366,
+  "lombada": "estante/lombadas/notas-para-uma-etica.webp",
+  "prop": 0.102,
+  "tom": "#adb7bd",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Introdução a uma estética marxista",
   "autor": "György Lukács",
   "assunto": "Filosofia",
   "editora": "Instituto Lukács",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/introducao-a-uma-estetica-marxista.webp",
+  "prop": 0.073,
+  "tom": "#a9ae4a",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Trabalho, indivíduo, história",
@@ -5444,7 +7210,11 @@
   "editora": "Boitempo",
   "idioma": "português",
   "isbn": "9788575593899",
-  "paginas": 274
+  "paginas": 274,
+  "lombada": "estante/lombadas/trabalho-individuo-historia.webp",
+  "prop": 0.06,
+  "tom": "#363343",
+  "altura_foto": 24.5
  },
  {
   "titulo": "Dicionário de políticas públicas (3ª ed.)",
@@ -5454,7 +7224,11 @@
   "idioma": "português",
   "isbn": "9788539305773",
   "ano": 2015,
-  "paginas": 1065
+  "paginas": 1065,
+  "lombada": "estante/lombadas/dicionario-de-politicas-publicas.webp",
+  "prop": 0.233,
+  "tom": "#95614c",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Ação afirmativa: conceito, história e debates",
@@ -5465,7 +7239,11 @@
   "subarea": "Estratificação social",
   "isbn": "9786599036477",
   "ano": 2018,
-  "paginas": 187
+  "paginas": 187,
+  "lombada": "estante/lombadas/acao-afirmativa.webp",
+  "prop": 0.075,
+  "tom": "#d07c7a",
+  "altura_foto": 20.5
  },
  {
   "titulo": "A máquina das desigualdades",
@@ -5476,7 +7254,11 @@
   "subarea": "Estratificação social",
   "isbn": "9788532673763",
   "ano": 2025,
-  "paginas": 255
+  "paginas": 255,
+  "lombada": "estante/lombadas/a-maquina-das-desigualdades.webp",
+  "prop": 0.075,
+  "tom": "#918983",
+  "altura_foto": 20
  },
  {
   "titulo": "Sociologie des inégalités",
@@ -5487,7 +7269,11 @@
   "subarea": "Estratificação social",
   "isbn": "9782200640668",
   "ano": 2024,
-  "paginas": 368
+  "paginas": 368,
+  "lombada": "estante/lombadas/sociologie-des-inegalites.webp",
+  "prop": 0.073,
+  "tom": "#d2b79c",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Desigualdade duradoura",
@@ -5495,7 +7281,11 @@
   "assunto": "Sociologia",
   "editora": "",
   "idioma": "português",
-  "subarea": "Estratificação social"
+  "subarea": "Estratificação social",
+  "lombada": "estante/lombadas/desigualdade-duradoura.webp",
+  "prop": 0.083,
+  "tom": "#a75060",
+  "altura_foto": 22.5
  },
  {
   "titulo": "A construção social da realidade",
@@ -5506,7 +7296,11 @@
   "subarea": "Teoria social",
   "isbn": "9788532605986",
   "ano": 1991,
-  "paginas": 247
+  "paginas": 247,
+  "lombada": "estante/lombadas/a-construcao-social-da-realidade.webp",
+  "prop": 0.063,
+  "tom": "#a2adb8",
+  "altura_foto": 20
  },
  {
   "titulo": "La société de cour",
@@ -5514,7 +7308,11 @@
   "assunto": "Sociologia",
   "editora": "Flammarion",
   "idioma": "francês",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/la-societe-de-cour.webp",
+  "prop": 0.128,
+  "tom": "#d2c696",
+  "altura_foto": 16.5
  },
  {
   "titulo": "Sociologia no espelho",
@@ -5525,7 +7323,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788573265750",
   "ano": 2014,
-  "paginas": 264
+  "paginas": 264,
+  "lombada": "estante/lombadas/sociologia-no-espelho.webp",
+  "prop": 0.07,
+  "tom": "#353e5f",
+  "altura_foto": 21
  },
  {
   "titulo": "Metodologia de pesquisa em sociologia: elaborando um projeto e realizando uma pesquisa",
@@ -5536,7 +7338,11 @@
   "subarea": "Desenho de pesquisa",
   "isbn": "9788576006336",
   "ano": 2024,
-  "paginas": 183
+  "paginas": 183,
+  "lombada": "estante/lombadas/metodologia-de-pesquisa-em-sociologia.webp",
+  "prop": 0.063,
+  "tom": "#6da492",
+  "altura_foto": 19.5
  },
  {
   "titulo": "A sociologia de Niklas Luhmann",
@@ -5565,7 +7371,11 @@
   "subarea": "Literatura alemã",
   "isbn": "9786556926803",
   "ano": 2024,
-  "paginas": 961
+  "paginas": 961,
+  "lombada": "estante/lombadas/kafka.webp",
+  "prop": 0.173,
+  "tom": "#745b93",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Monadologia e sociologia",
@@ -5573,7 +7383,11 @@
   "assunto": "Sociologia",
   "editora": "Cosac Naify",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/monadologia-e-sociologia.webp",
+  "prop": 0.085,
+  "tom": "#b6b1ac",
+  "altura_foto": 18.5
  },
  {
   "titulo": "Eu, robô",
@@ -5583,14 +7397,22 @@
   "idioma": "português",
   "isbn": "9788576572039",
   "ano": 2015,
-  "paginas": 323
+  "paginas": 323,
+  "lombada": "estante/lombadas/eu-robo.webp",
+  "prop": 0.088,
+  "tom": "#d3d4d8",
+  "altura_foto": 20.5
  },
  {
   "titulo": "O grande Gatsby",
   "autor": "F. Scott Fitzgerald",
   "assunto": "Literatura norte-americana",
   "editora": "Penguin-Companhia",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/o-grande-gatsby.webp",
+  "prop": 0.072,
+  "tom": "#15181c",
+  "altura_foto": 20
  },
  {
   "titulo": "Revolutionäre Stadtteilarbeit",
@@ -5600,7 +7422,11 @@
   "idioma": "alemão",
   "subarea": "Sociologia urbana",
   "isbn": "9783954051328",
-  "ano": 2022
+  "ano": 2022,
+  "lombada": "estante/lombadas/revolutionare-stadtteilarbeit.webp",
+  "prop": 0.07,
+  "tom": "#24163e",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Short Stories by Mário de Andrade",
@@ -5611,7 +7437,11 @@
   "subarea": "Contos",
   "isbn": "9786586253399",
   "ano": 2020,
-  "paginas": 163
+  "paginas": 163,
+  "lombada": "estante/lombadas/short-stories-by-mario-de-andrade.webp",
+  "prop": 0.058,
+  "tom": "#5d5f63",
+  "altura_foto": 17
  },
  {
   "titulo": "Short Stories by Monteiro Lobato",
@@ -5622,7 +7452,11 @@
   "subarea": "Contos",
   "isbn": "9786586253382",
   "ano": 2020,
-  "paginas": 141
+  "paginas": 141,
+  "lombada": "estante/lombadas/short-stories-by-monteiro-lobato.webp",
+  "prop": 0.04,
+  "tom": "#4d4f50",
+  "altura_foto": 17
  },
  {
   "titulo": "O jardim secreto",
@@ -5630,7 +7464,11 @@
   "assunto": "Literatura europeia",
   "editora": "Penguin-Companhia",
   "idioma": "português",
-  "subarea": "Literatura inglesa"
+  "subarea": "Literatura inglesa",
+  "lombada": "estante/lombadas/o-jardim-secreto.webp",
+  "prop": 0.09,
+  "tom": "#2e3137",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Doze anos de escravidão",
@@ -5640,7 +7478,11 @@
   "idioma": "português",
   "isbn": "9788580869293",
   "ano": 2014,
-  "paginas": 216
+  "paginas": 216,
+  "lombada": "estante/lombadas/doze-anos-de-escravidao.webp",
+  "prop": 0.065,
+  "tom": "#6d6d71",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Frankenstein",
@@ -5648,14 +7490,22 @@
   "assunto": "Literatura europeia",
   "editora": "Penguin-Companhia",
   "idioma": "português",
-  "subarea": "Literatura inglesa"
+  "subarea": "Literatura inglesa",
+  "lombada": "estante/lombadas/frankenstein.webp",
+  "prop": 0.095,
+  "tom": "#727279",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Utopia",
   "autor": "Thomas More",
   "assunto": "Filosofia",
   "editora": "Penguin-Companhia",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/utopia.webp",
+  "prop": 0.063,
+  "tom": "#686063",
+  "altura_foto": 20
  },
  {
   "titulo": "Causal Inference",
@@ -5666,7 +7516,11 @@
   "subarea": "Métodos estatísticos",
   "isbn": "9780262373531",
   "ano": 2023,
-  "paginas": 220
+  "paginas": 220,
+  "lombada": "estante/lombadas/causal-inference.webp",
+  "prop": 0.112,
+  "tom": "#1b1b1e",
+  "altura_foto": 18.5
  },
  {
   "titulo": "Machine Learning: Revised and Updated Edition",
@@ -5677,7 +7531,11 @@
   "subarea": "Ciência de dados",
   "isbn": "9780262542524",
   "ano": 2021,
-  "paginas": 282
+  "paginas": 282,
+  "lombada": "estante/lombadas/machine-learning.webp",
+  "prop": 0.082,
+  "tom": "#2a2c2e",
+  "altura_foto": 19
  },
  {
   "titulo": "Raízes do Brasil",
@@ -5688,7 +7546,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788543806648",
   "ano": 2016,
-  "paginas": 386
+  "paginas": 386,
+  "lombada": "estante/lombadas/raizes-do-brasil.webp",
+  "prop": 0.178,
+  "tom": "#d6b65e",
+  "altura_foto": 22
  },
  {
   "titulo": "Heitor Villa-Lobos: vida e obra (1887-1959)",
@@ -5698,7 +7560,11 @@
   "idioma": "português",
   "isbn": "9788569220763",
   "ano": 2021,
-  "paginas": 457
+  "paginas": 457,
+  "lombada": "estante/lombadas/heitor-villa-lobos.webp",
+  "prop": 0.18,
+  "tom": "#75594e",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Uma sociologia da viola caipira",
@@ -5706,7 +7572,11 @@
   "assunto": "Sociologia",
   "editora": "Edusp",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/uma-sociologia-da-viola-caipira.webp",
+  "prop": 0.08,
+  "tom": "#5b5053",
+  "altura_foto": 23
  },
  {
   "titulo": "Vanguardas em retrocesso",
@@ -5717,7 +7587,11 @@
   "subarea": "Sociologia da cultura",
   "isbn": "9788535921335",
   "ano": 2012,
-  "paginas": 217
+  "paginas": 217,
+  "lombada": "estante/lombadas/vanguardas-em-retrocesso.webp",
+  "prop": 0.078,
+  "tom": "#e6e6e8",
+  "altura_foto": 20.5
  },
  {
   "titulo": "Florestan Fernandes: vida e obra",
@@ -5725,7 +7599,11 @@
   "assunto": "Sociologia",
   "editora": "Expressão Popular",
   "idioma": "português",
-  "subarea": "Pensamento social"
+  "subarea": "Pensamento social",
+  "lombada": "estante/lombadas/florestan-fernandes.webp",
+  "prop": 0.048,
+  "tom": "#e7e3e4",
+  "altura_foto": 20
  },
  {
   "titulo": "Chicago oldies?",
@@ -5735,7 +7613,11 @@
   "idioma": "português",
   "subarea": "Sociologia urbana",
   "isbn": "9788584044573",
-  "ano": 2024
+  "ano": 2024,
+  "lombada": "estante/lombadas/chicago-oldies.webp",
+  "prop": 0.09,
+  "tom": "#918c94",
+  "altura_foto": 20.5
  },
  {
   "titulo": "A universidade da comunhão paulista",
@@ -5743,7 +7625,11 @@
   "assunto": "Sociologia",
   "editora": "Cortez",
   "idioma": "português",
-  "subarea": "Sociologia da educação"
+  "subarea": "Sociologia da educação",
+  "lombada": "estante/lombadas/a-universidade-da-comunhao-paulista.webp",
+  "prop": 0.073,
+  "tom": "#3c785b",
+  "altura_foto": 20.5
  },
  {
   "titulo": "À procura de trabalho",
@@ -5754,7 +7640,11 @@
   "subarea": "Sociologia do trabalho",
   "isbn": "9788598885674",
   "ano": 2009,
-  "paginas": 222
+  "paginas": 222,
+  "lombada": "estante/lombadas/a-procura-de-trabalho.webp",
+  "prop": 0.062,
+  "tom": "#6ca2b2",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Desemprego, uma construção social",
@@ -5765,7 +7655,11 @@
   "subarea": "Sociologia do trabalho",
   "isbn": "9788598885575",
   "ano": 2009,
-  "paginas": 202
+  "paginas": 202,
+  "lombada": "estante/lombadas/desemprego-uma-construcao-social.webp",
+  "prop": 0.07,
+  "tom": "#778b8e",
+  "altura_foto": 22.5
  },
  {
   "titulo": "Caminhos cruzados",
@@ -5776,7 +7670,11 @@
   "subarea": "Sociologia do trabalho",
   "isbn": "9788573262889",
   "ano": 2004,
-  "paginas": 416
+  "paginas": 416,
+  "lombada": "estante/lombadas/caminhos-cruzados.webp",
+  "prop": 0.11,
+  "tom": "#17191a",
+  "altura_foto": 21
  },
  {
   "titulo": "O voo da Embraer",
@@ -5784,7 +7682,11 @@
   "assunto": "Sociologia",
   "editora": "Papagaio",
   "idioma": "português",
-  "subarea": "Sociologia econômica"
+  "subarea": "Sociologia econômica",
+  "lombada": "estante/lombadas/o-voo-da-embraer.webp",
+  "prop": 0.05,
+  "tom": "#8e9296",
+  "altura_foto": 23
  },
  {
   "titulo": "Inovar ou inovar",
@@ -5792,7 +7694,11 @@
   "assunto": "Sociologia",
   "editora": "Papagaio",
   "idioma": "português",
-  "subarea": "Sociologia econômica"
+  "subarea": "Sociologia econômica",
+  "lombada": "estante/lombadas/inovar-ou-inovar.webp",
+  "prop": 0.073,
+  "tom": "#797b80",
+  "altura_foto": 23.5
  },
  {
   "titulo": "Sociologia da fotografia e da imagem",
@@ -5800,7 +7706,11 @@
   "assunto": "Sociologia",
   "editora": "Contexto",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/sociologia-da-fotografia-e-da-imagem.webp",
+  "prop": 0.057,
+  "tom": "#141316",
+  "altura_foto": 25
  },
  {
   "titulo": "A sociologia enraizada de José de Souza Martins",
@@ -5811,7 +7721,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788571661882",
   "ano": 2018,
-  "paginas": 313
+  "paginas": 313,
+  "lombada": "estante/lombadas/a-sociologia-enraizada-de-jose-de-souza-martins.webp",
+  "prop": 0.07,
+  "tom": "#c4e26e",
+  "altura_foto": 27
  },
  {
   "titulo": "André Rebouças: um engenheiro do Império",
@@ -5822,7 +7736,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788579701092",
   "ano": 2011,
-  "paginas": 287
+  "paginas": 287,
+  "lombada": "estante/lombadas/andre-reboucas.webp",
+  "prop": 0.068,
+  "tom": "#110d0b",
+  "altura_foto": 21
  },
  {
   "titulo": "A política em György Lukács",
@@ -5832,7 +7750,11 @@
   "idioma": "português",
   "isbn": "9788524922244",
   "ano": 2016,
-  "paginas": 104
+  "paginas": 104,
+  "lombada": "estante/lombadas/a-politica-em-gyorgy-lukacs.webp",
+  "prop": 0.037,
+  "tom": "#7b66a0",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Essai sur le don",
@@ -5841,7 +7763,11 @@
   "editora": "PUF",
   "idioma": "francês",
   "isbn": "9782130855842",
-  "ano": 2023
+  "ano": 2023,
+  "lombada": "estante/lombadas/essai-sur-le-don.webp",
+  "prop": 0.117,
+  "tom": "#851715",
+  "altura_foto": 18.5
  },
  {
   "titulo": "Morfologia social",
@@ -5851,7 +7777,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9724416275",
-  "paginas": 218
+  "paginas": 218,
+  "lombada": "estante/lombadas/morfologia-social.webp",
+  "prop": 0.065,
+  "tom": "#d6d7d2",
+  "altura_foto": 20.5
  },
  {
   "titulo": "La Méditerranée",
@@ -5859,7 +7789,11 @@
   "assunto": "História social",
   "editora": "Flammarion",
   "idioma": "francês",
-  "subarea": "História geral"
+  "subarea": "História geral",
+  "lombada": "estante/lombadas/la-mediterranee.webp",
+  "prop": 0.108,
+  "tom": "#cdbb15",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Gestão da educação",
@@ -5867,7 +7801,11 @@
   "assunto": "Sociologia",
   "editora": "Contexto",
   "idioma": "português",
-  "subarea": "Sociologia da educação"
+  "subarea": "Sociologia da educação",
+  "lombada": "estante/lombadas/gestao-da-educacao.webp",
+  "prop": 0.038,
+  "tom": "#84a659",
+  "altura_foto": 23
  },
  {
   "titulo": "Tableaux de famille",
@@ -5875,7 +7813,11 @@
   "assunto": "Sociologia",
   "editora": "Points",
   "idioma": "francês",
-  "subarea": "Sociologia da educação"
+  "subarea": "Sociologia da educação",
+  "lombada": "estante/lombadas/tableaux-de-famille.webp",
+  "prop": 0.128,
+  "tom": "#b2b4b5",
+  "altura_foto": 18
  },
  {
   "titulo": "O cotidiano e a história",
@@ -5885,7 +7827,11 @@
   "idioma": "português",
   "isbn": "9788577533503",
   "ano": 2016,
-  "paginas": 154
+  "paginas": 154,
+  "lombada": "estante/lombadas/o-cotidiano-e-a-historia.webp",
+  "prop": 0.042,
+  "tom": "#5d3639",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Reconhecimento, redistribuição e desreconhecimento",
@@ -5893,7 +7839,11 @@
   "assunto": "Sociologia",
   "editora": "",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/reconhecimento-redistribuicao-e-desreconheciment.webp",
+  "prop": 0.098,
+  "tom": "#4a505b",
+  "altura_foto": 21
  },
  {
   "titulo": "Os órgãos dos sentidos",
@@ -5903,7 +7853,11 @@
   "idioma": "português",
   "isbn": "9786556922256",
   "ano": 2022,
-  "paginas": 220
+  "paginas": 220,
+  "lombada": "estante/lombadas/os-orgaos-dos-sentidos.webp",
+  "prop": 0.075,
+  "tom": "#7ea793",
+  "altura_foto": 20.5
  },
  {
   "titulo": "A bela e a fera",
@@ -5914,14 +7868,22 @@
   "subarea": "Contos",
   "isbn": "9788581227962",
   "ano": 2020,
-  "paginas": 120
+  "paginas": 120,
+  "lombada": "estante/lombadas/a-bela-e-a-fera.webp",
+  "prop": 0.04,
+  "tom": "#635f62",
+  "altura_foto": 21.5
  },
  {
   "titulo": "Caipiras: das derrubadas à saudade",
   "autor": "",
   "assunto": "Artes",
   "editora": "Pinacoteca de São Paulo",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/caipiras.webp",
+  "prop": 0.058,
+  "tom": "#8d8163",
+  "altura_foto": 26.5
  },
  {
   "titulo": "Provence",
@@ -5932,7 +7894,11 @@
   "subarea": "Literatura francesa",
   "isbn": "9782070392964",
   "ano": 1995,
-  "paginas": 348
+  "paginas": 348,
+  "lombada": "estante/lombadas/provence.webp",
+  "prop": 0.102,
+  "tom": "#c9c8ca",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Hobbes no concurso de agregação",
@@ -5940,7 +7906,11 @@
   "assunto": "Sociologia",
   "editora": "Editora Unesp",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/hobbes-no-concurso-de-agregacao.webp",
+  "prop": 0.03,
+  "tom": "#c1c2c4",
+  "altura_foto": 19.5
  },
  {
   "titulo": "Montesquieu e Rousseau",
@@ -5948,7 +7918,11 @@
   "assunto": "Sociologia",
   "editora": "Madras",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/montesquieu-e-rousseau.webp",
+  "prop": 0.035,
+  "tom": "#100f10",
+  "altura_foto": 22
  },
  {
   "titulo": "Les règles de la méthode sociologique",
@@ -5956,7 +7930,11 @@
   "assunto": "Sociologia",
   "editora": "PUF",
   "idioma": "francês",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/les-regles-de-la-methode-sociologique.webp",
+  "prop": 0.063,
+  "tom": "#a35863",
+  "altura_foto": 19.5
  },
  {
   "titulo": "O suicídio",
@@ -5966,7 +7944,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788546902491",
-  "ano": 2019
+  "ano": 2019,
+  "lombada": "estante/lombadas/o-suicidio.webp",
+  "prop": 0.163,
+  "tom": "#a07b44",
+  "altura_foto": 18.5
  },
  {
   "titulo": "A sociologia e as ciências sociais",
@@ -5974,7 +7956,11 @@
   "assunto": "Sociologia",
   "editora": "WMF Martins Fontes",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/a-sociologia-e-as-ciencias-sociais.webp",
+  "prop": 0.065,
+  "tom": "#8e5454",
+  "altura_foto": 18.5
  },
  {
   "titulo": "Educação e sociologia",
@@ -5982,7 +7968,11 @@
   "assunto": "Sociologia",
   "editora": "Edipro",
   "idioma": "português",
-  "subarea": "Sociologia da educação"
+  "subarea": "Sociologia da educação",
+  "lombada": "estante/lombadas/educacao-e-sociologia.webp",
+  "prop": 0.03,
+  "tom": "#dcd9d9",
+  "altura_foto": 21
  },
  {
   "titulo": "Sociologia e filosofia",
@@ -5990,7 +7980,11 @@
   "assunto": "Sociologia",
   "editora": "Edipro",
   "idioma": "português",
-  "subarea": "Teoria social"
+  "subarea": "Teoria social",
+  "lombada": "estante/lombadas/sociologia-e-filosofia.webp",
+  "prop": 0.048,
+  "tom": "#a1a09c",
+  "altura_foto": 21
  },
  {
   "titulo": "Sobre o totemismo",
@@ -5999,7 +7993,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "isbn": "9786557850404",
-  "ano": 2021
+  "ano": 2021,
+  "lombada": "estante/lombadas/sobre-o-totemismo.webp",
+  "prop": 0.073,
+  "tom": "#d5c5c5",
+  "altura_foto": 21
  },
  {
   "titulo": "Estudo sumário da representação do tempo na religião e na magia",
@@ -6008,7 +8006,11 @@
   "editora": "Edusp",
   "idioma": "português",
   "isbn": "9788531415968",
-  "paginas": 160
+  "paginas": 160,
+  "lombada": "estante/lombadas/estudo-sumario-da-representacao-do-tempo-na-reli.webp",
+  "prop": 0.043,
+  "tom": "#cbcccb",
+  "altura_foto": 21
  },
  {
   "titulo": "O individualismo e os intelectuais",
@@ -6018,7 +8020,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788531415951",
-  "paginas": 192
+  "paginas": 192,
+  "lombada": "estante/lombadas/o-individualismo-e-os-intelectuais.webp",
+  "prop": 0.048,
+  "tom": "#8da9aa",
+  "altura_foto": 21
  },
  {
   "titulo": "A causalidade em história",
@@ -6028,7 +8034,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9786557851401",
-  "ano": 2023
+  "ano": 2023,
+  "lombada": "estante/lombadas/a-causalidade-em-historia.webp",
+  "prop": 0.075,
+  "tom": "#c77683",
+  "altura_foto": 21
  },
  {
   "titulo": "A moeda, realidade social",
@@ -6038,7 +8048,11 @@
   "idioma": "português",
   "subarea": "Sociologia econômica",
   "isbn": "9788531417177",
-  "paginas": 240
+  "paginas": 240,
+  "lombada": "estante/lombadas/a-moeda-realidade-social.webp",
+  "prop": 0.065,
+  "tom": "#a06a37",
+  "altura_foto": 21.5
  },
  {
   "titulo": "A origem dos poderes mágicos nas sociedades australianas",
@@ -6048,7 +8062,11 @@
   "idioma": "português",
   "isbn": "9788531416309",
   "ano": 2017,
-  "paginas": 182
+  "paginas": 182,
+  "lombada": "estante/lombadas/a-origem-dos-poderes-magicos-nas-sociedades-aust.webp",
+  "prop": 0.053,
+  "tom": "#bdb32c",
+  "altura_foto": 22
  },
  {
   "titulo": "Relações reais e práticas entre a psicologia e a sociologia",
@@ -6058,7 +8076,11 @@
   "idioma": "português",
   "subarea": "Teoria social",
   "isbn": "9788531416873",
-  "ano": 2018
+  "ano": 2018,
+  "lombada": "estante/lombadas/relacoes-reais-e-praticas-entre-a-psicologia-e-a.webp",
+  "prop": 0.072,
+  "tom": "#b2b6a1",
+  "altura_foto": 22.5
  },
  {
   "titulo": "O sociólogo e o historiador",
@@ -6069,7 +8091,11 @@
   "subarea": "Teoria social",
   "isbn": "9786559285532",
   "ano": 2026,
-  "paginas": 128
+  "paginas": 128,
+  "lombada": "estante/lombadas/o-sociologo-e-o-historiador.webp",
+  "prop": 0.045,
+  "tom": "#d6bdcf",
+  "altura_foto": 20
  },
  {
   "titulo": "O discurso e a cidade",
@@ -6077,7 +8103,11 @@
   "assunto": "Sociologia",
   "editora": "Todavia",
   "idioma": "português",
-  "subarea": "Sociologia da cultura"
+  "subarea": "Sociologia da cultura",
+  "lombada": "estante/lombadas/o-discurso-e-a-cidade.webp",
+  "prop": 0.092,
+  "tom": "#9b71c1",
+  "altura_foto": 21
  },
  {
   "titulo": "As duas mortes de Francisca Júlia",
@@ -6088,7 +8118,11 @@
   "subarea": "Sociologia da cultura",
   "isbn": "9786557143087",
   "ano": 2023,
-  "paginas": 255
+  "paginas": 255,
+  "lombada": "estante/lombadas/as-duas-mortes-de-francisca-julia.webp",
+  "prop": 0.092,
+  "tom": "#aeac9f",
+  "altura_foto": 20.5
  },
  {
   "titulo": "A sociabilidade do homem simples",
@@ -6099,7 +8133,11 @@
   "subarea": "Pensamento social",
   "isbn": "9788572443852",
   "ano": 2008,
-  "paginas": 210
+  "paginas": 210,
+  "lombada": "estante/lombadas/a-sociabilidade-do-homem-simples.webp",
+  "prop": 0.05,
+  "tom": "#0d0b0b",
+  "altura_foto": 23
  },
  {
   "titulo": "Questions de sociologie",
@@ -6110,7 +8148,11 @@
   "subarea": "Teoria social",
   "isbn": "9782707318251",
   "ano": 2002,
-  "paginas": 277
+  "paginas": 277,
+  "lombada": "estante/lombadas/questions-de-sociologie.webp",
+  "prop": 0.097,
+  "tom": "#d1d8e9",
+  "altura_foto": 19
  },
  {
   "titulo": "Esquisse pour une auto-analyse",
@@ -6121,13 +8163,21 @@
   "subarea": "Teoria social",
   "isbn": "9782912107190",
   "ano": 2004,
-  "paginas": 141
+  "paginas": 141,
+  "lombada": "estante/lombadas/esquisse-pour-une-auto-analyse.webp",
+  "prop": 0.065,
+  "tom": "#e3e1de",
+  "altura_foto": 17.5
  },
  {
   "titulo": "Minima moralia",
   "autor": "Theodor W. Adorno",
   "assunto": "Filosofia",
   "editora": "",
-  "idioma": "português"
+  "idioma": "português",
+  "lombada": "estante/lombadas/minima-moralia.webp",
+  "prop": 0.08,
+  "tom": "#2e282a",
+  "altura_foto": 19.5
  }
 ]
