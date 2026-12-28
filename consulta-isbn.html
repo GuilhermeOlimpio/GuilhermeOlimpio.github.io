@@ -1,0 +1,14 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>consulta</title><p id="e">carregando</p><script>
+// Página auxiliar temporária: #<loja>;termo|termo|… consulta o catálogo público da livraria e mostra um resumo.
+(async()=>{const h=decodeURIComponent(location.hash.slice(1)),i=h.indexOf(';'),[loja,n]=h.slice(0,i).split(','),T=h.slice(i+1).split('|'),R=[];
+const D={m:'https://www.martinsfontespaulista.com.br',v:'https://www.livrariadavila.com.br',c:'https://www.livrariascuritiba.com.br'};
+const s=(p,k)=>[].concat(p[k]||'')[0]||'';
+async function um(t,j){try{let r;
+ if(loja==='o'){r=await(await fetch('https://openlibrary.org/search.json?limit=2&fields=title,editions,editions.title,editions.isbn,editions.publisher,editions.publish_date&q='+encodeURIComponent(t))).json();
+  R[j]=j+'> '+r.docs.map(d=>{const e=d.editions?.docs?.[0]||{};return[e.title||d.title,e.publisher,e.publish_date,(e.isbn||[]).slice(0,2)].join('~')}).join(' ## ')}
+ else{r=await(await fetch(D[loja]+'/api/catalog_system/pub/products/search?ft='+encodeURIComponent(t)+'&_from=0&_to='+((n||3)-1))).json();
+  R[j]=j+'> '+r.map(p=>[p.productName.slice(0,60),s(p,'Autor').slice(0,28),(s(p,'Editora')||p.brand||'').slice(0,18),s(p,'Número da edição')||s(p,'Edição')||s(p,'Ano')||s(p,'Ano da edição'),s(p,'Número de páginas')||s(p,'Páginas'),s(p,'Dimensões').split('x')[0].trim(),s(p,'ISBN')||p.items[0].ean].join('~')).join(' ## ')}
+ }catch(x){R[j]=j+'> ERRO '+x}}
+for(let k=0;k<T.length;k+=5)await Promise.all(T.slice(k,k+5).map((t,m)=>um(t,k+m)));
+document.getElementById('e').textContent='PRONTO '+R.join(' || ')})()
+</script>
