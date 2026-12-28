@@ -3778,16 +3778,18 @@
   "prop_capa": 0.63
  },
  {
-  "titulo": "No caminho de Swann",
+  "titulo": "A fugitiva",
   "autor": "Marcel Proust",
   "assunto": "Literatura europeia",
   "editora": "Folha de S.Paulo",
   "idioma": "português",
   "subarea": "Literatura francesa",
-  "lombada": "estante/lombadas/no-caminho-de-swann.webp",
+  "lombada": "estante/lombadas/a-fugitiva.webp",
   "prop": 0.122,
   "tom": "#81aeba",
-  "altura_foto": 18
+  "altura_foto": 18,
+  "capa": "estante/capas/a-fugitiva.webp",
+  "prop_capa": 0.658
  },
  {
   "titulo": "O curioso caso de Benjamin Button",
@@ -3826,7 +3828,9 @@
   "lombada": "estante/lombadas/a-morte-de-ivan-ilitch.webp",
   "prop": 0.045,
   "tom": "#2f9cd0",
-  "altura_foto": 17.5
+  "altura_foto": 17.5,
+  "capa": "estante/capas/a-morte-de-ivan-ilitch.webp",
+  "prop_capa": 0.669
  },
  {
   "titulo": "Um retrato do artista quando jovem",
@@ -3950,7 +3954,9 @@
   "lombada": "estante/lombadas/paulo-freire.webp",
   "prop": 0.055,
   "tom": "#d1d0cd",
-  "altura_foto": 18.5
+  "altura_foto": 18.5,
+  "capa": "estante/capas/paulo-freire.webp",
+  "prop_capa": 0.668
  },
  {
   "titulo": "Trilogia da Fundação",
@@ -4017,7 +4023,9 @@
   "lombada": "estante/lombadas/o-hobbit.webp",
   "prop": 0.107,
   "tom": "#9a9a95",
-  "altura_foto": 20.5
+  "altura_foto": 20.5,
+  "capa": "estante/capas/o-hobbit.webp",
+  "prop_capa": 0.654
  },
  {
   "titulo": "Morte e vida de grandes cidades",
@@ -4905,7 +4913,7 @@
   "titulo": "A arte da guerra",
   "autor": "Sun Tzu",
   "assunto": "Filosofia",
-  "editora": "Editora Vozes",
+  "editora": "Vozes de Bolso",
   "idioma": "português",
   "isbn": "9788532645739",
   "ano": 2011,
@@ -4913,7 +4921,9 @@
   "lombada": "estante/lombadas/a-arte-da-guerra.webp",
   "prop": 0.04,
   "tom": "#4b494e",
-  "altura_foto": 16.5
+  "altura_foto": 16.5,
+  "capa": "estante/capas/a-arte-da-guerra.webp",
+  "prop_capa": 0.611
  },
  {
   "titulo": "O conceito de angústia",
@@ -5914,7 +5924,9 @@
   "lombada": "estante/lombadas/pesquisa-social.webp",
   "prop": 0.085,
   "tom": "#cfc7b1",
-  "altura_foto": 21.5
+  "altura_foto": 21.5,
+  "capa": "estante/capas/pesquisa-social-sedi-hirano.webp",
+  "prop_capa": 0.628
  },
  {
   "titulo": "Pesquisa social: introdução às suas técnicas",
@@ -5977,7 +5989,7 @@
   "prop_capa": 0.696
  },
  {
-  "titulo": "Data Analysis in Qualitative Research",
+  "titulo": "Data Analysis in Qualitative Research: Theorizing with Abductive Analysis",
   "autor": "Stefan Timmermans e Iddo Tavory",
   "assunto": "Métodos",
   "editora": "University of Chicago Press",
@@ -5989,7 +6001,9 @@
   "lombada": "estante/lombadas/data-analysis-in-qualitative-research.webp",
   "prop": 0.065,
   "tom": "#48888d",
-  "altura_foto": 24.5
+  "altura_foto": 24.5,
+  "capa": "estante/capas/data-analysis-in-qualitative-research.webp",
+  "prop_capa": 0.667
  },
  {
   "titulo": "Histoire et histoires de vie",
@@ -6132,7 +6146,7 @@
   "altura_foto": 27
  },
  {
-  "titulo": "O que é a grounded theory?",
+  "titulo": "O que é a grounded theory? Metodologia de pesquisa e de teoria fundamentada nos dados",
   "autor": "Massimiliano Tarozzi",
   "assunto": "Métodos",
   "editora": "Editora Vozes",
@@ -6141,7 +6155,9 @@
   "lombada": "estante/lombadas/o-que-e-a-grounded-theory.webp",
   "prop": 0.062,
   "tom": "#76705f",
-  "altura_foto": 21
+  "altura_foto": 21,
+  "capa": "estante/capas/o-que-e-a-grounded-theory.webp",
+  "prop_capa": 0.622
  },
  {
   "titulo": "Noções de probabilidade e estatística",
@@ -7935,13 +7951,15 @@
   "editora": "MIT Press",
   "idioma": "inglês",
   "subarea": "Métodos estatísticos",
-  "isbn": "9780262373531",
+  "isbn": "9780262545198",
   "ano": 2023,
-  "paginas": 220,
+  "paginas": 224,
   "lombada": "estante/lombadas/causal-inference.webp",
   "prop": 0.112,
   "tom": "#1b1b1e",
-  "altura_foto": 18.5
+  "altura_foto": 18.5,
+  "capa": "estante/capas/causal-inference.webp",
+  "prop_capa": 0.714
  },
  {
   "titulo": "Machine Learning: Revised and Updated Edition",
