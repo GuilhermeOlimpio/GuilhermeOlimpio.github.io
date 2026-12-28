@@ -1,14 +1,16 @@
 <!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>consulta</title><p id="e">carregando</p><script>
-// Página auxiliar temporária: #<loja>;termo|termo|… consulta o catálogo público da livraria e mostra um resumo.
-(async()=>{const h=decodeURIComponent(location.hash.slice(1)),i=h.indexOf(';'),[loja,n]=h.slice(0,i).split(','),[a0,b0]=h.slice(i+1).split('-').map(Number),Q=(await(await fetch('consulta-q.txt?'+Date.now())).text()).split('\n'),T=Q.slice(a0,b0),R=[];
-const D={m:'https://www.martinsfontespaulista.com.br',v:'https://www.livrariadavila.com.br',c:'https://www.livrariascuritiba.com.br'};
-const s=(p,k)=>[].concat(p[k]||'')[0]||'';
-async function um(t,j){try{let r;
- if(loja==='o'){r=await(await fetch('https://openlibrary.org/search.json?limit=2&fields=title,editions,editions.title,editions.isbn,editions.publisher,editions.publish_date&q='+encodeURIComponent(t))).json();
-  R[j]=(a0+j)+'> '+r.docs.map(d=>{const e=d.editions?.docs?.[0]||{};return[e.title||d.title,e.publisher,e.publish_date,(e.isbn||[]).slice(0,2)].join('~')}).join(' ## ')}
- else{r=await(await fetch(D[loja]+'/api/catalog_system/pub/products/search?ft='+encodeURIComponent(t)+'&_from=0&_to='+((n||3)-1))).json();
-  R[j]=(a0+j)+'> '+r.map(p=>[p.productName.slice(0,60),s(p,'Autor').slice(0,28),(s(p,'Editora')||p.brand||'').slice(0,18),s(p,'Número da edição')||s(p,'Edição')||s(p,'Ano')||s(p,'Ano da edição'),s(p,'Número de páginas')||s(p,'Páginas'),s(p,'Dimensões').split('x')[0].trim(),s(p,'ISBN')||p.items[0].ean].join('~')).join(' ## ')}
- }catch(x){R[j]=(a0+j)+'> ERRO '+x}}
-for(let k=0;k<T.length;k+=5)await Promise.all(T.slice(k,k+5).map((t,m)=>um(t,k+m)));
+// Página auxiliar temporária: #inicio-fim consulta o Google Livros (JSONP) para as linhas de consulta-q.txt e mostra um resumo.
+(async()=>{const[a,b,modo]=location.hash.slice(1).split('-'),Q=(await(await fetch('consulta-q.txt?'+Date.now())).text()).split('\n').slice(+a,+b),R=[];
+const nm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const js=u=>new Promise((ok,no)=>{const f='f'+Math.random().toString(36).slice(2),s=document.createElement('script');window[f]=ok;s.onerror=()=>no('rede');s.src=u+'&alt=json-in-script&callback='+f;document.head.append(s);setTimeout(()=>no('tempo'),15000)});
+const G=async q=>((await js('https://books.google.com/books/feeds/volumes?max-results=20&q='+encodeURIComponent(q))).feed.entry||[]);
+async function um(l,j){const[t,au,ed]=l.split('\t');try{
+  let r=await G('intitle:"'+t+'"'+(au?' inauthor:'+au:''));if(!r.some(e=>/ISBN/.test(JSON.stringify(e.dc$identifier))))r=r.concat(await G(t+' '+au+' '+ed));
+  const v=k=>(k||[]).map(x=>x.$t);
+  let L=r.map(e=>({t:v(e.dc$title).join(': '),p:v(e.dc$publisher)[0]||'',d:(v(e.dc$date)[0]||'').slice(0,4),n:(v(e.dc$format).find(x=>/pages/.test(x))||'').replace(' pages',''),i:(v(e.dc$identifier).find(x=>/^ISBN:97/.test(x))||v(e.dc$identifier).find(x=>/^ISBN/.test(x))||'').slice(5),a:v(e.dc$creator)[0]||'',l:v(e.dc$language)[0]||''})).filter(x=>x.i);
+  const w=nm(ed).split(' ')[0],m=x=>w&&nm(x.p).includes(w)?0:1;L.sort((x,y)=>m(x)-m(y));
+  const bons=L.filter(x=>!m(x));L=(bons.length?bons.slice(0,4):L.slice(0,3));
+  R[j]=(+a+j)+(bons.length?'> ':'? ')+L.map(x=>[x.t.slice(0,48),x.p.slice(0,20),x.d,x.n,x.i].join('~')).join(' ## ')}catch(x){R[j]=(+a+j)+'! '+x}}
+for(let k=0;k<Q.length;k+=6)await Promise.all(Q.slice(k,k+6).map((l,m)=>um(l,k+m)));
 document.getElementById('e').textContent='PRONTO '+R.join(' || ')})()
 </script>
