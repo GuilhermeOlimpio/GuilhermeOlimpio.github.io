@@ -3,7 +3,9 @@
 (async()=>{const[a,b,modo]=location.hash.slice(1).split('-'),Q=(await(await fetch('consulta-q.txt?'+Date.now())).text()).split('\n').slice(+a,+b),R=[];
 const nm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const js=u=>new Promise((ok,no)=>{const f='f'+Math.random().toString(36).slice(2),s=document.createElement('script');window[f]=ok;s.onerror=()=>no('rede');s.src=u+'&alt=json-in-script&callback='+f;document.head.append(s);setTimeout(()=>no('tempo'),15000)});
-const G=async q=>((await js('https://books.google.com/books/feeds/volumes?max-results=20&q='+encodeURIComponent(q))).feed.entry||[]);
+const dorme=t=>new Promise(o=>setTimeout(o,t));
+let ritmo=2500;const J=async u=>{for(let k=0;;k++){await dorme(ritmo);try{return await js(u)}catch(x){if(k>5)throw x;ritmo=Math.min(6000,ritmo+500);await dorme(20000)}}};
+const G=async q=>((await J('https://books.google.com/books/feeds/volumes?max-results=20&q='+encodeURIComponent(q))).feed.entry||[]);
 async function um(l,j){const[t,au,ed]=l.split('\t');try{
   let r=await G('intitle:"'+t+'"'+(au?' inauthor:'+au:''));if(!r.some(e=>/ISBN/.test(JSON.stringify(e.dc$identifier))))r=r.concat(await G(t+' '+au+' '+ed));
   const v=k=>(k||[]).map(x=>x.$t);
@@ -11,6 +13,7 @@ async function um(l,j){const[t,au,ed]=l.split('\t');try{
   const w=nm(ed).split(' ')[0],m=x=>w&&nm(x.p).includes(w)?0:1;L.sort((x,y)=>m(x)-m(y));
   const bons=L.filter(x=>!m(x));L=(bons.length?bons.slice(0,4):L.slice(0,3));
   R[j]=(+a+j)+(bons.length?'> ':'? ')+L.map(x=>[x.t.slice(0,48),x.p.slice(0,20),x.d,x.n,x.i].join('~')).join(' ## ')}catch(x){R[j]=(+a+j)+'! '+x}}
-for(let k=0;k<Q.length;k+=6)await Promise.all(Q.slice(k,k+6).map((l,m)=>um(l,k+m)));
-document.getElementById('e').textContent='PRONTO '+R.join(' || ')})()
+const e=document.getElementById('e');
+for(let k=0;k<Q.length;k++){await um(Q[k],k);e.textContent=(k+1<Q.length?'FEITOS '+(k+1)+'; ritmo '+ritmo:'PRONTO '+R.join(' || '));window.R=R;try{localStorage.r=JSON.stringify(R)}catch(x){}}
+if(modo==='p')e.textContent='PRONTO'})()
 </script>
